@@ -3,7 +3,7 @@
 Alla ansvariga skriver en kort analys av föregående iteration inom sitt ansvarsområde. Analysen ska vara inne vid iterationens slut. Alla ansvarar för att fylla i projektens dokument, till exempel projektplanen.
 
 ### Projektledare
-Avgränsningar: Ansvarar för iterationsplanering. Ansvarar för sammanställning av tidsplaner. Övergripande ansvarar för gemensamma dokument som hanterar projektstyrning. Ansvarar för wikin. Ansvarar för dokumentstrukturen.
+Avgränsningar: Ansvarar för iterationsplanering. Ansvarar för sammanställning av tidsplaner. Övergripande ansvarar för gemensamma dokument som hanterar projektstyrning. Ansvarar för wikin. Ansvarar för dokumentstrukturen. Ansvarar för konflikthantering och andra mjuka frågor.
  - Lisa Westlund
  - Oskar Klintrot
 
