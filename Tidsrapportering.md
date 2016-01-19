@@ -8,7 +8,7 @@
 - [Marco Villegas Tello](https://drive.google.com/open?id=1e8QNO6mM7XFveGk3tGIbmZe0m2N42_po6d3T1mgGGhg)
 - [Lisa Westlund](https://drive.google.com/open?id=1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElMj1U)
 
-**Alla ansvarar för sin egen tidrapportering**
+**Alla ansvarar för sin egen tidrapportering och att den är komplett i slutet av varje iteration**
 
 # Totalt arbetad tid i projektet per person
 
