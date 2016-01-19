@@ -6,3 +6,4 @@
 
 ### Kund/Krav-ansvarig
  - Ingela Bladh
+ - Carolina Skov Pedersen
