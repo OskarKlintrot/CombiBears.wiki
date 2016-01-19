@@ -13,10 +13,11 @@ Avgränsning: Ansvarar inte för enhetstestning. Ansvarar inte för koden utan f
  - Marco Villegas Tello
 
 ### Tekniskt ansvarig
-Avgränsning: Ansvarar för publiceringen av applikationen. Ansvarar för riktlinjer för versionshantering. Ansvarar för val av tekniska lösningar. Ansvarar inte för andras buggar eller undermålig kod. 
+Avgränsning: Ansvarar för publiceringen av applikationen. Ansvarar för applikationen arkitektur. Ansvarar för riktlinjer för versionshantering. Ansvarar för riktlinjer kring kodstandard. Ansvarar för riktlinjer kring issues. Ansvarar för ägare till issues. Ansvarar för val av tekniska lösningar. Ansvarar inte för andras buggar eller undermålig kod. 
  - Micael Persson
  - Johnny Pesola
 
 ### Kund/Krav-ansvarig
+Avgränsning: Ansvarar för kundkontakt. Ansvarar för leverans till kund vid varje iteration. Ansvarar för att uppdatera resten av gruppen efter kundmöten. Ansvarar för kravspecifikationen. 
  - Ingela Bladh
  - Carolina Skov Pedersen
