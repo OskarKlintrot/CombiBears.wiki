@@ -1,10 +1,12 @@
 ## Google Drive
-https://drive.google.com/drive/u/1/folders/0BzFO38B-4FLObWJwOExCX1RLUjg
+ - [Vår gemensamma mapp på Google Drive](https://drive.google.com/drive/u/1/folders/0BzFO38B-4FLObWJwOExCX1RLUjg)
 
 ## Trello
-### Gruppen
-https://trello.com/1dv411grupp5
-### Projektet
-https://trello.com/b/B3bRj7vt/projekt
-### Guide
-http://buildbettersoftware.com/with-trello/
+ - [Gruppen](https://trello.com/1dv411grupp5)
+ - [Projektet](https://trello.com/b/B3bRj7vt/projekt)
+
+### Guider
+ - [Build Better Software With Trello](http://buildbettersoftware.com/with-trello/)
+
+## Miscellaneous
+ - [Förra årets rapport från samma uppdragsgivare](http://orion.lnu.se/pub/education/course/1DV411/vt16/Slutrapporter/2015/Matematikdidaktik.pdf)
