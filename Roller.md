@@ -13,7 +13,7 @@ Avgränsning: Ansvarar inte för enhetstestning. Ansvarar inte för koden utan f
  - Marco Villegas Tello
 
 ### Tekniskt ansvarig
-Avgränsning: Ansvarar för publiceringen av applikationen. Ansvarar för applikationen arkitektur. Ansvarar för riktlinjer för versionshantering. Ansvarar för riktlinjer kring kodstandard. Ansvarar för riktlinjer kring issues. Ansvarar för ägare till issues. Ansvarar för val av tekniska lösningar. Ansvarar inte för andras buggar eller undermålig kod. 
+Avgränsning: Ansvarar för publiceringen av applikationen. Ansvarar för applikationens arkitektur. Ansvarar för riktlinjer för versionshantering. Ansvarar för riktlinjer kring kodstandard. Ansvarar för riktlinjer kring issues. Ansvarar för ägare till issues. Ansvarar för val av tekniska lösningar. Ansvarar inte för andras buggar eller undermålig kod. 
  - Micael Persson
  - Johnny Pesola
 
