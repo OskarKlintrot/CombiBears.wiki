@@ -1,6 +1,6 @@
 ## Användningsområde
 
-Trello används i projektet som en typ av scrumtavla där alla projektets uppgifter dokumenteras. Detta för att få en översikt över vad som är gjort, vem som jobbar på vad och hur mycket som är kvar.
+Trello används i projektet som kanbantavla där alla projektets uppgifter dokumenteras. Detta för att få en översikt över vad som är gjort, vem som jobbar på vad och hur mycket som är kvar.
 
 För mer information om hur själva applikationen fungerar se Trellos egna guider här: https://trello.com/guide
 
@@ -24,6 +24,6 @@ Här läggs kort som är testade och klara.
 
 ## Namnstandard för kort
 
-[Kravnummber] Kort beskrivning av uppgiften
+[Kravnummer] Kort beskrivning av uppgiften
 
 _Exempel: [2.1] Skapa grafik för nallebjörn_
