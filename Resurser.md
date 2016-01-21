@@ -4,6 +4,7 @@
 ## Github
 
 ### Guider
+ - [Resolving Conflicts](http://githowto.com/resolving_conflicts)
  - [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 ## Trello
