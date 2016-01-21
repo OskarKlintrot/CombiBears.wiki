@@ -16,7 +16,7 @@ Här läggs alla kort med uppgifter som skall göras.
 Här läggs alla kort som någon jobbar på. Personen som jobbar med kortet ska även lägga till sig som member på kortet.
 
 Om du vet med dig att du inte kommer jobba mer med ett kort på ett tag så lägg tillbaka det i backloggen och skriv en kommentar med nuvarande status på kortet.
-#### Blocked / Issues
+#### Blocked
 Här läggs kort som av någon anledning fastnat. T.ex. väntar på svar från kunden, om man kört fast kodmässigt och behöver hjälp eller om det finns andra kort som måste bli klar först.
 
 #### Done
