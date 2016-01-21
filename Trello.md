@@ -5,10 +5,7 @@ Trello används i projektet som kanbantavla där alla projektets uppgifter dokum
 För mer information om hur själva applikationen fungerar se Trellos egna guider här: https://trello.com/guide
 
 ## Listor
-På brädan finns det fem olika listor:
-
-#### Resources
-Samla kort med diverse länkar, bra att ha grejer m.m.
+På brädan finns det fyra olika listor:
 
 #### Backlog
 Här läggs alla kort med uppgifter som skall göras.
