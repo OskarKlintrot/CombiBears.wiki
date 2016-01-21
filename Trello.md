@@ -24,3 +24,19 @@ Här läggs kort som är testade och klara.
 [Kravnummer] Kort beskrivning av uppgiften
 
 _Exempel: [2.1] Skapa grafik för nallebjörn_
+
+Finns inget kravnummer kan [övr] användas.
+
+#### Labels
+Det finns fyra olika labels för kort
+
+###### Feature - Grön
+En ny feature som ska implementeras
+###### Priority - Gul
+Brådskande uppgifter
+###### Issue - Röd
+Kort som är kopplade till en issue på Github (Länka till issuen i kortet).
+###### Documentation - Lila
+Uppgifter som har med projektet att göra men inte är kod t.ex. kundkontakt, rapporter, dokumentation m.m.
+
+Om kortet inte har en label så räknas det som koduppgifter t.ex. buggfixar, refaktorisering m.m. 
