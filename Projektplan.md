@@ -11,18 +11,17 @@ Tel: 054-700 23 15
 Backup kontakt:  Hanna.palmer@lnu.se
 
 ## Uppdragstagare med kontaktuppgifter
-Ingela Bladh, ib222dp, ib222dp@student.lnu.se
-Oskar Klintrot, oklib08, oklib08@student.lnu.se
-Micael Persson, mp222si, mp222si@student.lnu.se
-Johnny Pesola, jp222px, johnny@pesola.eu
-Carolina Skov Pedersen, cs222wa, cs222wa@student.lnu.se
-Daniel Vedin, dv222bk, dv22bk@student.lnu.se
-Marco Villegas Tello, mv222fp, mv222fp@student.lnu.se
-Lisa Westlund, lw222gu, lw222gu@student.lnu.se
+Ingela Bladh, ib222dp, ib222dp@student.lnu.se    
+Oskar Klintrot, oklib08, oklib08@student.lnu.se    
+Micael Persson, mp222si, mp222si@student.lnu.se    
+Johnny Pesola, jp222px, johnny@pesola.eu    
+Carolina Skov Pedersen, cs222wa, cs222wa@student.lnu.se    
+Daniel Vedin, dv222bk, dv22bk@student.lnu.se    
+Marco Villegas Tello, mv222fp, mv222fp@student.lnu.se    
+Lisa Westlund, lw222gu, lw222gu@student.lnu.se    
 
 ## Bakgrund & Syfte
-Kunden är professor i matematikdidaktik och vill ha en applikation som hjälper barn i åldrarna 6-9 år att träna/utforska det matematiska området kombinatorik, och då specifikt permutationer med n = 2/3/4.
-Kunden har dock inte hittat någon applikation för yngre barn som adresserar detta område, därav anledningen till att de anmälde sin idé till den här kursen.
+Kunden är professor i matematikdidaktik och vill ha en applikation som hjälper barn i åldrarna 6-9 år att träna/utforska det matematiska området kombinatorik, och då specifikt permutationer med n = 2/3/4. Kunden har dock inte hittat någon applikation för yngre barn som adresserar detta område, därav anledningen till att de anmälde sin idé till den här kursen.
 
 ## Projektets övergripande mål
 Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att lära sig kombinatorik på ett pedagogiskt och barnvänligt sätt, utan att förlita sig på skriftliga instruktioner.
@@ -74,7 +73,7 @@ C#, Javascript
 #### Daniel Vedin
 
 ##### Språk
-C#, Javascript, (X)HTML(5), CSS, PHP, SQL, ASP.NET (Webforms, MVC)
+C#, Javascript, CSS, PHP, SQL, ASP.NET Webforms och MVC
 
 ##### Övrigt
 
