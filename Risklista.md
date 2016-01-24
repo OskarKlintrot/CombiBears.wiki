@@ -69,12 +69,12 @@ Kunden ändrar till exempel baskraven under projektets gång, eller vill lägga 
 * Prioritet: 8
 * Bevakningsstrategi: Återkommande kommunikation med kunden, helst varje vecka där tydlig feedback ges. Kundansvariga ställer övertydliga frågor till kund för att undvika missförstånd.
 * Sannolikhetsstrategi: Tydliga krav på applikationen skrivs och godkänns av kunden.
-* Konsekvensstrategi: Vi sätter in ett extra möte med kunden (om det behövs) och försöker komma fram till vad som behöver ändras för att projektet skall kunna fortgå på sådant sätt att alla parter blir nöjda.
+* Konsekvensstrategi: Vid behov sätts ett extra möte in med kunden för att komma fram till vad som behöver förändras för att projektet skall kunna fortgå på sådant sätt att alla parter blir nöjda.
 
 ## 08. En gruppmedlem försvinner och är okontaktbar
 * Sannolikhet: 1
 * Konsekvens: 5
 * Prioritet: 5
 * Bevakningsstrategi: Regelbundna avstämningar med gruppmedlemmar visar snabbt vilka som inte är aktiva i projektet.
-* Sannolikhetsstrategi: Hålla uppe kommunikationen i gruppen så att eventuella försvinnande på grund av överbelastning eller liknande upptäcks i tid.
+* Sannolikhetsstrategi: Hålla uppe kommunikationen i gruppen så att eventuella försvinnanden på grund av överbelastning eller liknande upptäcks i tid.
 * Konsekvensstrategi: Snabbt meddela kursansvariga om att personen är okontaktbar och försöka att dela upp personens uppgifter på resten av gruppen.
