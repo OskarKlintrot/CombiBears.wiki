@@ -26,7 +26,7 @@ Kunden är professor i matematikdidaktik och vill ha en applikation som hjälper
 ## Projektets övergripande mål
 Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att lära sig kombinatorik på ett pedagogiskt och barnvänligt sätt, utan att förlita sig på skriftliga instruktioner.
 
-Applikationen ska fungera till iPad, fungera i offline läge, och ska helst gå att ladda ner ifrån AppStore.
+Applikationen ska fungera till iPad, fungera i offline läge och ska helst gå att ladda ner ifrån AppStore.
 
 ## Resurser
 
@@ -147,7 +147,7 @@ Applikationen kommer att bestå utav enbart en sida.
 ## Kommunikationsplan
 
 ### Intern kommunikation
-I början av varje iteration hålls ett möte över Skype för att planera kommande iteration. Varje morgon hålls Daily Scrum-möten där projektets status stäms av, och eventuella frågetecken reds ut. Övriga diskussioner sker via gruppens kanal på Slack.
+I början av varje iteration hålls ett möte över Skype för att planera kommande iteration. Varje morgon hålls Daily Scrum-möten där projektets status stäms av och eventuella frågetecken reds ut. Övriga diskussioner sker via gruppens kanal på Slack.
 
 ### Extern kommunikation med kunden
 Leverans & Uppdateringsmöten på måndags-eftermiddagar kl. 15.15
