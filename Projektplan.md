@@ -4,9 +4,9 @@
 Teddysoffan
 
 ## Kund med kontaktuppgift
-Namn: Jorryt van Bommel
-E-post: jorryt.vanbommel@kau.se
-Tel: 054-700 23 15
+Namn: Jorryt van Bommel    
+E-post: jorryt.vanbommel@kau.se    
+Tel: 054-700 23 15    
 
 Backup kontakt:  Hanna.palmer@lnu.se
 
@@ -21,7 +21,7 @@ Marco Villegas Tello, mv222fp, mv222fp@student.lnu.se
 Lisa Westlund, lw222gu, lw222gu@student.lnu.se    
 
 ## Bakgrund & Syfte
-Kunden är professor i matematikdidaktik och vill ha en applikation som hjälper barn i åldrarna 6-9 år att träna/utforska det matematiska området kombinatorik, och då specifikt permutationer med n = 2/3/4. Kunden har dock inte hittat någon applikation för yngre barn som adresserar detta område, därav anledningen till att de anmälde sin idé till den här kursen.
+Kunden är professor i matematikdidaktik och vill ha en applikation som hjälper barn i åldrarna 6-9 år att träna/utforska det matematiska området kombinatorik och då specifikt permutationer med n = 2/3/4. Kunden har inte hittat någon applikation för yngre barn som adresserar detta område, därav anledningen till att de anmälde sin idé till den här kursen.
 
 ## Projektets övergripande mål
 Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att lära sig kombinatorik på ett pedagogiskt och barnvänligt sätt, utan att förlita sig på skriftliga instruktioner.
@@ -73,11 +73,10 @@ C#, Javascript
 #### Daniel Vedin
 
 ##### Språk
-C#, Javascript, CSS, PHP, SQL, ASP.NET Webforms och MVC
+C#, Javascript, CSS, PHP, SQL
 
 ##### Övrigt
-
-Webbredaktör, Adobe Suite
+ASP.NET Webforms och MVC, Webbredaktör, Adobe Suite
 
 #### Marco Villegas Tello
 
