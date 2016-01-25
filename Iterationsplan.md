@@ -1,14 +1,14 @@
 ## Innehållsförteckning
 
-- [Iteration 1](iteration-1)
-- [Iteration 2](iteration-2)
-- [Iteration 3](iteration-3)
-- [Iteration 4](iteration-4)
-- [Iteration 5](iteration-5)
-- [Iteration 6](iteration-6)
-- [Iteration 7](iteration-7)
-- [Iteration 8](iteration-8)
-- [Avslut](Avslut)
+- [Iteration 1](#iteration-1)
+- [Iteration 2](#iteration-2)
+- [Iteration 3](#iteration-3)
+- [Iteration 4](#iteration-4)
+- [Iteration 5](#iteration-5)
+- [Iteration 6](#iteration-6)
+- [Iteration 7](#iteration-7)
+- [Iteration 8](#iteration-8)
+- [Avslut](#Avslut)
 
 ## Iteration 1
 
