@@ -1,7 +1,7 @@
 # Projektplan - Matematikdidaktik
 
 ## Projektnamn
-Teddysoffan
+Teddysofa
 
 ## Kund med kontaktuppgift
 Namn: Jorryt van Bommel    
