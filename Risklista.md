@@ -1,12 +1,12 @@
-# Top 5 risker i prioritetsordning
+# Top 5 risker
 
-* Risk #04: Prio 15
-* Risk #01: Prio 8
-* Risk #03: Prio 8
-* Risk #06: Prio 8
-* Risk #07: Prio 8
+ 1. Risk #09: Prio 15
+ 2. Risk #04: Prio 15
+ 3. Risk #01: Prio 8
+ 4. Risk #03: Prio 8
+ 5. Risk #06: Prio 8
 
-# Alla risker
+# Öppna risker
 
 ## 01. En person blir sjuk under en längre tid
 En person blir sjuk under en längre tid och kan inte längre bidra till projektet.
@@ -31,7 +31,7 @@ Det uppstår konflikter i gruppen, antingen på grund av gruppdynamiken eller ol
 * Sannolikhet: 2
 * Konsekvens: 4
 * Prioritet: 8
-* Bevakningsstrategi: Återkommande täta avstämningar och ett öppet debattklimat. 
+* Bevakningsstrategi: Återkommande täta avstämningar och ett öppet debattklimat.
 * Sannolikhetsstrategi: Platt hierarki. Samsas kring gemensamma värderingar, arbetsprocesser och ansvarsområden tidigt.
 * Konsekvensstrategi: Alla har tillgång till allt material. Vi har tydliga strukturer så att någon kan ta vid där någon annan slutade ifall det blir så illa att någon hoppar av.
 
@@ -40,7 +40,7 @@ Någon fullföljer inte sina uppgifter eller sköter inte sina ansvarsområden.
 * Sannolikhet: 3
 * Konsekvens: 5
 * Prioritet: 15
-* Bevakningsstrategi: Återkommande täta avstämningar. 
+* Bevakningsstrategi: Återkommande täta avstämningar.
 * Sannolikhetsstrategi: Ha tydliga rollbeskrivningar. Vara öppna med om vi inte orkar eller hinner med något.
 * Konsekvensstrategi: Två personer på varje ansvarsområde.
 
@@ -78,3 +78,13 @@ Kunden ändrar till exempel baskraven under projektets gång, eller vill lägga 
 * Bevakningsstrategi: Regelbundna avstämningar med gruppmedlemmar visar snabbt vilka som inte är aktiva i projektet.
 * Sannolikhetsstrategi: Hålla uppe kommunikationen i gruppen så att eventuella försvinnanden på grund av överbelastning eller liknande upptäcks i tid.
 * Konsekvensstrategi: Snabbt meddela kursansvariga om att personen är okontaktbar och försöka att dela upp personens uppgifter på resten av gruppen.
+
+## 09. Applikationen går inte att läggas upp på AppStore
+* Sannolikhet: 3
+* Konsekvens: 5
+* Prioritet: 15
+* Bevakningsstrategi: Detta undersöks i Inception-fasen och en diskussion hålls med kunden.
+* Sannolikhetsstrategi: Inget vi kan påverka.
+* Konsekvensstrategi: Diskutera hur en alternativ webb app kan se ut.
+
+# Stängda risker
