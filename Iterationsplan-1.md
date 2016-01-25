@@ -1,38 +1,24 @@
-## Innehållsförteckning
+## Analyser av föregående iteration
 
-- [Iteration 1](#iteration-1)
-- [Iteration 2](#iteration-2)
-- [Iteration 3](#iteration-3)
-- [Iteration 4](#iteration-4)
-- [Iteration 5](#iteration-5)
-- [Iteration 6](#iteration-6)
-- [Iteration 7](#iteration-7)
-- [Iteration 8](#iteration-8)
-- [Avslut](#Avslut)
-
-## Iteration 1
-
-### Analyser av föregående iteration
-
-#### Projektledare
+### Projektledare
 Under första veckan har vi startat upp projektet. Vi har haft diskussioner kring ambitionsnivåer och konflikthantering och känner att vi alla ligger på en liknande nivå ambitionsmässigt. Vi har arbetat med arbetsprocessen och har en arbetsprocess som vi är nöjda med just nu. Denna får stämmas av när projektet kommit igång på allvar.
 
-#### Tekniskt ansvariga
+### Tekniskt ansvariga
 
-#### Kund-/kravansvariga
+### Kund-/kravansvariga
 
-#### Testansvariga
+### Testansvariga
 
-### Mål med kommande iteration
+## Mål med kommande iteration
 
 Vi siktar på att få kraven klara samt färdigställa visionen. Mycket tid kommer även att läggas på att skapa grafik då vi inte kan börja koda så mycket än. I slutet av iterationen vill vi även ha en Hello World-applikation med den teknik som ska användas.
 
-### Tidsrapportering
+## Tidsrapportering
 
-#### Ingela Bladh    
+### Ingela Bladh    
 https://docs.google.com/spreadsheets/d/1R9BOMjuRQghdHxSlpB9Dq5VFcS7oSyqwnjLR9tRV0oM/edit#gid=0
 
-#### Oskar Klintrot    
+### Oskar Klintrot    
 |PB |Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |---|-------|------|--------------:|--------------:|
 |   |Introduktionsföreläsning|Avslutat|2|1|
@@ -46,10 +32,10 @@ https://docs.google.com/spreadsheets/d/1R9BOMjuRQghdHxSlpB9Dq5VFcS7oSyqwnjLR9tRV
 |   |Tid sedan föregående iteration| | |0|
 |   |Tid totalt i projektet| | |12.25|
 
-#### Micael Persson    
+### Micael Persson    
 https://docs.google.com/spreadsheets/d/1_jQCe0Y6Wln-7jERev5cCCaB4Xh1DnwmG00THrMG8aw/edit#gid=0
 
-#### Johnny Pesola    
+### Johnny Pesola    
 https://docs.google.com/spreadsheets/d/1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElMj1U/edit#gid=0    
 
 |PB |Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
@@ -62,21 +48,21 @@ https://docs.google.com/spreadsheets/d/1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElM
 |   |Tid sedan föregående iteration| | |0|
 |   |Tid totalt i projektet| | |4|
 
-#### Carolina Skov Pedersen    
+### Carolina Skov Pedersen    
 https://docs.google.com/spreadsheets/d/1lsNO-wwSvpC-ZTZA4Wwrlk5U-K9uInLj0nvfgXSaU2w/edit#gid=0
 
-#### Daniel Vedin    
+### Daniel Vedin    
 https://docs.google.com/spreadsheets/d/13Odof118WKJwmP2VzygPBmZ-srye33rzBcgKo2okYKM/edit#gid=0
 
-#### Marco Villegas Tello    
+### Marco Villegas Tello    
 https://docs.google.com/spreadsheets/d/1e8QNO6mM7XFveGk3tGIbmZe0m2N42_po6d3T1mgGGhg/edit#gid=0
 
-#### Lisa Westlund   
+### Lisa Westlund   
 https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5Bmo/edit#gid=0
 
-### Iterationsplanering
+## Iterationsplanering
 
-#### Ingela Bladh
+### Ingela Bladh
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -89,7 +75,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-#### Oskar Klintrot
+### Oskar Klintrot
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -102,7 +88,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |   |Summa|15|
 
 
-#### Micael Persson
+### Micael Persson
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -113,7 +99,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-#### Johnny Pesola
+### Johnny Pesola
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -126,7 +112,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-#### Carolina Skov Pedersen
+### Carolina Skov Pedersen
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -139,7 +125,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-#### Daniel Vedin
+### Daniel Vedin
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -153,7 +139,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-#### Marco Villegas Tello
+### Marco Villegas Tello
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -165,7 +151,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-#### Lisa Westlund
+### Lisa Westlund
 
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
@@ -177,7 +163,6 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |…|…|…|
 |   |Summa|15|
 
-
-### Risker som ska hanteras under iterationen
+## Risker som ska hanteras under iterationen
 
 Största risken just nu är huruvida vi kommer kunna skapa en applikation för iOS eller inte då det kostar en del pengar att ha en applikation uppe på AppStore. Vi kommer diskutera en möjlig lösning med kunden.
