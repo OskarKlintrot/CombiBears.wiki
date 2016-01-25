@@ -162,6 +162,8 @@ Backup kontakt:  Hanna.palmer@lnu.se
 
 ## Projektorganisation
 
+![Projektorganisationen](Projektplan.png)
+
 ### Ansvarsfördelning
 
 #### Ansvar som är lika för alla roller
