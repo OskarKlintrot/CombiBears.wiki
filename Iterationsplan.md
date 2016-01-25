@@ -23,6 +23,10 @@ Under första veckan har vi startat upp projektet. Vi har haft diskussioner krin
 
 #### Testansvariga
 
+### Mål med kommande iteration
+
+Vi siktar på att få kraven klara samt färdigställa visionen. Mycket tid kommer även att läggas på att skapa grafik då vi inte kan börja koda så mycket än. I slutet av iterationen vill vi även ha en Hello World-applikation med den teknik som ska användas.
+
 ### Tidsrapportering
 
 #### Ingela Bladh    
@@ -175,3 +179,5 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 
 
 ### Risker som ska hanteras under iterationen
+
+Största risken just nu är huruvida vi kommer kunna skapa en applikation för iOS eller inte då det kostar en del pengar att ha en applikation uppe på AppStore. Vi kommer diskutera en möjlig lösning med kunden.
