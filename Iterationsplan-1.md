@@ -6,7 +6,7 @@ Under första veckan har vi startat upp projektet. Vi har haft diskussioner krin
 ### Tekniskt ansvariga
 
 ### Kund-/kravansvariga
-Vi tog första kundkontakten och började höra oss för angående baskraven i applikationen. Vi förmedlade svar från kunden till resten av gruppen. Vi började utforma visionsdokumentet och baskraven. Vi fastställde tider för leveransmöten med kunden. 
+Vi tog första kundkontakten och började höra oss för angående baskraven i applikationen. Vi förmedlade svar från kunden till resten av gruppen. Vi började utforma visionsdokumentet och baskraven. Vi fastställde tider för leveransmöten med kunden. Vi tycker att samarbete med varandra och kunden har fungerat bra hittills. 
 
 ### Testansvariga
 
