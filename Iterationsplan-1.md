@@ -8,6 +8,7 @@ Under första veckan har vi startat upp projektet. Vi har haft diskussioner krin
 Påbörjade forskning, diskussion och dokumentation kring ramverk och teknologier (javascript). Ett preliminärt klassdiagram skapades.
 
 ### Kund-/kravansvariga
+Vi tog första kundkontakten och började höra oss för angående baskraven i applikationen. Vi förmedlade svar från kunden till resten av gruppen. Vi började utforma visionsdokumentet och baskraven. Vi fastställde tider för leveransmöten med kunden. Vi tycker att samarbete med varandra och kunden har fungerat bra hittills. 
 
 ### Testansvariga
 
