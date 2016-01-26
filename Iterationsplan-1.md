@@ -5,6 +5,8 @@ Under första veckan har vi startat upp projektet. Vi har haft diskussioner krin
 
 ### Tekniskt ansvariga
 
+Påbörjade forskning, diskussion och dokumentation kring ramverk och teknologier (javascript). Ett preliminärt klassdiagram skapades.
+
 ### Kund-/kravansvariga
 
 ### Testansvariga
