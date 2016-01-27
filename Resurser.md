@@ -4,6 +4,7 @@
 ## Github
 
 ### Guider
+ - [Basic Branching and Merging](http://www.git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
  - [Resolving Conflicts](http://githowto.com/resolving_conflicts)
  - [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
