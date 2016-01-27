@@ -133,14 +133,13 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |PB |Uppgift|Skattad tid (h)|
 |---|-------|--------------:|
 |   |Iterationsplaneringsmöte|2|
-|   |Grafik|6|
-|   |Kravspecifikation|1|
+|   |Testriktlinjer|1|
+|   |Testprotokollsmall|3|
 |   |Teknikval|2|
-|   |Vision|2|
-|   |Wireframe|2|
-|   |UI Skiss|2|
+|   |Testfall|2|
+|   |Domänmodell|4|
 |…|…|…|
-|   |Summa|15|
+|   |Summa|14|
 
 ### Marco Villegas Tello
 
@@ -151,6 +150,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |   |Domän modell|3|
 |   |Teknikval|2|
 |   |Testriktlinjer|1|
+|   |Användarfall|4|
 |…|…|…|
 |   |Summa|15|
 
@@ -160,7 +160,7 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 |---|-------|--------------:|
 |   |Iterationsplaneringsmöte|2|
 |   |Grafik|5|
-|   |UI Skiss|6|
+|   |UI Skiss|4|
 |   |Teknikval|2|
 |   |Wireframe|2|
 |…|…|…|
