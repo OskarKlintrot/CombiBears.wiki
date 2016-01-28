@@ -15,5 +15,13 @@
 ### Guider
  - [Build Better Software With Trello](http://buildbettersoftware.com/with-trello/)
 
+## Teknik
+ - [React docs](https://facebook.github.io/react/docs/getting-started.html)
+ - [Redux docs](http://redux.js.org/)
+ - [React Webpack Cookbook](http://christianalfoni.github.io/react-webpack-cookbook/)
+ - [Redux TodoMVC](https://github.com/rackt/redux/tree/master/examples/todomvc)
+ - [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html)
+ - [Jest (för att enhetstesta React-komponenter)](https://facebook.github.io/jest/)
+
 ## Miscellaneous
  - [Förra årets rapport från samma uppdragsgivare](http://orion.lnu.se/pub/education/course/1DV411/vt16/Slutrapporter/2015/Matematikdidaktik.pdf)
