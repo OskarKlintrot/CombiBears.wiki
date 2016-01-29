@@ -8,7 +8,7 @@ Under första veckan har vi startat upp projektet. Vi har haft diskussioner krin
 Påbörjade forskning, diskussion och dokumentation kring ramverk och teknologier (javascript). Ett preliminärt klassdiagram skapades.
 
 ### Kund-/kravansvariga
-Vi tog första kundkontakten och började höra oss för angående baskraven i applikationen. Vi förmedlade svar från kunden till resten av gruppen. Vi började utforma visionsdokumentet och baskraven. Vi fastställde tider för leveransmöten med kunden. Vi tycker att samarbete med varandra och kunden har fungerat bra hittills. 
+Vi tog första kundkontakten och började höra oss för angående baskraven i applikationen. Vi förmedlade svar från kunden till resten av gruppen. Vi började utforma visionsdokumentet och baskraven. Vi fastställde tider för leveransmöten med kunden. Vi tycker att samarbete med varandra och kunden har fungerat bra hittills.
 
 ### Testansvariga
 
@@ -22,18 +22,18 @@ Vi siktar på att få kraven klara samt färdigställa visionen. Mycket tid komm
 https://docs.google.com/spreadsheets/d/1R9BOMjuRQghdHxSlpB9Dq5VFcS7oSyqwnjLR9tRV0oM/edit#gid=0
 
 ### Oskar Klintrot    
-|PB |Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
-|---|-------|------|--------------:|--------------:|
-|   |Introduktionsföreläsning|Avslutat|2|1|
-|   |Slackmöte|Avslutat|1|1.25|
-|   |Uppstartsmöte|Avslutat|3|2.5|
-|   |Läsning av tidigare rapporter|Avslutat|1|0.5|
-|   |Projektledarmöte|Avslutat|5|5|
-|   |Uppdatera dokumentationen|Avslutat|1|2|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|----|-------|------|--------------:|--------------:|
+|    |Introduktionsföreläsning|Avslutat|2|1|
+|    |Slackmöte|Avslutat|1|1.25|
+|    |Uppstartsmöte|Avslutat|3|2.5|
+|    |Läsning av tidigare rapporter|Avslutat|1|0.5|
+|    |Projektledarmöte|Avslutat|5|5|
+|    |Uppdatera dokumentationen|Avslutat|1|2|
 |…|…|…|…|…|
-|   |Summa| |13|12.25|
-|   |Tid sedan föregående iteration| | |0|
-|   |Tid totalt i projektet| | |12.25|
+|    |Summa| |13|12.25|
+|    |Tid sedan föregående iteration| | |0|
+|    |Tid totalt i projektet| | |12.25|
 
 ### Micael Persson    
 https://docs.google.com/spreadsheets/d/1_jQCe0Y6Wln-7jERev5cCCaB4Xh1DnwmG00THrMG8aw/edit#gid=0
@@ -41,15 +41,15 @@ https://docs.google.com/spreadsheets/d/1_jQCe0Y6Wln-7jERev5cCCaB4Xh1DnwmG00THrMG
 ### Johnny Pesola    
 https://docs.google.com/spreadsheets/d/1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElMj1U/edit#gid=0    
 
-|PB |Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
-|---|-------|------|--------------:|--------------:|
-|   |Slackmöte|Avslutat|1|1.25|
-|   |Klassdiagram|Avslutat|2|2.25|
-|   |Mindmap: Val av ramverk|Avslutat|1|0.5|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|----|-------|------|--------------:|--------------:|
+|    |Slackmöte|Avslutat|1|1.25|
+|    |Klassdiagram|Avslutat|2|2.25|
+|    |Mindmap: Val av ramverk|Avslutat|1|0.5|
 |…|…|…|…|…|
-|   |Summa| |4|4|
-|   |Tid sedan föregående iteration| | |0|
-|   |Tid totalt i projektet| | |4|
+|    |Summa| |4|4|
+|    |Tid sedan föregående iteration| | |0|
+|    |Tid totalt i projektet| | |4|
 
 ### Carolina Skov Pedersen    
 https://docs.google.com/spreadsheets/d/1lsNO-wwSvpC-ZTZA4Wwrlk5U-K9uInLj0nvfgXSaU2w/edit#gid=0
@@ -67,104 +67,104 @@ https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5
 
 ### Ingela Bladh
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Wireframe|2|
-|   |Kravspecifikation|1|
-|   |Användarfall|4|
-|   |Vision|4|
-|   |Teknikval|2|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Wireframe|2|
+|    |Kravspecifikation|1|
+|    |Användarfall|4|
+|    |Vision|4|
+|    |Teknikval|2|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 ### Oskar Klintrot
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Arkitektur|4|
-|   |Grundapplikation|4|
-|   |Spara|3|
-|   |Teknikval|2|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Arkitektur|4|
+|    |Grundapplikation|4|
+|    |Spara|3|
+|    |Teknikval|2|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 
 ### Micael Persson
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Domän modell|4|
-|   |Grundapplikation|3|
-|   |Teknikval|6|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Domän modell|4|
+|    |Grundapplikation|3|
+|    |Teknikval|6|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 ### Johnny Pesola
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Grafik|2|
-|   |Grundapplikation|3|
-|   |Teknikval|6|
-|   |Spara|1|
-|   |UI Skiss|1|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Grafik|2|
+|    |Grundapplikation|3|
+|    |Teknikval|6|
+|    |Spara|1|
+|    |UI Skiss|1|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 ### Carolina Skov Pedersen
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Grafik|2|
-|   |Grundapplikation|3|
-|   |Teknikval|6|
-|   |Spara|1|
-|   |UI Skiss|1|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Grafik|2|
+|    |Grundapplikation|3|
+|    |Teknikval|6|
+|    |Spara|1|
+|    |UI Skiss|1|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 ### Daniel Vedin
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Testriktlinjer|1|
-|   |Testprotokollsmall|3|
-|   |Teknikval|2|
-|   |Testfall|2|
-|   |Domänmodell|4|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Testriktlinjer|1|
+|    |Testprotokollsmall|3|
+|    |Teknikval|2|
+|    |Testfall|2|
+|    |Domänmodell|4|
 |…|…|…|
-|   |Summa|14|
+|    |Summa|14|
 
 ### Marco Villegas Tello
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Testprotokolls mall|3|
-|   |Domän modell|3|
-|   |Teknikval|2|
-|   |Testriktlinjer|1|
-|   |Användarfall|4|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Testprotokolls mall|3|
+|    |Domän modell|3|
+|    |Teknikval|2|
+|    |Testriktlinjer|1|
+|    |Användarfall|4|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 ### Lisa Westlund
 
-|PB |Uppgift|Skattad tid (h)|
-|---|-------|--------------:|
-|   |Iterationsplaneringsmöte|2|
-|   |Grafik|5|
-|   |UI Skiss|4|
-|   |Teknikval|2|
-|   |Wireframe|2|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|    |Grafik|5|
+|    |UI Skiss|4|
+|    |Teknikval|2|
+|    |Wireframe|2|
 |…|…|…|
-|   |Summa|15|
+|    |Summa|15|
 
 ## Risker som ska hanteras under iterationen
 
