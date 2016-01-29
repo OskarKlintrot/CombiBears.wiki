@@ -1,0 +1,19 @@
+# Testfallsmall
+#### Testfallskod: Testfalls Titel
+Krav1(, Krav2, Krav3)
+
+Ev. förkrav eller speciell konfiguration av testmiljön.
+
+Indata specifikation, d.v.s. vilken indata skall användas
+
+Utdata specifikation, d.v.s. vilken utdata förväntas
+
+Steg för steg beskrivning hur testfallet genomförs, optimalt är att kunna referera till ett användarfall:
+
+* Steg 1
+* Steg 2
+    * Steg 2.1
+        * Steg 2.1.1
+* ...
+
+Ev. kontroll av efterkrav, t.ex. hur man kontrollerar att databasen är uppdaterad.
