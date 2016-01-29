@@ -1,4 +1,7 @@
 # Testfallsmall
+
+Placera nedan i en testspecifikation. Se [[testspecifikationsmallen|Testspecifikationsmall]].
+
 #### Testfallskod: Testfalls Titel
 Krav1(, Krav2, Krav3)
 
