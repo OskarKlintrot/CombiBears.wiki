@@ -34,7 +34,6 @@
 |    |Wireframe|Avslutat|2|2:15|
 |    |Sammanställning av frågor inför kundmöte|Avslutat||00:15|
 |    |Användarfall|Pågående|4|2|
-
 |    |Summa| |15|18|
 |    |Tid sedan föregående iteration| | |7|
 |    |Tid totalt i projektet| | |25|
