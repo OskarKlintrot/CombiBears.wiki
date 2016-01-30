@@ -21,11 +21,23 @@
 
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
-|…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Iterationsplaneringsmöte 1|Avslutat|2|02:15|
+|    |Handledarmöte|Avslutat|00:30|00:30|
+|    |Teknikval|Avslutat|2|2|
+|    |Daily Scrum|Avslutat|1|00:45|
+|    |Kravspecifikation|Pågående|1|2:30|
+|    |Iterationsanalys|Avslutat||00:15|
+|    |Vision|Pågående|4|3|
+|    |Teknikvalsmöte|Avslutat||1|
+|    |Anteckningar Teknikvalsmöte|Avslutat||00:15|
+|    |Grafikmöte|Avslutat||1|
+|    |Wireframe|Avslutat|2|2:15|
+|    |Sammanställning av frågor inför kundmöte|Avslutat||00:15|
+|    |Användarfall|Pågående|4|2|
+
+|    |Summa| |15|18|
+|    |Tid sedan föregående iteration| | |7|
+|    |Tid totalt i projektet| | |25|
 
 
 ### Oskar Klintrot    
