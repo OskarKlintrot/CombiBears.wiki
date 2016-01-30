@@ -24,9 +24,7 @@ Lisa Westlund, lw222gu, lw222gu@student.lnu.se
 Kunden är professor i matematikdidaktik och vill ha en applikation som hjälper barn i åldrarna 6-9 år att träna/utforska det matematiska området kombinatorik och då specifikt permutationer med n = 2/3/4. Kunden har inte hittat någon applikation för yngre barn som adresserar detta område, därav anledningen till att de anmälde sin idé till den här kursen.
 
 ## Projektets övergripande mål
-Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att lära sig kombinatorik på ett pedagogiskt och barnvänligt sätt, utan att förlita sig på skriftliga instruktioner.
-
-Applikationen ska fungera till iPad, fungera i offline läge och ska helst gå att ladda ner ifrån AppStore.
+Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att lära sig kombinatorik på ett pedagogiskt och barnvänligt sätt, utan att förlita sig på skriftliga instruktioner. Applikationen ska fungera till iPad, fungera i offline läge och ska helst gå att ladda ner ifrån AppStore.
 
 ## Resurser
 
