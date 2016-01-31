@@ -35,8 +35,21 @@ https://docs.google.com/spreadsheets/d/1R9BOMjuRQghdHxSlpB9Dq5VFcS7oSyqwnjLR9tRV
 |    |Tid sedan föregående iteration| | |0|
 |    |Tid totalt i projektet| | |12.25|
 
-### Micael Persson    
-https://docs.google.com/spreadsheets/d/1_jQCe0Y6Wln-7jERev5cCCaB4Xh1DnwmG00THrMG8aw/edit#gid=0
+### Micael Persson      
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------:|
+|    |Kursintro + diskussion på slack|Avslutat|0|2:00|
+|    |Läsning av gamla rapporter|Avslutat|0|1:15|
+|    |Research TrackingTime.co|Avslutat|0|0:30|
+|    |Uppstartsmöte|Avslutat|0|2:30|
+|    |Tekniskt gruppmöte|Avslutat|0|0:30|
+|    |Trello-process|Avslutat|0|1:30|
+|    |Git-process|Avslutat|0|1:00|
+|…|…|…|…|…|
+|    |Summa| |0|9:15|
+|    |Tid sedan föregående iteration| | |0|
+|    |Tid totalt i projektet| | |9:15|
+
 
 ### Johnny Pesola    
 https://docs.google.com/spreadsheets/d/1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElMj1U/edit#gid=0    
