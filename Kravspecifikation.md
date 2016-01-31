@@ -1,0 +1,1 @@
+[Kravspecifikation](https://docs.google.com/spreadsheets/d/1wGezwLxuIgTNCkU1yd6ybrBtiDapaQIkudNWbRwNrjw/edit?usp=sharing)
