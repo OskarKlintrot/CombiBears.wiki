@@ -4,7 +4,7 @@ Jorryt van Bommel, som är anställd som forskare i matematikdidaktik vid Karlst
 Önskemålet är att barnen skall använda sig av appen för att placera ut ett valt antal nallebjörnar på en soffa med ett valt antal sittplatser, för att på så sätt kunna skapa så många sitt-kombinationer som möjligt.
 Kunden (Jorryt van Bommel) har inte lyckats hitta någon sådan app för den här åldersgruppen, därav uppkomsten till det här projektet.  
 ## Liknande applikationer
-Det finns en del applikationer som tar upp kombinatorik och permutationer, till exempel EZ Permutations Combinations & Probability Lite [1], Probability Pro[2], Algebra 2 Regents Buddy[3] och Learn Math via Videos by GoLearningBus[4]. Dessa applikationer är dock inte anpassade för barn i åldersgruppen 6-9 år, och de fokuserar inte enbart på problemet att hitta alla olika ordningar i vilken en grupp objekt kan placeras.  
+Det finns en del applikationer som tar upp kombinatorik och permutationer, till exempel EZ Permutations Combinations & Probability Lite [1], Probability Pro [2], Algebra 2 Regents Buddy [3] och Learn Math via Videos by GoLearningBus [4]. Dessa applikationer är dock inte anpassade för barn i åldersgruppen 6-9 år, och de fokuserar inte enbart på problemet att hitta alla olika ordningar i vilken en grupp objekt kan placeras.  
  
 ## Användargrupper
 + Elever i åldersgruppen 6-9 år  
