@@ -65,8 +65,8 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |    |Administration|Avslutat|0:30|0:30|
 |…|…|…|…|…|
 |    |Summa| |18:00|17:00|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |17:00|
+|    |Tid sedan föregående iteration| | |9:15|
+|    |Tid totalt i projektet| | |26:15|
 
 
 ### Johnny Pesola    
