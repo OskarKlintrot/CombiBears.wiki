@@ -87,10 +87,18 @@
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Daily Scrum|Avslutat|00:15|00:15|
+|    |Handledarmöte|Avslutat|00:30|00:30|
+|    |Teknikval|Avslutat|2|01:45|
+|    |Teknikvalsmöte|Avslutat|1|1|
+|    |Testriktlinjer|Avslutat|2|01:30|
+|    |Testmallar|Avslutat|00:30|00:30|
+|    |Testfall|Ej påbörjat|2|0|
+|    |Domän Modell|Avslutat|4|0|
 |…|…|…|…|…|
-|    |Summa| |2|2|
+|    |Summa| |14:25|7:30|
 |    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Tid totalt i projektet| | |7:30|
 
 
 ### Marco Villegas Tello    
