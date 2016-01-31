@@ -98,7 +98,7 @@
 |…|…|…|…|…|
 |    |Summa| |14:25|7:30|
 |    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |7:30|
+|    |Tid totalt i projektet| | |07:30|
 
 
 ### Marco Villegas Tello    
