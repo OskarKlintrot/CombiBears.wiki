@@ -24,7 +24,7 @@ Kraven på att applikationen ska fungera på en iPad och fungera i offline-läge
 3. Applikationen ska fungera i offline-läge  
 4. Layouten ska vara barnvänlig (inga skriftliga instruktioner)  
 
- | 
+Nr | Fotnoter 
 ---|:---
 [1]|<https://itunes.apple.com/se/app/ez-permutations-combinations/id735754535?mt=8>
 [2]|<https://itunes.apple.com/se/app/probability-pro/id345326062?mt=8>
