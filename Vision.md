@@ -7,11 +7,11 @@ Kunden (Jorryt van Bommel) har inte lyckats hitta någon sådan app för den hä
 Det finns en del applikationer som tar upp kombinatorik och permutationer, till exempel EZ Permutations Combinations & Probability Lite, Probability Pro, Algebra 2 Regents Buddy och Learn Math via Videos by GoLearningBus. Dessa applikationer är dock inte anpassade för barn i åldersgruppen 6-9 år, och de fokuserar inte enbart på problemet att hitta alla olika ordningar i vilken en grupp objekt kan placeras.  
 ## Användargrupper
 + Elever i åldersgruppen 6-9 år.
-+ Framtida utvecklare
++ Framtida utvecklare  
 ## Intressenter
 + Forskare i matematikdidaktik
 + Lärare
-+ Föräldrar
++ Föräldrar  
 ## Valda tekniker
 Kraven på att applikationen ska fungera på en iPad och fungera i offline-läge har påverkat vårt val av teknik. Vi kommer att använda oss av Javascript-biblioteken React och Pixi, eftersom dessa passar bra till att skapa sådana applikationer, samt öppnar upp möjligheten för mer utförlig grafisk utveckling.  
 ## Baskrav
