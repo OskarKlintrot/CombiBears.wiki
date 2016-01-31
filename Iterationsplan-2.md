@@ -4,7 +4,8 @@
 
 
 ### Tekniskt ansvariga
-
+React + Redux + pixi.js har valts som ramverk. Två domänmodeller har tagits fram. En grundapplikation/boilerplate för projektet är upppladdad på Github.
+Nästa steg blir att börja med en enkel prototyp för att upptäcka eventuella risker med tekniken som valts.
 
 ### Kund-/kravansvariga
 Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har varit på konferens. Vi har dock fått bekräftat att Karlstads Universitet kan stå för kostnaden för distribution av applikationen via App Store. Vi har utformat de första kraven, ett visionsdokument och wireframes. Vi ska presentera vision och wireframes för kunden på kundmötet 1 februari. 
@@ -61,10 +62,11 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |    |Kollat upp React och Redux|Pågår|0|6|
 |    |Domänmodell|Avslutat|4|2:45|
 |    |Grundapplikation|Avslutat|3|0|
+|    |Administration|Avslutat|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |17:30|16:30|
+|    |Summa| |18:00|17:00|
 |    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |16:30|
+|    |Tid totalt i projektet| | |17:00|
 
 
 ### Johnny Pesola    
