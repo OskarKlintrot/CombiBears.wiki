@@ -7,7 +7,7 @@
 
 
 ### Kund-/kravansvariga
-
+Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har varit på konferens. Vi har dock fått bekräftat att Karlstads Universitet kan stå för kostnaden för distribution av applikationen via App Store. Vi har utformat de första kraven, ett visionsdokument och wireframes. Vi ska presentera wireframes för kunden på kundmötet 1 februari. 
 
 ### Testansvariga
 
