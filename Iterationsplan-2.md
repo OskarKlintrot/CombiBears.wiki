@@ -53,11 +53,18 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2|2:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Teknikmöte|Avslutat|1|1|
+|    |Teknikval|Avslutat|6|3:45|
+|    |Daily Scrum|Avslutat|1|0:15|
+|    |Kollat upp React och Redux|Pågår|0|6|
+|    |Domänmodell|Avslutat|4|2:45|
+|    |Grundapplikation|Avslutat|3|0|
 |…|…|…|…|…|
-|    |Summa| |2|2|
+|    |Summa| |17:30|16:30|
 |    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Tid totalt i projektet| | |16:30|
 
 
 ### Johnny Pesola    
