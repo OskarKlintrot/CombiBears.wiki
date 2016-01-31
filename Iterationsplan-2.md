@@ -116,11 +116,17 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
-|…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Iterationsplaneringsmöte 1|Avslutat|2|4.75|
+||Grafik|Pågående|5|1.75|
+||UI-skiss|Pågående|4|4.25|
+||Teknikval|Avslutat|2|3.25|
+||Wireframes|Pågående|2|2.25|
+||Handledarmöte|Avslutat||0.5|
+||Projektledarmöte|Avslutat||0.5|
+||Daily Scrum|Avslutat||0.75|
+|    |Summa| |15|18|
+|    |Tid sedan föregående iteration| | |12|
+|    |Tid totalt i projektet| | |30|
 
 
 ## Iterationsplanering
