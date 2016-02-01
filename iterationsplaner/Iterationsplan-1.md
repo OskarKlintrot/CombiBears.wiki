@@ -65,7 +65,18 @@ https://docs.google.com/spreadsheets/d/1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElM
 |    |Tid totalt i projektet| | |4|
 
 ### Carolina Skov Pedersen    
-https://docs.google.com/spreadsheets/d/1lsNO-wwSvpC-ZTZA4Wwrlk5U-K9uInLj0nvfgXSaU2w/edit#gid=0
+
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|----|-------|------|--------------:|--------------:|
+|    |Kundkontakt. Möte 1|Avslutat|0.5|0.25|
+|    |Organisering av roller etc|Avslutat|2|1.25|
+|    |Uppstarsmöte|Avslutat|2|2.25|
+|    |Kundkontakts-frågor inför projektplan|Avslutat|1|0.45|
+|    |Kundkontakts-frågor. Redigering av Vision, Risklista och Projektplan |Avslutat|1|1|
+|…|…|…|…|…|
+|    |Summa| |6.5|5.5|
+|    |Tid sedan föregående iteration| | |0|
+|    |Tid totalt i projektet| | |5.5|
 
 ### Daniel Vedin    
 https://docs.google.com/spreadsheets/d/13Odof118WKJwmP2VzygPBmZ-srye33rzBcgKo2okYKM/edit#gid=0
