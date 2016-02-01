@@ -117,8 +117,8 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |    |Domän Modell|Avslutat|4:00|0:00|
 |…|…|…|…|…|
 |    |Summa| |14:25|7:30|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |07:30|
+|    |Tid sedan föregående iteration| | |04:15|
+|    |Tid totalt i projektet| | |11:45|
 
 
 ### Marco Villegas Tello    
