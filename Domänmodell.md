@@ -1,8 +1,8 @@
 ﻿## Domänmodell
 
-![Domänmodell](pics/Teddysofa_Domänmodell_enke.png)
+![1Domänmodell](pics/Teddysofa_Domänmodell.png)
 
-![Domänmodell](pics/Teddysofa_Domänmodell_detaljerad.png)
+![2Domänmodell](pics/Teddysofa_Domänmodell_detaljerad.png)
 
 
 
