@@ -103,10 +103,19 @@ Det har gått smidigt den här veckan för oss testansvariga. Vi har skapat mall
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte1|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Teknikval|Avslutat|1:30|1:15|
+|    |Teknikvalsmöte|Avslutat|1:00|1:00|
+|    |Kravspecifikation|Pågående|0:30|0:45|
+|    |Iterationsanalys|Avslutat|0:30|0:15|
+|    |Visionsdokument|Pågående|4:00|1:45|
+|    |Grafik|Pågående|1:00|1:00|
+|    |WireFrame|Pågående|2:00|2:15|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |14:00|11:30|
+|    |Tid sedan föregående iteration| | |6:30|
+|    |Tid totalt i projektet| | |18:00|
 
 
 ### Daniel Vedin    
