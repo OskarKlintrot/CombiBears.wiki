@@ -35,6 +35,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |    |Wireframe|Avslutat|2|2:15|
 |    |Sammanställning av frågor inför kundmöte|Avslutat||00:15|
 |    |Användarfall|Pågående|4|2|
+|…|…|…|…|…|
 |    |Summa| |15|18|
 |    |Tid sedan föregående iteration| | |7|
 |    |Tid totalt i projektet| | |25|
@@ -115,7 +116,6 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2|2|
-|…|…|…|…|…|
 ||Testprotokolls mall|Avslutat|3:00|5:00|
 ||Teknikvals möte|Avslutat|1:00|1:00|
 ||Teknikval|Avslutat|2:00|2:00|
@@ -124,6 +124,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 ||Handledarmöte|Avslutat|0:30|0:30|
 ||Domän modell|Avslutat|3:00|2:00|
 ||Användarfall|Avslutat|4:00|4:30|
+|…|…|…|…|…|
 |    |Summa| |18:30|23:00|
 |    |Tid sedan föregående iteration| | |8|
 |    |Tid totalt i projektet| | |31:00|
@@ -141,6 +142,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 ||Handledarmöte|Avslutat||0:30|
 ||Projektledarmöte|Avslutat||0:30|
 ||Daily Scrum|Avslutat||0:45|
+|…|…|…|…|…|
 |    |Summa| |15|18|
 |    |Tid sedan föregående iteration| | |12|
 |    |Tid totalt i projektet| | |30|
