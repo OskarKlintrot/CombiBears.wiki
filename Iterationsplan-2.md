@@ -8,7 +8,7 @@ React + Redux + pixi.js har valts som ramverk. Två domänmodeller har tagits fr
 Nästa steg blir att börja med en enkel prototyp för att upptäcka eventuella risker med tekniken som valts.
 
 ### Kund-/kravansvariga
-Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har varit på konferens. Vi har dock fått bekräftat att Karlstads Universitet kan stå för kostnaden för distribution av applikationen via App Store. Vi har utformat de första kraven, ett visionsdokument och wireframes. Vi ska presentera vision och wireframes för kunden på kundmötet 1 februari. 
+Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har varit på konferens. Vi har dock fått bekräftat att Karlstads Universitet kan stå för kostnaden för distribution av applikationen via App Store. Vi har utformat de första kraven, ett visionsdokument och wireframes. Vi ska presentera vision och wireframes för kunden på kundmötet 1 februari.
 
 ### Testansvariga
 
@@ -18,7 +18,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 * Fortsätta jobba med grafik
 * Prototyp
 * Presentation
-* 
+*
 
 ## Tidsrapportering
 
@@ -49,11 +49,19 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|4:45|
+|    |Handledarmöte|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Arkitektur|Ej påbörjat|4:00|-|
+|    |Grundapplikation|Avslutad|4:00|7:00|
+|    |Föreläsningsserie|0:00|9:15|
+|    |Projektledaremöte|0:00|0:30|
+|    |Spara|3:00|0:00|
+|    |Teknikval|2:00|4:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |15:30|26:30|
+|    |Tid sedan föregående iteration| | |12:15|
+|    |Tid totalt i projektet| | |38:45|
 
 ### Micael Persson    
 
