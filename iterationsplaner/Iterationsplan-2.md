@@ -164,6 +164,9 @@ Det har gått smidigt den här veckan för oss testansvariga. Vi har skapat mall
 |    |Tid sedan föregående iteration| | |12:00|
 |    |Tid totalt i projektet| | |30:00|
 
+### Burn down chart
+
+![Burn down chart](pics/BurnDownCharts/1.png)
 
 ## Iterationsplanering
 

@@ -103,6 +103,9 @@
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
+### Burn down chart
+
+![Burn down chart](pics/BurnDownCharts/2.png)
 
 ## Iterationsplanering
 
