@@ -1,4 +1,3 @@
-﻿## Domänmodell
 
 ![1Domänmodell](pics/Teddysofa_Domänmodell.png)
 
