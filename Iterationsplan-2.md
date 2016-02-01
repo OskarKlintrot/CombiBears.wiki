@@ -18,36 +18,36 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 * Fortsätta jobba med grafik
 * Prototyp
 * Presentation
-*
+* Börja lära sig React
 
 ## Tidsrapportering
 
 ### Ingela Bladh    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|02:15|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|02:15|
 |    |Handledarmöte|Avslutat|00:30|00:30|
-|    |Teknikval|Avslutat|2|2|
-|    |Daily Scrum|Avslutat|1|00:45|
-|    |Kravspecifikation|Pågående|1|2:30|
+|    |Teknikval|Avslutat|2:00|2:00|
+|    |Daily Scrum|Avslutat|1:00|00:45|
+|    |Kravspecifikation|Pågående|1:00|2:30|
 |    |Iterationsanalys|Avslutat||00:15|
-|    |Vision|Pågående|4|3|
-|    |Teknikvalsmöte|Avslutat||1|
+|    |Vision|Pågående|4:00|3:00|
+|    |Teknikvalsmöte|Avslutat||1:00|
 |    |Anteckningar Teknikvalsmöte|Avslutat||00:15|
-|    |Grafikmöte|Avslutat||1|
-|    |Wireframe|Avslutat|2|2:15|
+|    |Grafikmöte|Avslutat||1:00|
+|    |Wireframe|Avslutat|2:00|2:15|
 |    |Sammanställning av frågor inför kundmöte|Avslutat||00:15|
-|    |Användarfall|Pågående|4|2|
+|    |Användarfall|Pågående|4:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |15|18|
-|    |Tid sedan föregående iteration| | |7|
-|    |Tid totalt i projektet| | |25|
+|    |Summa| |15:00|18:00|
+|    |Tid sedan föregående iteration| | |7:00|
+|    |Tid totalt i projektet| | |25:00|
 
 
 ### Oskar Klintrot    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|4:45|
 |    |Handledarmöte|0:30|0:30|
@@ -65,16 +65,16 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Micael Persson    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2:15|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:15|
 |    |Handledarmöte|Avslutat|0:30|0:30|
-|    |Teknikmöte|Avslutat|1|1|
-|    |Teknikval|Avslutat|6|3:45|
-|    |Daily Scrum|Avslutat|1|0:15|
-|    |Kollat upp React och Redux|Pågår|0|6|
-|    |Domänmodell|Avslutat|4|2:45|
-|    |Grundapplikation|Avslutat|3|0|
+|    |Teknikmöte|Avslutat|1:00|1:00|
+|    |Teknikval|Avslutat|6:00|3:45|
+|    |Daily Scrum|Avslutat|1:00|0:15|
+|    |Kollat upp React och Redux|Pågår|0:00|6:00|
+|    |Domänmodell|Avslutat|4:00|2:45|
+|    |Grundapplikation|Avslutat|3:00|0:00|
 |    |Administration|Avslutat|0:30|0:30|
 |…|…|…|…|…|
 |    |Summa| |18:00|17:00|
@@ -84,50 +84,50 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Johnny Pesola    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Carolina Skov Pedersen    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Daniel Vedin    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |    |Daily Scrum|Avslutat|00:15|00:15|
 |    |Handledarmöte|Avslutat|00:30|00:30|
-|    |Teknikval|Avslutat|2|01:45|
-|    |Teknikvalsmöte|Avslutat|1|1|
-|    |Testriktlinjer|Avslutat|2|01:30|
+|    |Teknikval|Avslutat|2:00|01:45|
+|    |Teknikvalsmöte|Avslutat|1:00|1:00|
+|    |Testriktlinjer|Avslutat|2:00|01:30|
 |    |Testmallar|Avslutat|00:30|00:30|
-|    |Testfall|Ej påbörjat|2|0|
-|    |Domän Modell|Avslutat|4|0|
+|    |Testfall|Ej påbörjat|2:00|0:00|
+|    |Domän Modell|Avslutat|4:00|0:00|
 |…|…|…|…|…|
 |    |Summa| |14:25|7:30|
-|    |Tid sedan föregående iteration| | |0|
+|    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |07:30|
 
 
 ### Marco Villegas Tello    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 ||Testprotokolls mall|Avslutat|3:00|5:00|
 ||Teknikvals möte|Avslutat|1:00|1:00|
 ||Teknikval|Avslutat|2:00|2:00|
@@ -138,26 +138,26 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 ||Användarfall|Avslutat|4:00|4:30|
 |…|…|…|…|…|
 |    |Summa| |18:30|23:00|
-|    |Tid sedan föregående iteration| | |8|
+|    |Tid sedan föregående iteration| | |8:00|
 |    |Tid totalt i projektet| | |31:00|
 
 
 ### Lisa Westlund   
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|4:45|
-||Grafik|Pågående|5|1:45|
-||UI-skiss|Pågående|4|4:15|
-||Teknikval|Avslutat|2|3:15|
-||Wireframes|Pågående|2|2:15|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|4:45|
+||Grafik|Pågående|5:00|1:45|
+||UI-skiss|Pågående|4:00|4:15|
+||Teknikval|Avslutat|2:00|3:15|
+||Wireframes|Pågående|2:00|2:15|
 ||Handledarmöte|Avslutat||0:30|
 ||Projektledarmöte|Avslutat||0:30|
 ||Daily Scrum|Avslutat||0:45|
 |…|…|…|…|…|
-|    |Summa| |15|18|
-|    |Tid sedan föregående iteration| | |12|
-|    |Tid totalt i projektet| | |30|
+|    |Summa| |15:00|18:00|
+|    |Tid sedan föregående iteration| | |12:00|
+|    |Tid totalt i projektet| | |30:00|
 
 
 ## Iterationsplanering
