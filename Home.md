@@ -1,4 +1,4 @@
-# Innehållsförteckning
+﻿# Innehållsförteckning
 
 ## Iterationsplaner
 - [Iterationsplan 1](iterationsplan-1)
@@ -18,6 +18,9 @@
  - [Riktlinjer](riktlinjer)
  - [Risklista](risklista)
  - [Roller](roller)
+
+## Domänmodell
+- [Domänmodell](Domänmodell)
 
 ### Test
   - [Testfallsmall](testfallsmall)
