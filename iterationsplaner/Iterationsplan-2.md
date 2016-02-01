@@ -10,7 +10,7 @@ React + Redux + pixi.js har valts som ramverk. Två domänmodeller har tagits fr
 Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har varit på konferens. Vi har dock fått bekräftat att Karlstads Universitet kan stå för kostnaden för distribution av applikationen via App Store. Vi har utformat de första kraven, ett visionsdokument och wireframes. Vi ska presentera vision och wireframes för kunden på kundmötet 1 februari.
 
 ### Testansvariga
-
+Det har gått smidigt den här veckan för oss testansvariga. Vi har skapat mallar för hur man tester och testrapporter går till samt skrivit riktlinjer för hur dessa används.
 
 ## Mål med kommande iteration
 * Vision signerad
