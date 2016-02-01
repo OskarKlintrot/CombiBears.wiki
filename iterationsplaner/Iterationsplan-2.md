@@ -94,8 +94,8 @@ Det har gått smidigt den här veckan för oss testansvariga. Vi har skapat mall
 |    |UI Skiss|Avslutad|1|0|
 |…|…|…|…|…|
 |    |Summa| |15:00|11:15|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |4:00|
+|    |Tid totalt i projektet| | |15:15|
 
 
 ### Carolina Skov Pedersen    
