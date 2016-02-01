@@ -107,12 +107,12 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|    |Daily Scrum|Avslutat|00:15|00:15|
-|    |Handledarmöte|Avslutat|00:30|00:30|
-|    |Teknikval|Avslutat|2:00|01:45|
+|    |Daily Scrum|Avslutat|0:15|0:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Teknikval|Avslutat|2:00|1:45|
 |    |Teknikvalsmöte|Avslutat|1:00|1:00|
-|    |Testriktlinjer|Avslutat|2:00|01:30|
-|    |Testmallar|Avslutat|00:30|00:30|
+|    |Testriktlinjer|Avslutat|2:00|1:30|
+|    |Testmallar|Avslutat|0:30|0:30|
 |    |Testfall|Ej påbörjat|2:00|0:00|
 |    |Domän Modell|Avslutat|4:00|0:00|
 |…|…|…|…|…|
