@@ -19,13 +19,13 @@
  - [Risklista](risklista)
  - [Roller](roller)
 
-## Domänmodell
-- [Domänmodell](Domänmodell)
-
 ### Test
   - [Testfallsmall](testfallsmall)
   - [Testrapportsmall](testrapportsmall)
   - [Testriktlinjer](testriktlinjer)
   - [Testspecifikationsmall](testspecifikationsmall)
+
+## Arkitektur
+  - [Domänmodell](Domänmodell)
 
 ## Testrapporter
