@@ -76,6 +76,10 @@ https://docs.google.com/spreadsheets/d/1e8QNO6mM7XFveGk3tGIbmZe0m2N42_po6d3T1mgG
 ### Lisa Westlund   
 https://docs.google.com/spreadsheets/d/1jHn3t-xBXtWFyjK31VILQDKc-U-YWMfLlawOwDQ5Bmo/edit#gid=0
 
+### Burn down chart
+
+![Burn down chart](pics/BurnDownCharts/0.png)
+
 ## Iterationsplanering
 
 ### Ingela Bladh

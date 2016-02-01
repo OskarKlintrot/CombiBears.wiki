@@ -160,7 +160,7 @@ Backup kontakt:  Hanna.palmer@lnu.se
 
 ## Projektorganisation
 
-![Projektorganisationen](Projektplan.png)
+![Projektorganisationen](pics/Projektplan.png)
 
 ### Ansvarsfördelning
 
