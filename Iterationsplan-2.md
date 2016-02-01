@@ -116,9 +116,17 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2|2|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+||Testprotokolls mall|Avslutat|3:00|5:00|
+||Teknikvals möte|Avslutat|1:00|1:00|
+||Teknikval|Avslutat|2:00|2:00|
+||Testriktlinjer|Avslutat|1:00|5:00|
+||pixi.js test||2:00|1:25|
+||Handledarmöte|Avslutat|0:30|0:30|
+||Domän modell|Avslutat|3:00|2:00|
+||Användarfall|Avslutat|4:00|4:30|
+|    |Summa| |18:30|22:55|
+|    |Tid sedan föregående iteration| | |8|
+|    |Tid totalt i projektet| | |30:55|
 
 
 ### Lisa Westlund   
