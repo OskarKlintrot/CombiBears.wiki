@@ -120,27 +120,27 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 ||Teknikvals möte|Avslutat|1:00|1:00|
 ||Teknikval|Avslutat|2:00|2:00|
 ||Testriktlinjer|Avslutat|1:00|5:00|
-||pixi.js test||2:00|1:25|
+||pixi.js test||2:00|1:30|
 ||Handledarmöte|Avslutat|0:30|0:30|
 ||Domän modell|Avslutat|3:00|2:00|
 ||Användarfall|Avslutat|4:00|4:30|
-|    |Summa| |18:30|22:55|
+|    |Summa| |18:30|23:00|
 |    |Tid sedan föregående iteration| | |8|
-|    |Tid totalt i projektet| | |30:55|
+|    |Tid totalt i projektet| | |31:00|
 
 
 ### Lisa Westlund   
 
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|4.75|
-||Grafik|Pågående|5|1.75|
-||UI-skiss|Pågående|4|4.25|
-||Teknikval|Avslutat|2|3.25|
-||Wireframes|Pågående|2|2.25|
-||Handledarmöte|Avslutat||0.5|
-||Projektledarmöte|Avslutat||0.5|
-||Daily Scrum|Avslutat||0.75|
+|    |Iterationsplaneringsmöte 1|Avslutat|2|4:45|
+||Grafik|Pågående|5|1:45|
+||UI-skiss|Pågående|4|4:15|
+||Teknikval|Avslutat|2|3:15|
+||Wireframes|Pågående|2|2:15|
+||Handledarmöte|Avslutat||0:30|
+||Projektledarmöte|Avslutat||0:30|
+||Daily Scrum|Avslutat||0:45|
 |    |Summa| |15|18|
 |    |Tid sedan föregående iteration| | |12|
 |    |Tid totalt i projektet| | |30|
