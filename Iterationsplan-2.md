@@ -14,7 +14,11 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 
 ## Mål med kommande iteration
-
+* Vision signerad
+* Fortsätta jobba med grafik
+* Prototyp
+* Presentation
+* 
 
 ## Tidsrapportering
 
