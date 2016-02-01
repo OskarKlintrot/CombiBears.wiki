@@ -1,7 +1,7 @@
 ## Analyser av föregående iteration
 
 ### Projektledare
-
+Under iteration 1 har gruppen arbetat mycket med grafiken. En hello world-applikation finns på plats, samt byggprocessen. Arbetet flyter på bra.
 
 ### Tekniskt ansvariga
 React + Redux + pixi.js har valts som ramverk. Två domänmodeller har tagits fram. En grundapplikation/boilerplate för projektet är upppladdad på Github.
