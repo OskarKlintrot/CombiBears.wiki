@@ -24,7 +24,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Ingela Bladh    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|02:15|
 |    |Handledarmöte|Avslutat|00:30|00:30|
@@ -47,7 +47,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Oskar Klintrot    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|4:45|
 |    |Handledarmöte|0:30|0:30|
@@ -65,7 +65,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Micael Persson    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:15|
 |    |Handledarmöte|Avslutat|0:30|0:30|
@@ -84,7 +84,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Johnny Pesola    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
@@ -95,7 +95,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Carolina Skov Pedersen    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
@@ -106,7 +106,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Daniel Vedin    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |    |Daily Scrum|Avslutat|00:15|00:15|
@@ -125,7 +125,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Marco Villegas Tello    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 ||Testprotokolls mall|Avslutat|3:00|5:00|
@@ -144,7 +144,7 @@ Vi har inte haft så mycket kontakt med kunden denna vecka eftersom hon har vari
 
 ### Lisa Westlund   
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h:mm)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|4:45|
 ||Grafik|Pågående|5:00|1:45|

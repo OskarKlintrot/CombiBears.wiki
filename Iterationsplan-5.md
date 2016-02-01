@@ -19,89 +19,89 @@
 
 ### Ingela Bladh    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Oskar Klintrot    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 ### Micael Persson    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Johnny Pesola    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Carolina Skov Pedersen    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Daniel Vedin    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Marco Villegas Tello    
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ### Lisa Westlund   
 
-|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2|2|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2|2|
-|    |Tid sedan föregående iteration| | |0|
-|    |Tid totalt i projektet| | |0|
+|    |Summa| |2:00|2:00|
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
 
 ## Iterationsplanering
