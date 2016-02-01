@@ -84,9 +84,16 @@ Det har gått smidigt den här veckan för oss testansvariga. Vi har skapat mall
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Teknikval|Avslutat|6|6|
+|    |Daily scrum|Avslutat|0:30|0:30|
+|    |Grafik|Avslutat|2|2|
+|    |Grundapplikation|Pågående|3|0|
+|    |Spara|Pågående|1|0|
+|    |UI Skiss|Avslutad|1|0|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
+|    |Summa| |15:00|11:15|
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
