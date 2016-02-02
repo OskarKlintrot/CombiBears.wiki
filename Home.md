@@ -12,7 +12,7 @@
 
 ## Projektstyrning
  - [Projektplan](projektplan)
- - [Vision](vision)
+ - [Vision](vision.pdf)
  - [Kravspecifikation](kravspecifikation)
  - [Resurser](resurser)
  - [Riktlinjer](riktlinjer)
