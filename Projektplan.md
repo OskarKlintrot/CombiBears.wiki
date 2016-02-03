@@ -148,10 +148,10 @@ Applikationen kommer att bestå utav enbart en sida.
 I början av varje iteration hålls ett möte över Skype för att planera kommande iteration. Varje morgon hålls Daily Scrum-möten där projektets status stäms av och eventuella frågetecken reds ut. Övriga diskussioner sker via gruppens kanal på Slack.
 
 ### Extern kommunikation med kunden
-Leverans & Uppdateringsmöten varje måndag eftermiddag kl. 15.15
+Leverans & Uppdateringsmöten varje måndag eftermiddag kl. 15.15  
 Kommunikationssätt: Skypesamtal
 
-Eventuella extramöten på torsdagseftermiddagar (när som helst)
+Eventuella extramöten på torsdagseftermiddagar (när som helst)  
 Kommunikationssätt: Chatt eller E-post, Skypesamtal vid behov
 
 Kunden ej tillgänglig under v.4 (ons-fre, pga konferens) samt sportlovsveckan, v.9
