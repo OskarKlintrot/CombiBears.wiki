@@ -1,5 +1,4 @@
-# Användningsfall 1
-Starta en spelomgång
+# Användningsfall 1 - Starta en spelomgång
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -22,8 +21,7 @@ Applikationen har räknat ut alla möjliga kombinationer för det valda antalet 
 3. Aktören väljer en soffa (användningsfall 3)
 4. Applikationen har räknat ut alla möjliga kombinationer för det valda antalet björnar och den valda soffan och visar spelplanen; en soffa i mitten och de björnar man valt att spela med i nedre vänstra kanten
 
-# Användningsfall 2
-Välja antal björnar att spela med (2-4 st)
+# Användningsfall 2 - Välja antal björnar att spela med (2-4 st)
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -63,8 +61,7 @@ Applikationen visar de 2-4 olikfärgade björnar som har valts
 5. Björnen blir vit igen och färgen som björnen hade är inte längre överkryssad i paletten
 (Tillbaks till steg 1)  
 
-# Användningsfall 3
-Välja en soffa att spela med (2-4 platser)
+# Användningsfall 3 - Välja en soffa att spela med (2-4 platser)
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -93,8 +90,7 @@ Applikationen visar en soffa med 2-4 platser
 1. Aktören väljer en soffa med 4 platser på soffan att spela med genom att klicka på kudden längst till höger
 2. Applikationen visar en soffa med 4 platser  
 
-# Användningsfall 4
-Avsluta en spelomgång
+# Användningsfall 4 - Avsluta en spelomgång
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -120,8 +116,7 @@ Den pågående spelomgången är avslutad och applikationen visar menyn
 6. Aktören trycker på Ny soffa-knappen
 7. Den pågående spelomgången avslutas och applikationen visar menyn  
 
-# Användningsfall 5
-Placera en björn på soffan under en spelomgång
+# Användningsfall 5 - Placera en björn på soffan under en spelomgång
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -147,8 +142,7 @@ Björnen har flyttats till soffan
 6. Aktören flyttar en av björnarna från sin position till en tom plats i soffan
 7. Björnen har flyttats till soffan  
 
-# Användningsfall 6
-Ta bort en eller flera björnar från soffan under en spelomgång
+# Användningsfall 6 - Ta bort en eller flera björnar från soffan under en spelomgång
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -182,8 +176,7 @@ En eller flera björnar har flyttats tillbaks från soffan till sina platshålla
 10. Aktören klickar på “Börja om”-knappen
 11. De två björnar som var placerade i soffan har flyttats till sina platshållare och soffan är tom  
 
-# Användningsfall 7
-Spara en kombination (av björnar på soffan) under en spelomgång
+# Användningsfall 7 - Spara en kombination (av björnar på soffan) under en spelomgång
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -232,8 +225,7 @@ Kombinationen är sparad, soffan är tom igen och den sparade kombinationen kan 
 6. Aktören placerar ut björnarna på soffan och trycker på Spara-knappen (knapp får ej ha text)
 7. Ett fel uppstår när  aktören försöker spara. Aktören får  reda på att kombinationen inte är sparad (ej bestämt hur denna feedback ska ges)  
 
-# Användningsfall 8
-Visa alla sparade kombinationer
+# Användningsfall 8 - Visa alla sparade kombinationer
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -258,8 +250,7 @@ Aktörens alla sparade kombinationer visas i en minimerbar lista
 5. Aktören drar knappen till vänster om listan över sparade kombinationer åt vänster
 6. Listan över sparade kombinationer expanderas från höger till vänster. En knapp som kan dras åt höger för att minimera listan igen visas till vänster  
 
-# Användningsfall 9
-Visa resultat
+# Användningsfall 9 - Visa resultat
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
@@ -284,8 +275,7 @@ Aktörens sparade kombinationer, och en mätare som visar hur många aktören hi
 5. Aktören trycker på Visa resultat-knappen (knapp får ej ha text)
 6. Aktörens sparade kombinationer, och en mätare som visar hur många aktören hittade av hur många möjliga, visas. En Visa lösning-knapp, Ny soffa-knapp och Fortsätt spelomgång-knapp visas också (knappar får ej ha text)  
 
-# Användningsfall 10
-Visa lösning
+# Användningsfall 10 - Visa lösning
  
 ## Baskrav
 1. I applikationen ska man kunna placera ut olikfärgade björnar i en soffa och när man slutat spela få reda på om man hittat alla olika sätt björnarna kan placeras i soffan på
