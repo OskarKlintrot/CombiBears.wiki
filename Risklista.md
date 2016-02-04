@@ -87,4 +87,12 @@ Kunden ändrar till exempel baskraven under projektets gång, eller vill lägga 
 * Sannolikhetsstrategi: Inget vi kan påverka.
 * Konsekvensstrategi: Diskutera hur en alternativ webb app kan se ut.
 
+## 10. Pixi.js fungerar inte med React
+* Sannolikhet: 2
+* Konsekvens: 5
+* Prioritet: 5
+* Bevakningsstrategi: Detta undersöks i applikationsprototypen som byggs
+* Sannolikhetsstrategi: Inget vi kan påverka.
+* Konsekvensstrategi: Diskutera om vi ska stryka pixi eller react.
+
 # Stängda risker
