@@ -14,6 +14,7 @@
  - [Projektplan](projektplan)
  - [Vision](Vision.pdf)
  - [Kravspecifikation](kravspecifikation)
+ - [Användarfall](Användarfall)
  - [Resurser](resurser)
  - [Riktlinjer](riktlinjer)
  - [Risklista](risklista)
