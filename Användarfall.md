@@ -49,16 +49,16 @@ Applikationen visar de 2-4 olikfärgade björnar som har valts
 8. Applikationen visar 2 björnar i olika färger
  
 ## Alternativt scenario 1
-7 Aktören väljer att spela med 3 björnar
+7 Aktören väljer att spela med 3 björnar  
 8 Applikationen visar 3 björnar i olika färger
  
 ## Alternativt scenario 2
-7 Aktören väljer att spela med 4 björnar
+7 Aktören väljer att spela med 4 björnar  
 8 Applikationen visar 4 björnar i olika färger
  
 ## Alternativt scenario 3
-4 Aktören klickar på en redan vald björn
-5 Björnen blir vit igen och färgen som björnen hade är inte längre överkryssad i paletten
+4 Aktören klickar på en redan vald björn  
+5 Björnen blir vit igen och färgen som björnen hade är inte längre överkryssad i paletten  
 (Tillbaks till steg 1)  
 
 # Användningsfall 3 - Välja en soffa att spela med (2-4 platser)
@@ -171,10 +171,10 @@ En eller flera björnar har flyttats tillbaks från soffan till sina platshålla
 9. Björnen har flyttats tillbaks från soffan till sin platshållare
 
 ## Alternativt scenario 1
-8. Aktören drar en till björn från sin position till en tom plats i soffan
-9. Björnen har flyttats till soffan
-10. Aktören klickar på “Börja om”-knappen
-11. De två björnar som var placerade i soffan har flyttats till sina platshållare och soffan är tom  
+8 Aktören drar en till björn från sin position till en tom plats i soffan  
+9 Björnen har flyttats till soffan  
+10 Aktören klickar på “Börja om”-knappen  
+11 De två björnar som var placerade i soffan har flyttats till sina platshållare och soffan är tom  
 
 # Användningsfall 7 - Spara en kombination (av björnar på soffan) under en spelomgång
  
@@ -203,27 +203,27 @@ Kombinationen är sparad, soffan är tom igen och den sparade kombinationen kan 
 7. Aktören får meddelande som visar att kombinationen är sparad (ej bestämt hur denna feedback ska ges), soffan töms och den sparade kombinationen visas i en scrollbar lista till höger på skärmen
  
 ## Alternativt scenario 1
-5. Applikationen visar en soffa med färre platser än antal björnar
-6. Aktören placerar ut så många björnar som får plats på soffan
-7. Aktören ska kunna placera ut björn/björnar bredvid soffan? (ej bestämt)
-8. Aktören trycker på Spara-knappen (knapp får ej ha text)
-9. Aktören får meddelande som visar att kombinationen är sparad (ej bestämt hur denna feedback ska ges), soffan töms och den sparade kombinationen visas i en scrollbar lista till höger på skärmen. Den björn/de björnar som inte fick plats på soffan visas bredvid soffan i listan  
+5 Applikationen visar en soffa med färre platser än antal björnar  
+6 Aktören placerar ut så många björnar som får plats på soffan  
+7 Aktören ska kunna placera ut björn/björnar bredvid soffan? (ej bestämt)  
+8 Aktören trycker på Spara-knappen (knapp får ej ha text)  
+9 Aktören får meddelande som visar att kombinationen är sparad (ej bestämt hur denna feedback ska ges), soffan töms och den sparade kombinationen visas i en scrollbar lista till höger på skärmen. Den björn/de björnar som inte fick plats på soffan visas bredvid soffan i listan  
 
 ## Alternativt scenario 1a
-6. Aktören trycker på Spara-knappen innan alla björnar som får plats på soffan (och kan placeras bredvid soffan?) har placerats ut
-7.  Aktören får meddelande om att det inte går att spara en kombination förrän alla björnar (som får plats i soffan?) placerats ut
+6 Aktören trycker på Spara-knappen innan alla björnar som får plats på soffan (och kan placeras bredvid soffan?) har placerats ut  
+7  Aktören får meddelande om att det inte går att spara en kombination förrän alla björnar (som får plats i soffan?) placerats ut
 
 ## Alternativt scenario 2
-6. Aktören trycker på Spara-knappen innan alla björnar har placerats ut.
-7. Aktören får meddelande om att det inte går att spara en kombination förrän alla björnar placerats ut
+6 Aktören trycker på Spara-knappen innan alla björnar har placerats ut  
+7 Aktören får meddelande om att det inte går att spara en kombination förrän alla björnar placerats ut
 
 ## Alternativt scenario 3
-6. Aktören placerar ut björnarna på soffan i en kombination som redan har sparats och trycker på Spara-knappen (knapp får ej ha text)
-7. Aktören får reda på att kombinationen redan är sparad och inte kan sparas igen (t.ex. genom att en pil dras till den redan sparade kombinationen i den scrollbara listan, eller genom att den redan sparade kombinationen blir större och/eller börjar blinka)
+6 Aktören placerar ut björnarna på soffan i en kombination som redan har sparats och trycker på Spara-knappen (knapp får ej ha text)  
+7 Aktören får reda på att kombinationen redan är sparad och inte kan sparas igen (t.ex. genom att en pil dras till den redan sparade kombinationen i den scrollbara listan, eller genom att den redan sparade kombinationen blir större och/eller börjar blinka)
  
 ## Alternativt scenario 4
-6. Aktören placerar ut björnarna på soffan och trycker på Spara-knappen (knapp får ej ha text)
-7. Ett fel uppstår när  aktören försöker spara. Aktören får  reda på att kombinationen inte är sparad (ej bestämt hur denna feedback ska ges)  
+6 Aktören placerar ut björnarna på soffan och trycker på Spara-knappen (knapp får ej ha text)  
+7 Ett fel uppstår när  aktören försöker spara. Aktören får  reda på att kombinationen inte är sparad (ej bestämt hur denna feedback ska ges)  
 
 # Användningsfall 8 - Visa alla sparade kombinationer
  
