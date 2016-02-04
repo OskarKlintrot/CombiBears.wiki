@@ -49,16 +49,16 @@ Applikationen visar de 2-4 olikfärgade björnar som har valts
 8. Applikationen visar 2 björnar i olika färger
  
 ## Alternativt scenario 1
-7. Aktören väljer att spela med 3 björnar
-8. Applikationen visar 3 björnar i olika färger
+7 Aktören väljer att spela med 3 björnar
+8 Applikationen visar 3 björnar i olika färger
  
 ## Alternativt scenario 2
-7. Aktören väljer att spela med 4 björnar
-8. Applikationen visar 4 björnar i olika färger
+7 Aktören väljer att spela med 4 björnar
+8 Applikationen visar 4 björnar i olika färger
  
 ## Alternativt scenario 3
-4. Aktören klickar på en redan vald björn
-5. Björnen blir vit igen och färgen som björnen hade är inte längre överkryssad i paletten
+4 Aktören klickar på en redan vald björn
+5 Björnen blir vit igen och färgen som björnen hade är inte längre överkryssad i paletten
 (Tillbaks till steg 1)  
 
 # Användningsfall 3 - Välja en soffa att spela med (2-4 platser)
