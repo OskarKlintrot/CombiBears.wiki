@@ -19,7 +19,19 @@ Vi siktar på att få kraven klara samt färdigställa visionen. Mycket tid komm
 ## Tidsrapportering
 
 ### Ingela Bladh    
-https://docs.google.com/spreadsheets/d/1R9BOMjuRQghdHxSlpB9Dq5VFcS7oSyqwnjLR9tRV0oM/edit#gid=0
+
+|Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
+|----|-------|------|--------------:|--------------:|
+|    |Kundmöte 1|Avslutat||0:15|
+|    |Organisering av grupp|Avslutat||1:15|
+|    |Uppstartsmöte|Avslutat||2:15|
+|    |Mötesanteckningar|Avslutat||1:30|
+|    |Kundkontakt - Frågor inför projektplan|Avslutat||0:45|
+|    |Redigering av Vision, Risklista och Projektplan |Avslutat||1|
+|…|…|…|…|…|
+|    |Summa| |0|7|
+|    |Tid sedan föregående iteration| | |0|
+|    |Tid totalt i projektet| | |7|
 
 ### Oskar Klintrot    
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
