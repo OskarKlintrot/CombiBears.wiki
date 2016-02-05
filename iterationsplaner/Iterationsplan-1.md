@@ -23,7 +23,7 @@ Vi siktar på att få kraven klara samt färdigställa visionen. Mycket tid komm
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
 |    |Kundmöte 1|Avslutat||0:15|
-|    |Organisering av grupp|Avslutat||1:15|
+|    |Organisering av grupp/Slackmöte|Avslutat||1:15|
 |    |Uppstartsmöte|Avslutat||2:15|
 |    |Mötesanteckningar|Avslutat||1:30|
 |    |Kundkontakt - Frågor inför projektplan|Avslutat||0:45|
