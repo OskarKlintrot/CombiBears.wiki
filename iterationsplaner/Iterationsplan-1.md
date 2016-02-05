@@ -27,7 +27,7 @@ Vi siktar på att få kraven klara samt färdigställa visionen. Mycket tid komm
 |    |Uppstartsmöte|Avslutat||2:15|
 |    |Mötesanteckningar|Avslutat||1:30|
 |    |Kundkontakt - Frågor inför projektplan|Avslutat||0:45|
-|    |Redigering av Vision, Risklista och Projektplan |Avslutat||1|
+|    |Kundkontakt - Frågor inför vision, risklista och projektplan |Avslutat||1|
 |…|…|…|…|…|
 |    |Summa| |0|7|
 |    |Tid sedan föregående iteration| | |0|
