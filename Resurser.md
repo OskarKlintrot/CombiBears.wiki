@@ -1,5 +1,5 @@
 ## Google Drive
- - [Vår gemensamma mapp på Google Drive](https://drive.google.com/drive/u/1/folders/0BzFO38B-4FLObWJwOExCX1RLUjg)
+ - [Vår gemensamma mapp på Google Drive för kladdar och annat icke färdigt material](https://drive.google.com/drive/u/1/folders/0BzFO38B-4FLObWJwOExCX1RLUjg)
 
 ## Github
 
