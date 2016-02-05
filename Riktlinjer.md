@@ -65,4 +65,58 @@ Kort som är kopplade till en issue på Github (Länka till issuen i kortet).
 ###### Documentation - Lila
 Uppgifter som har med projektet att göra men inte är kod t.ex. kundkontakt, rapporter, dokumentation m.m.
 
-Om kortet inte har en label så räknas det som koduppgifter t.ex. buggfixar, refaktorisering m.m. 
+Om kortet inte har en label så räknas det som koduppgifter t.ex. buggfixar, refaktorisering m.m.
+
+# Planering
+
+## SCRUM och UP
+
+Varje vecka planeras konkreta tasks för 15 timmar / person. Detta för att göra det möjligt att alla ansvariga, vilket är alla i teamet, ska kunna lägga 5 timmar / person på att sköta sina ansvarsområden. Varje task anges i hela timmar.
+
+### Trello
+
+Vår backlog finns på Trello.
+
+### Slack
+
+Vår officiella diskussionskanal.
+
+### Skype
+
+Används enbart vid telefonmöten. Google Hangouts används som backup.
+
+### Möten
+
+Respektera mötestider. Undvik att tala i mun, vi är många i gruppen så vi får gemensamt se till att alla kan komma till tals. Försök hålla mötena korta och effektiva, var väl förberedd inför mötena och läs igenom agendan i förväg. Sådant som inte behöver tas i helgrupp behöver inte diskuteras när vi är alla samlade i ett möte.
+
+### Iterationsplanering
+
+Varje måndag morgon utförs iterationsplaneringen enligt följande agenda. Till mötet ska projektansvariga ta med en backlog med tasks som har högst prio just nu. Tillsammans ska tiden uppskattas för varje task och varje task ska få en ägare. Mötet är varje måndag 09:30-11:00.
+
+### Daily Scrum
+
+Varje morgon inleds med ett daily scrum möte där läget kollas av och alla uppdaterar varandra. Mötet 08:15-08:30 tisdag till fredag. Mötet är frivilligt men det är önskvärt att daliy scrum på Drive uppdateras.
+
+### Handledarmöte
+
+Handledarmöte är på måndagar 09:00-09:30.
+
+### Tidsplanering
+
+#### Status
+
+ - In progress
+ - Blocked
+ - Done
+
+#### Skattad tid
+
+Avrundas till närmsta heltimme.
+
+#### Verklig tid
+
+Avrundas till närmsta kvart.
+
+#### Iteration
+
+En iteration är måndag till fredag. Iterationsplaneringen görs på måndag morgon och analyser, tidsrapportering och så vidare ska vara inne senast måndag 08:00 så att projektansvariga kan sammanställa veckan måndag morgon innan iterationsplaneringen.
