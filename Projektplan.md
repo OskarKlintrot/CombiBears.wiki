@@ -140,7 +140,7 @@ Adobe CC Suite
 10-15
 
 ### Antal sidor
-Applikationen kommer att bestå utav enbart en sida.
+Applikationen består av fyra stycken grundvyer, som sedan förändras utifrån användarens val.
 
 ## Kommunikationsplan
 
