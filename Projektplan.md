@@ -32,74 +32,44 @@ Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att l
 
 #### Ingela Bladh
 
-##### Språk
-C#, Javascript
-
-##### Övrigt
-Arbetat som sekreterare, Angular
+Javascript, CSS, HTML
 
 #### Oskar Klintrot
 
-##### Språk
-C#, Javascript, Typescript
-
-##### Övrigt
-React, Redux, PLC
+Javascript, CSS, HTML, React, Redux, Webpack
 
 #### Micael Persson
 
-##### Språk
-C#, Javascript
-
-##### Övrigt
+Javascript, CSS, HTML
 
 #### Johnny Pesola
 
-##### Språk
-C#, Javascript, PHP, SQL
-
-##### Övrigt
-Angular, VMware ESXi, Linux servrar, Adobe Illustrator
+Javascript, CSS, HTML, Cordova, Adobe CC Suite
 
 #### Carolina Skov Pedersen
 
-##### Språk
-C#, Javascript
-
-##### Övrigt
+Javascript, CSS, HTML, Adobe CC Suite
 
 #### Daniel Vedin
 
-##### Språk
-C#, Javascript, CSS, PHP, SQL
-
-##### Övrigt
-ASP.NET Webforms och MVC, Webbredaktör, Adobe Suite
+Javascript, CSS, HTML, Adobe CC Suite
 
 #### Marco Villegas Tello
 
-##### Språk
-C#, Javascript
-
-##### Övrigt
+Javascript, CSS, HTML
 
 #### Lisa Westlund
 
-##### Språk
-C#, Javascript
-
-##### Övrigt
-Adobe CC Suite
+Javascript, CSS, HTML, Adobe CC Suite
 
 ### System
  - Slack
  - Trello
  - Google Drive
  - Skype
- - TrackingTime
  - GitHub
- - Personlig IDE
- - draw.io
+ - Personlig IDE eller Text Editor
+ - Visual Studio för att rita arkitektur
 
 ### Budget
 0:-
