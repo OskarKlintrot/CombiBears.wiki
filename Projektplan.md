@@ -123,8 +123,8 @@ I början av varje iteration hålls ett möte över Skype för att planera komma
    * Kommunikationssätt: Skypesamtal.
 * Eventuella extramöten på torsdagseftermiddagar (när som helst).  
    * Kommunikationssätt: Chatt eller E-post, Skypesamtal vid behov.
-* Kunden ej tillgänglig under v.4 (ons-fre, pga konferens) samt sportlovsveckan, v.9.
-* Backup-kontakt: Hanna.palmer@lnu.se.
+
+Kunden är inte tillgänglig under v.4 (ons-fre) samt sportlovsveckan, v.9. Backup-kontakt är Hanna Palmer, Hanna.palmer@lnu.se.
 
 ## Projektorganisation
 
