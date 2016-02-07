@@ -32,11 +32,15 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 2|Avslutat|3:00|3:15|
+|    |Arkitektur - Thinking in React|Avslutat|6:00|3:15|
+|    |Föreläsningsserie|Avslutat|3:00|2:45|
+|    |Presentation|Avslutat|4:00|3:45|
+|    |Handledningsmöte|Avslutat|0:00|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:00|11:15|
+|    |Tid sedan föregående iteration| | |38:45|
+|    |Tid totalt i projektet| | |50:00|
 
 ### Micael Persson    
 
