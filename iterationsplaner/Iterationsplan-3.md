@@ -32,8 +32,8 @@
 |    |Milstenspresentationer|Avslutat||1:00|
 |…|…|…|…|…|
 |    |Summa| |16:00|17:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |25:00|
+|    |Tid totalt i projektet| | |42:00|
 
 
 ### Oskar Klintrot    
