@@ -54,11 +54,17 @@ Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Iterationsplaneringsmöte 2|Avslutat|2:00|1:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Research React|Pågående|6:00|6:30|
+|    |Research Pixi|Pågående|0:00|1:00|
+|    |Bygga app|Avslutat|6:00|2:00|
+|    |Arkitektur - Thinking in React|Avslutat|2:00|4:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |17:00|16:00|
+|    |Tid sedan föregående iteration| | |26:15|
+|    |Tid totalt i projektet| | |42:15|
 
 
 ### Johnny Pesola    
