@@ -21,9 +21,17 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 2|Avslutat|2:00|1:30|
+|    |Handledarmöte 2|Avslutat|0:30|0:30|
+|    |Kundmöte|Avslutat||0:30|
+|    |Pixi Hello World|Pågående|6:00|0:15|
+|    |Daily Scrum|Avslutat|1:00|0:15|
+|    |Kravspecifikation|Pågående|1:00|1:15|
+|    |Användarfall|Pågående|1:00|1:15|
+|    |Research React|Avslutat|6:00|10:30|
+|    |Milstenspresentationer|Avslutat||1:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
+|    |Summa| |16:00|17:00|
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
