@@ -12,7 +12,7 @@ Nuvarande version av koden byggs utan problem till iPad app.
 Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En del av frågorna kunde kunden inte svara på men kommer att återkomma med svar vid senare tillfälle. Kunden hörde av sig under veckan angående att skapa en app för App Store eller en webbapplikation. Vi kom med hjälp av de tekniskt ansvariga fram till att utvecklingen inte påverkas av vilken typ av applikation vi skapar och framförde detta till kunden.
 
 ### Testansvariga
-
+Ingenting nytt från testansvariga denna iteration.
 
 ## Mål med kommande iteration
 
@@ -95,11 +95,16 @@ Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
+|    |Handledarmöte|Avslutat|0:30|0:30|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Research React|Avslutat|6:00|3:00|
+|    |React ESLint Rules|Avslutat|4:00|6:00|
+|    |Testprotokollsmall|Ej påbörjad|2:00|0:00|
+|    |Exempeltest|Ej påbörjad|2:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:30|11:30|
+|    |Tid sedan föregående iteration| | |11:45|
+|    |Tid totalt i projektet| | |23:15|
 
 
 ### Marco Villegas Tello    
