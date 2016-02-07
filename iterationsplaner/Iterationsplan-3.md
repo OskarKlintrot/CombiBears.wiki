@@ -98,11 +98,11 @@ Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00| Research React
+|    |Research React|på gång|8:00|10:00| 
+|    |Summa| |10:00|12:00|
+|    |Tid sedan föregående iteration| | |31:00|
+|    |Tid totalt i projektet| | |43:00|
 
 
 ### Lisa Westlund   
