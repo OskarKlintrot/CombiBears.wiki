@@ -22,7 +22,7 @@
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 2|Avslutat|2:00|1:30|
-|    |Handledarmöte 2|Avslutat||0:30|
+|    |Handledarmöte|Avslutat||0:30|
 |    |Kundmöte|Avslutat||0:30|
 |    |Pixi.js-Hello World!|Pågående|6:00|0:15|
 |    |Daily Scrum|Avslutat||0:15|
