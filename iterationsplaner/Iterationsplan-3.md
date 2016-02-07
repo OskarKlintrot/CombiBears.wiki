@@ -109,11 +109,17 @@ Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 2|Avslutat|3:00|3:15|
+|    |UI-skiss|Pågående|2:00|0:00|
+|    |Presentation|Avslutat|4:00|3:45|
+|    |Research React|Pågående|6:00|9:00|
+|    |Handledning|Avslutat||0:30|
+|    |Daily scrum|Avslutat||0:30|
+|    |Wireframes|Pågående||1:15|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |15:00|18:15|
+|    |Tid sedan föregående iteration| | |30:00|
+|    |Tid totalt i projektet| | |48:15|
 
 ### Burn down chart
 
