@@ -52,10 +52,10 @@ Det har gått smidigt den här veckan för oss testansvariga. Vi har skapat mall
 |    |Daily Scrum|Avslutat|1:00|0:30|
 |    |Arkitektur|Ej påbörjat|4:00|-|
 |    |Grundapplikation|Avslutad|4:00|7:00|
-|    |Föreläsningsserie|0:00|9:15|
-|    |Projektledaremöte|0:00|0:30|
-|    |Spara|3:00|0:00|
-|    |Teknikval|2:00|4:00|
+|    |Föreläsningsserie|Påbörjad|0:00|9:15|
+|    |Projektledaremöte|Avslutat|0:00|0:30|
+|    |Spara|Ej påbörjat|3:00|0:00|
+|    |Teknikval|Avslutat|2:00|4:00|
 |…|…|…|…|…|
 |    |Summa| |15:30|26:30|
 |    |Tid sedan föregående iteration| | |12:15|
