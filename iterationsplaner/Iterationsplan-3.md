@@ -151,16 +151,25 @@ Ingenting nytt från testansvariga denna iteration.
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Kundmöte|1|
+|    |Daily Scrum|1|
+|    |Referentgranskning|1|
+|    |Feedback från referentgruppen|0.5|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|4.5|
 
 ### Oskar Klintrot
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Daily Scrum|1|
+|    |Referentgranskning|4|
+|    |Feedback från referentgruppen|2|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|3.5|
 
 
 ### Micael Persson
@@ -168,47 +177,74 @@ Ingenting nytt från testansvariga denna iteration.
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Daily Scrum|1|
+|    |Referentgranskning|1|
+|    |Feedback från referentgruppen|0.5|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|3.5|
 
 ### Johnny Pesola
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Daily Scrum|1|
+|    |Referentgranskning|1|
+|    |Feedback från referentgruppen|0.5|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|3.5|
 
 ### Carolina Skov Pedersen
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Kundmöte|1|
+|    |Daily Scrum|1|
+|    |Referentgranskning|1|
+|    |Feedback från referentgruppen|0.5|
+|    |Bakgrundsbild|3|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|4.5|
 
 ### Daniel Vedin
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Daily Scrum|1|
+|    |Referentgranskning|1|
+|    |Feedback från referentgruppen|0.5|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|3.5|
 
 ### Marco Villegas Tello
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Daily Scrum|1|
+|    |Referentgranskning|1|
+|    |Feedback från referentgruppen|0.5|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|3.5|
 
 ### Lisa Westlund
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Handledarmöte|0.5|
+|    |Daily Scrum|1|
+|    |Referentgranskning|4|
+|    |Feedback från referentgruppen|2|
+|    |Basgrafik|1|
 |…|…|…|
-|    |Summa|2|
+|    |Summa|3.5|
 
 ## Risker som ska hanteras under iterationen
