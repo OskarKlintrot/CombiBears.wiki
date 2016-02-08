@@ -25,11 +25,11 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Iterationsplaneringsmöte 2|Avslutat|2:00|1:30|
 |    |Handledarmöte|Avslutat||0:30|
 |    |Kundmöte|Avslutat||0:30|
-|    |Pixi.js-Hello World!|Pågående|6:00|0:15|
+|    |Pixi.js-Hello World!|Avslutat|6:00|0:15|
 |    |Daily Scrum|Avslutat||0:15|
 |    |Kravspecifikation|Pågående|1:00|1:15|
 |    |Användarfall|Pågående|1:00|1:15|
-|    |Research React|Pågående|6:00|10:30|
+|    |Research React|Avslutat|6:00|10:30|
 |    |Milstenspresentationer|Avslutat||1:00|
 |…|…|…|…|…|
 |    |Summa| |16:00|17:00|
