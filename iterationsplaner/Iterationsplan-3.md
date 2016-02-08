@@ -76,7 +76,8 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Research React|Pågående|6:00|7:00|
 |    |UI Skiss|Pågående|2:00|0:15|
 |    |Pixi.js-Hello World!|Pågående|6:00|7:15|
-|    |Daily Scrum|Pågående|00:00|00:30|
+|    |Daily Scrum|Pågående|0:00|0:30|
+|…|…|…|…|…|
 |    |Summa| |16:00|16:45|
 |    |Tid sedan föregående iteration| | |15:15|
 |    |Tid totalt i projektet| | |31:45|
@@ -115,8 +116,10 @@ Ingenting nytt från testansvariga denna iteration.
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |    |Handledning |Avslutat |0:30|0:30|
+|    |Pixi.js-Hello World!|6:00|0:00|
 |    |Research React|på gång|8:00|10:00|
-|    |Summa| |10:00|12:00|
+|…|…|…|…|…|
+|    |Summa| |16:00|12:00|
 |    |Tid sedan föregående iteration| | |31:00|
 |    |Tid totalt i projektet| | |43:30|
 
