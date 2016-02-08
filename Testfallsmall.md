@@ -4,6 +4,7 @@ Placera nedan i en testspecifikation. Se [[testspecifikationsmallen|Testspecifik
 
 ### Testfallskod (TF:X): Testfalls Titel
 Krav1(, Krav2, Krav3)
+
 Användningsfall: 1(, 2, 3)
 
 Ev. förkrav eller speciell konfiguration av testmiljön.
