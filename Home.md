@@ -32,6 +32,6 @@
   - [Testspecifikationsmall](testspecifikationsmall)
 
 ### Testspecifikationer
-  - [TS1 Startvy](ts:1-startvy) 
+  - [TS1 Startvy](TS1 Startvy) 
 
 ### Testrapporter
