@@ -1,7 +1,7 @@
 ## Analyser av föregående iteration
 
 ### Projektledare
-
+Veckan har flytit på bra. Alla i gruppen har lagt ett antal timmar på att lära sig React. Vi har kunnat bocka av nästan alla milstenar; visionen är signerad, projektet verkar genomförbart, vi har skickat vårt material till referentgruppen och gjort vår presentation. Den enda större tekniska risken som är kvar är att få till drag'n'drop-funktionalitet för appen.
 
 ### Tekniskt ansvariga
 "Think in react"-utkast för vilka komponenter vi tror kommer behövas finns upplagt på google docs. Nuvarande version av koden byggs utan problem till iPad app. Pixi.js är nu integrerat med boilerplaten. Sista hindret att ta sig förbi är att få till drag-and-drop funktionalitet i pixie-react integrationen.
@@ -13,7 +13,8 @@ Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En de
 Ingenting nytt från testansvariga denna iteration.
 
 ## Mål med kommande iteration
-
+ - Bygga en statisk sida i React med basgrafiken
+ - Göra referentgranskningen
 
 ## Tidsrapportering
 
@@ -112,9 +113,9 @@ Ingenting nytt från testansvariga denna iteration.
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00| 
-|    |Handledning |Avslutat |0:30|0:30| 
-|    |Research React|på gång|8:00|10:00| 
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledning |Avslutat |0:30|0:30|
+|    |Research React|på gång|8:00|10:00|
 |    |Summa| |10:00|12:00|
 |    |Tid sedan föregående iteration| | |31:00|
 |    |Tid totalt i projektet| | |43:30|
@@ -190,6 +191,7 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Iterationsplaneringsmöte|2|
 |…|…|…|
 |    |Summa|2|
+
 ### Marco Villegas Tello
 
 |Krav|Uppgift|Skattad tid (h)|
