@@ -4,11 +4,7 @@
 
 
 ### Tekniskt ansvariga
-"Think in react"-utkast för vilka komponenter vi tror kommer behövas finns upplagt på google docs.
-
-Nuvarande version av koden byggs utan problem till iPad app.
-
-Pixi.js är nu integrerat med boilerplaten. Sista hindret att ta sig förbi är att få till drag-and-drop funktionalitet i pixie-react integrationen.
+"Think in react"-utkast för vilka komponenter vi tror kommer behövas finns upplagt på google docs. Nuvarande version av koden byggs utan problem till iPad app. Pixi.js är nu integrerat med boilerplaten. Sista hindret att ta sig förbi är att få till drag-and-drop funktionalitet i pixie-react integrationen.
 
 ### Kund-/kravansvariga
 Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En del av frågorna kunde kunden inte svara på men kommer att återkomma med svar vid senare tillfälle. Kunden hörde av sig under veckan angående att skapa en app för App Store eller en webbapplikation. Vi kom med hjälp av de tekniskt ansvariga fram till att utvecklingen inte påverkas av vilken typ av applikation vi skapar och framförde detta till kunden.
