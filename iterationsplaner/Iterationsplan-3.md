@@ -226,8 +226,12 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
+|    |Testprotokollsmall|2|
+|    |Exempeltest|2|
+|    |Startvy: Nallar|4|
+|    |Startvy: Options|1|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|12.5|
 
 ### Marco Villegas Tello
 
