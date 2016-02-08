@@ -172,8 +172,10 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|4|
 |    |Feedback från referentgruppen|2|
+|    |Startvy - info|3|
+|    |Startvy - soffa|6|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|18.5|
 
 
 ### Micael Persson
