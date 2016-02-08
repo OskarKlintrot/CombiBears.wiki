@@ -156,8 +156,12 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
+|    |Sparade kombinationer: nalle|3|
+|    |Sparade kombinationer: soffa|3|
+|    |Sparade kombinationer: index|4|
+|    |Användarfall|2|
 |…|…|…|
-|    |Summa|4.5|
+|    |Summa|18|
 
 ### Oskar Klintrot
 
@@ -244,7 +248,9 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Referentgranskning|4|
 |    |Feedback från referentgruppen|2|
 |    |Basgrafik|1|
+|    |Sparade kombinationer: ikoner|3.5|
+|    |Sparade kombinationer: index|4|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|18|
 
 ## Risker som ska hanteras under iterationen
