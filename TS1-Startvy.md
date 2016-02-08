@@ -7,7 +7,7 @@
 ### TF:1 Visa startvyn
 Krav 1
 
-Användsningsfall: 1
+Användningsfall: 1
 
 Indata: Användaren försöker nå startvyn.
 
@@ -25,7 +25,7 @@ Efterkrav: Inga
 ### TF:2 Välja antal soffplatser
 Krav 1
 
-Användsningsfall: 3
+Användningsfall: 3
 
 Indata: Användaren befinner sig på startvyn.
 
@@ -41,7 +41,7 @@ Efterkrav: Inga
 ### TF:3 Välj björn
 Krav 1
 
-Användsningsfall: 2
+Användningsfall: 2
 
 Indata: Användaren befinner sig på startvyn.
 
@@ -59,7 +59,7 @@ Efterkrav: Inga
 ### TF:4 Färglägga björn
 Krav 1
 
-Användsningsfall: 2
+Användningsfall: 2
 
 Indata: Användaren befinner sig på startvyn och har precis tryckt på en björn.
 
