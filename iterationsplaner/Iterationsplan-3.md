@@ -8,6 +8,8 @@
 
 Nuvarande version av koden byggs utan problem till iPad app.
 
+Pixi.js är nu integrerat med boilerplaten. Sista hindret att ta sig förbi är att få till drag-and-drop funktionalitet i pixie-react integrationen.
+
 ### Kund-/kravansvariga
 Vi hade kundmöte måndag 1 februari och fick svar på de frågor vi hade. En del av frågorna kunde kunden inte svara på men kommer att återkomma med svar vid senare tillfälle. Kunden hörde av sig under veckan angående att skapa en app för App Store eller en webbapplikation. Vi kom med hjälp av de tekniskt ansvariga fram till att utvecklingen inte påverkas av vilken typ av applikation vi skapar och framförde detta till kunden.
 
@@ -74,8 +76,11 @@ Ingenting nytt från testansvariga denna iteration.
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|…|…|…|…|…|
-|    |Summa| |2:00|2:00|
+|    |Research React|Pågående|6:00|7:00|
+|    |UI Skiss|Pågående|2:00|0:15|
+|    |Pixi.js-Hello World!|Pågående|6:00|7:15|
+|    |Daily Scrum|Pågående|00:00|00:30|
+|    |Summa| |16:00|16:45|
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
