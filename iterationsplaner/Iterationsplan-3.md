@@ -25,7 +25,7 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Iterationsplaneringsmöte 2|Avslutat|2:00|1:30|
 |    |Handledarmöte|Avslutat||0:30|
 |    |Kundmöte|Avslutat||0:30|
-|    |Pixi.js-Hello World!|Pågående|6:00|0:15|
+|    |Pixi.js-Hello World!|Avslutat|6:00|0:15|
 |    |Daily Scrum|Avslutat||0:15|
 |    |Kravspecifikation|Pågående|1:00|1:15|
 |    |Användarfall|Pågående|1:00|1:15|
@@ -156,21 +156,27 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
+|    |Sparade kombinationer: nalle|3|
+|    |Sparade kombinationer: soffa|3|
+|    |Sparade kombinationer: index|4|
+|    |Användarfall|2|
 |…|…|…|
-|    |Summa|4.5|
+|    |Summa|18|
 
 ### Oskar Klintrot
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
+|    |Iterationsplaneringsmöte|3|
 |    |Handledarmöte|0.5|
 |    |Daily Scrum|1|
 |    |Referentgranskning|4|
 |    |Feedback från referentgruppen|2|
 |    |Merge to master|1|
+|    |Startvy - info|3|
+|    |Startvy - soffa|5|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|19.5|
 
 
 ### Micael Persson
@@ -239,13 +245,15 @@ Ingenting nytt från testansvariga denna iteration.
 
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
+|    |Iterationsplaneringsmöte|3|
 |    |Handledarmöte|0.5|
 |    |Daily Scrum|1|
 |    |Referentgranskning|4|
 |    |Feedback från referentgruppen|2|
 |    |Basgrafik|1|
+|    |Sparade kombinationer: ikoner|3.5|
+|    |Sparade kombinationer: index|4|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|19|
 
 ## Risker som ska hanteras under iterationen
