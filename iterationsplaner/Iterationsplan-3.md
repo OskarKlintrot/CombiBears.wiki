@@ -29,7 +29,7 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|Avslutat||0:15|
 |    |Kravspecifikation|Pågående|1:00|1:15|
 |    |Användarfall|Pågående|1:00|1:15|
-|    |Research React|Avslutat|6:00|10:30|
+|    |Research React|Pågående|6:00|10:30|
 |    |Milstenspresentationer|Avslutat||1:00|
 |…|…|…|…|…|
 |    |Summa| |16:00|17:00|
