@@ -2,12 +2,11 @@
 
 Placera nedan i en egen wikisida
 
-#Titel
-##Testspecifikationskod (TS:X)
-###Testmiljör
+# Testspecifikationskod (TS:X) Titel
+##Testmiljör
 * Testmiljö 1
 * Testmiljö 2
 * ...
 
-### Testfall:
+## Testfall:
 *lista med testfall, se [[testfallsmallen|Testfallsmall]]*
