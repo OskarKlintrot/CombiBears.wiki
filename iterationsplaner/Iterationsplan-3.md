@@ -168,6 +168,7 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|4|
 |    |Feedback från referentgruppen|2|
+|    |Merge to master|1|
 |…|…|…|
 |    |Summa|3.5|
 
