@@ -81,8 +81,8 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Pixi.js-Hello World!|Pågående|6:00|7:15|
 |    |Daily Scrum|Pågående|00:00|00:30|
 |    |Summa| |16:00|16:45|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |15:15|
+|    |Tid totalt i projektet| | |31:45|
 
 
 ### Carolina Skov Pedersen    
