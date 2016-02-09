@@ -25,7 +25,7 @@ Applikationen har räknat ut alla möjliga kombinationer för det valda antalet 
 ## Alternativt scenario 1
 2 Aktören väljer 2 björnar att spela med (användningsfall 2)  
 3 Aktören väljer en soffa med 3 platser att spela med (användningsfall 3)  
-4 Applikationen har räknat ut alla möjliga kombinationer för 2 björnar och 3 soffplatser
+4 Applikationen har räknat ut alla möjliga kombinationer för 2 björnar och 3 soffplatser  
 (Tillbaks till steg 5)  
 
 ## Alternativt scenario 2
@@ -111,7 +111,7 @@ Applikationen visar de 2-4 olikfärgade björnar som har valts
 (Tillbaks till steg 1)  
 
 ## Alternativt scenario 4
-4 Aktören försöker välja att spela med endast 1 björn
+4 Aktören försöker välja att spela med endast 1 björn  
 5 Aktören får ett ej skriftligt meddelande om att minsta antal björnar att spela med är 2
 
 # Användningsfall 3 - Välja en soffa att spela med (2-4 platser)
