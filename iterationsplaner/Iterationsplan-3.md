@@ -88,10 +88,14 @@ Ingenting nytt från testansvariga denna iteration.
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte|Avslutat||0:30|
+|    |Kundmöte|Avslutat||0:30|
+|    |Daily Scrum|Avslutat||0:15|
+|    |React Tutorials|Pågående|5:45|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |2:00|9:00|
+|    |Tid sedan föregående iteration| | |18:00|
+|    |Tid totalt i projektet| | |27:00|
 
 
 ### Daniel Vedin    
