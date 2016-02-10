@@ -223,7 +223,7 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Resultatvy|3|
 |    |React Research|8|
 |…|…|…|
-|    |Summa|4.5|
+|    |Summa|20|
 
 ### Daniel Vedin
 
