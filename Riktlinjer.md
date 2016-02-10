@@ -22,6 +22,10 @@ Wikin uppdateras efterhand och ska fungera som en renskriven spegling av det som
 ### Undantag
 Sidorna Roller, Riktlinjer för Git, samt Resurser behöver inte föregås av ett dokument i Google Drive.
 
+# Kodstandard
+
+All kod ska följa de reglerna som finns i `.eslintrc` i repositoriet.
+
 # Trello
 
 ## Användningsområde
