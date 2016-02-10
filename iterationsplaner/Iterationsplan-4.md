@@ -73,7 +73,7 @@
 |…|…|…|…|…|
 |    |Summa| |2:00|11:15|
 |    |Tid sedan föregående iteration| | |31:15|
-|    |Tid totalt i projektet| | |42:15|
+|    |Tid totalt i projektet| | |42:30|
 
 
 ### Daniel Vedin    
