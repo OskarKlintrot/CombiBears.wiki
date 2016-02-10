@@ -72,8 +72,8 @@
 |    |Resultats vy|Pågående|1:30|
 |…|…|…|…|…|
 |    |Summa| |2:00|11:15|
-|    |Tid sedan föregående iteration| | |27:00|
-|    |Tid totalt i projektet| | |38:15|
+|    |Tid sedan föregående iteration| | |31:15|
+|    |Tid totalt i projektet| | |42:15|
 
 
 ### Daniel Vedin    
