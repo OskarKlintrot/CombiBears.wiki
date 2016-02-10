@@ -217,9 +217,11 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Handledarmöte|0.5|
 |    |Kundmöte|1|
 |    |Daily Scrum|1|
-|    |Referentgranskning|1|
+|    |Referensgranskning|1|
 |    |Feedback från referentgruppen|0.5|
 |    |Bakgrundsbild|3|
+|    |Resultatvy|3|
+|    |React Research|8|
 |…|…|…|
 |    |Summa|4.5|
 
