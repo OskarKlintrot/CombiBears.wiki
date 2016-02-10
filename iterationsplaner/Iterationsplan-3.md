@@ -188,8 +188,9 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
+|    |Spelvy|16|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|19.5|
 
 ### Johnny Pesola
 
