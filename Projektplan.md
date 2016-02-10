@@ -36,6 +36,7 @@ Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att l
  - Applikationen ska inte använda några instruktioner via ljud
  - Vi ska inte publicera den på App Store utan detta ansvarar kunden för
  - Ingen data ska lagras persistent
+ - Ingen highscore eller liknande kommer finnas
 
 ## Resurser
 
