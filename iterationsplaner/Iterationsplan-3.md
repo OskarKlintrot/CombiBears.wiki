@@ -91,11 +91,12 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Handledarmöte|Avslutat||0:30|
 |    |Kundmöte|Avslutat||0:30|
 |    |Daily Scrum|Avslutat||0:15|
+|    |Grafik - Bakgrundsbild|Pågående|4:15|
 |    |React Tutorials|Pågående|5:45|
 |…|…|…|…|…|
 |    |Summa| |2:00|9:00|
 |    |Tid sedan föregående iteration| | |18:00|
-|    |Tid totalt i projektet| | |27:00|
+|    |Tid totalt i projektet| | |31:15|
 
 
 ### Daniel Vedin    
