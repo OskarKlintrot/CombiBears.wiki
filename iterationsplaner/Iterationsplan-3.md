@@ -95,7 +95,7 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Grafik - Bakgrundsbild|Pågående|6:00|4:15|
 |    |Research React|Pågående|6:00|5:45|
 |…|…|…|…|…|
-|    |Summa| |17:15|13:15|
+|    |Summa| |16:30|13:15|
 |    |Tid sedan föregående iteration| | |18:00|
 |    |Tid totalt i projektet| | |31:15|
 
