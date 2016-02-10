@@ -65,13 +65,16 @@
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|    |Handledarmöte|Avslutat||0:30|
-|    |Kundmöte|Avslutat||0:30|
-|    |Daily Scrum|Avslutat||0:30|
-|    |React Tutorials|Pågående||6:15|
-|    |Resultats vy|Pågående||1:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Kundmöte|Avslutat|1:00|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |React Research|Pågående|8:00|6:15|
+|    |Resultats vy|Pågående|3:00|1:30|
+|    |Grafik|Pågående|3:00|2:00|
+|    |Referensgranskning|Pågående|1:00|0:30|
+|    |Feedback från referentgruppen|Pågående|0:30|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|11:15|
+|    |Summa| |20:00|11:15|
 |    |Tid sedan föregående iteration| | |31:15|
 |    |Tid totalt i projektet| | |42:30|
 
