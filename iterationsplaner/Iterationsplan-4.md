@@ -65,10 +65,15 @@
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte|Avslutat||0:30|
+|    |Kundmöte|Avslutat||0:30|
+|    |Daily Scrum|Avslutat||0:30|
+|    |React Tutorials|Pågående|6:15|
+|    |Resultats vy|Pågående|1:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |2:00|11:15|
+|    |Tid sedan föregående iteration| | |27:00|
+|    |Tid totalt i projektet| | |38:15|
 
 
 ### Daniel Vedin    
@@ -143,19 +148,11 @@
 |    |Summa|2|
 
 ### Carolina Skov Pedersen
-
-|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|    |Handledarmöte|Avslutat||0:30|
-|    |Kundmöte|Avslutat||0:30|
-|    |Daily Scrum|Avslutat||0:30|
-|    |React Tutorials|Pågående|6:15|
-|    |Resultats vy|Pågående|1:30|
-|…|…|…|…|…|
-|    |Summa| |2:00|11:15|
-|    |Tid sedan föregående iteration| | |27:00|
-|    |Tid totalt i projektet| | |38:15|
+|Krav|Uppgift|Skattad tid (h)|
+|----|-------|--------------:|
+|    |Iterationsplaneringsmöte|2|
+|…|…|…|
+|    |Summa|2|
 
 ### Daniel Vedin
 
