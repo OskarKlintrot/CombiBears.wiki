@@ -68,8 +68,8 @@
 |    |Handledarmöte|Avslutat||0:30|
 |    |Kundmöte|Avslutat||0:30|
 |    |Daily Scrum|Avslutat||0:30|
-|    |React Tutorials|Pågående|6:15|
-|    |Resultats vy|Pågående|1:30|
+|    |React Tutorials|Pågående||6:15|
+|    |Resultats vy|Pågående||1:30|
 |…|…|…|…|…|
 |    |Summa| |2:00|11:15|
 |    |Tid sedan föregående iteration| | |31:15|
