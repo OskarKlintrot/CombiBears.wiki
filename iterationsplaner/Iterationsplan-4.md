@@ -70,13 +70,13 @@
 |    |Daily Scrum|Avslutat|1:00|0:30|
 |    |React Research|Pågående|8:00|6:15|
 |    |Resultats vy|Pågående|3:00|1:30|
-|    |Grafik|Pågående|3:00|2:00|
+|    |Bakgrundsbild|Pågående|3:00|2:00|
 |    |Referensgranskning|Pågående|1:00|0:30|
 |    |Feedback från referentgruppen|Pågående|0:30|0:00|
 |…|…|…|…|…|
-|    |Summa| |20:00|11:15|
+|    |Summa| |20:00|13:45|
 |    |Tid sedan föregående iteration| | |31:15|
-|    |Tid totalt i projektet| | |42:30|
+|    |Tid totalt i projektet| | |45:00|
 
 
 ### Daniel Vedin    
