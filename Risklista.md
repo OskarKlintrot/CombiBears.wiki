@@ -68,7 +68,7 @@ Kunden ändrar till exempel kraven under projektets gång, eller vill lägga til
 * Sannolikhet: 2
 * Konsekvens: 4
 * Prioritet: 8
-* Bevakningsstrategi: Återkommande kommunikation med kunden, helst varje vecka där tydlig feedback ges. Kundansvariga ställer övertydliga frågor till kund för att undvika missförstånd.
+* Bevakningsstrategi: Återkommande kommunikation med kunden, helst varje vecka där tydlig feedback ges. Kundansvariga ställer tydliga frågor till kund för att undvika missförstånd.
 * Sannolikhetsstrategi: Tydliga krav på applikationen skrivs och godkänns av kunden.
 * Konsekvensstrategi: Vid behov sätts ett extra möte in med kunden för att komma fram till vad som behöver förändras för att projektet skall kunna fortgå på sådant sätt att alla parter blir nöjda.
 
