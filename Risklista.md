@@ -63,8 +63,8 @@ Kunden gillar inte delar eller helheten av gruppens arbete.
 * Sannolikhetsstrategi: Tydliga krav på applikationen skrivs av oss och godkänns av kunden.
 * Konsekvensstrategi: Vi sätter in ett extra möte med kunden (om det behövs) och försöker komma fram till vad som behöver ändras för att projektet skall kunna fortgå på sådant sätt att alla parter blir nöjda.
 
-## 07. Misstolkning/Kommunikationsproblem mellan kund och kundansvariga
-Kunden ändrar till exempel baskraven under projektets gång, eller vill lägga till funktionalitet. Alternativt att kundansvariga misstolkat kundens beskrivning och inte följt upp med tillräckligt många frågor.
+## 07. Misstolkningar eller kommunikationsproblem mellan kund och kundansvariga
+Kunden ändrar till exempel kraven under projektets gång, eller vill lägga till funktionalitet. Alternativt att kundansvariga misstolkat kundens beskrivning och inte följt upp med tillräckligt många frågor.
 * Sannolikhet: 2
 * Konsekvens: 4
 * Prioritet: 8
