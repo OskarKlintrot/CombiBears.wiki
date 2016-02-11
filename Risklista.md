@@ -80,13 +80,13 @@ Kunden ändrar till exempel kraven under projektets gång, eller vill lägga til
 * Sannolikhetsstrategi: Hålla uppe kommunikationen i gruppen så att eventuella försvinnanden på grund av överbelastning eller liknande upptäcks i tid.
 * Konsekvensstrategi: Snabbt meddela kursansvariga om att personen är okontaktbar och försöka att dela upp personens uppgifter på resten av gruppen.
 
-## 10. Pixi.js fungerar inte med React
+## 10. Pixi fungerar inte med React
 * Sannolikhet: 2
 * Konsekvens: 5
 * Prioritet: 10
 * Bevakningsstrategi: Detta undersöks i applikationsprototypen som byggs.
 * Sannolikhetsstrategi: Inget vi kan påverka.
-* Konsekvensstrategi: Diskutera om vi ska stryka pixi eller react.
+* Konsekvensstrategi: Diskutera om vi ska stryka Pixi eller React.
 
 ## 11. Gruppen hinner inte lära sig de nya teknikerna 
 Gruppen hinner inte lära sig de nya teknikerna (React, Redux, Pixi) tillräckligt bra för att kunna skapa applikationen med hjälp av dessa tekniker innan deadline.  
