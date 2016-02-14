@@ -3,7 +3,7 @@
 Placera nedan i en egen wikisida
 
 # Testspecifikationskod (TS:X) Titel
-##Testmiljör
+##Testmiljöer
 * Testmiljö 1
 * Testmiljö 2
 * ...
