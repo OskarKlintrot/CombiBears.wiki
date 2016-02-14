@@ -100,7 +100,7 @@
 |    |Referensgranskning|Avslutat|0:30|0:30|
 |    |Referentgruppens Feedback |Avslutat|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |18:30|25:30|
+|    |Summa| |19:30|25:30|
 |    |Tid sedan föregående iteration| | |43:30|
 |    |Tid totalt i projektet| | |69:00|
 
