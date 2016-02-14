@@ -26,14 +26,14 @@
 |    |Kundmöte |Avslutat|1:00|0:30|
 |    |Daily Scrum|Avslutat|1:00|0:45|
 |    |Referentgranskning|Avslutat|1:00|0:45|
-|    |Användarfall (alternativa scenarion)|Avslutat|1:00|1:15|
-|    |Uppdatering av risklista efter feedback från referentgruppen|Avslutat|1:30|
-|    |Sparade kombinationer-vy|Avslutat|10:00|11:15|
-|    |Sparade kombinationer-vy - Testfall|Avslutat|1:00|1:00|
+|    |Uppdatering av risklista efter feedback från referentgruppen|Avslutat|0:30|1:30|
+|    |Vyn sparade kombinationer|Avslutat|9:00|11:15|
+|    |Testfall för sparade kombinationer-vy|Avslutat|1:00|1:00|
+|    |Användarfall (alternativa scenarion)|Avslutat|2:00|1:15|
 |…|…|…|…|…|
 |    |Summa| |18:00|18:45|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |42:00|
+|    |Tid totalt i projektet| | |60:45|
 
 
 ### Oskar Klintrot    
