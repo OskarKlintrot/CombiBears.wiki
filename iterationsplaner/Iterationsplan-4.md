@@ -10,7 +10,7 @@
 Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om grafik och vilka möjligheter som ska finnas i spelet (till exempel om man ska kunna fortsätta en spelomgång efter att man har fått se alla möjliga kombinationer). Vi har inte haft någon mer kontakt med kunden under veckan utöver kundmötet.
 
 ### Testansvariga
-
+Den här iterationen skrev vi vår första testrapport. Den innehåller inte direkt mycket, men det gör ju inte applikationen heller just nu så det går nog jämnt ut till slut. Skulle vilja påminna alla att inte glömma av att skriva testfall (och testspecifikationer om det behövs) så att det går att testa applikationen i slutet av varje iteration. Den här gången var det bara två 'grupper' som skrivit.
 
 ## Mål med kommande iteration
 
@@ -92,10 +92,19 @@ Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om gra
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Referensgranskning|Pågående|1:00|0:45|
+|    |Feedback från referentgruppen|Avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Testrapport|Avslutat|1:30|1:00|
+|    |Testfall|Avslutat|2:00|2:30|
+|    |Startvy: Nallar|Avslutat|4:00|6:00|
+|    |Startvy: Options|Avslutat|3:00|3:15|
+|    |Startvy: ColorPicker|Pågående|4:00|6:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:30|23:15|
+|    |Tid sedan föregående iteration| | |23:15|
+|    |Tid totalt i projektet| | |46:30|
 
 
 ### Marco Villegas Tello    
