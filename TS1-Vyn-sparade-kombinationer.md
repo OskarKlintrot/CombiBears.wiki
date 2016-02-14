@@ -1,7 +1,8 @@
 # TS:1 Vyn sparade kombinationer
 
 ## Testmiljöer
-* Firefox Developer Edition, 46.0a2
+* iPad 
+* iOS9
 
 ## Testfall:
 
