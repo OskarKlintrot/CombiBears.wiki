@@ -32,6 +32,8 @@
   - [Testspecifikationsmall](testspecifikationsmall)
 
 ### Testspecifikationer
-  - [TS1 Startvy](TS1 Startvy) 
+  - [TS1 Startvy](TS1 Startvy)
+  - [TS2 Vyn sparade kombinationer](TS2 Vyn sparade kombinationer)
 
 ### Testrapporter
+  - [Testrapport 1](Testrapport 1)

@@ -11,6 +11,7 @@ Påbörjade forskning, diskussion och dokumentation kring ramverk och teknologie
 Vi tog första kundkontakten och började höra oss för angående baskraven i applikationen. Vi förmedlade svar från kunden till resten av gruppen. Vi började utforma visionsdokumentet och baskraven. Vi fastställde tider för leveransmöten med kunden. Vi tycker att samarbete med varandra och kunden har fungerat bra hittills.
 
 ### Testansvariga
+Smått påbörjat arbetet med tester. Vi har skrivit de första mallarna för testfall och överlag funderat på hur tester ska gå till.
 
 ## Mål med kommande iteration
 

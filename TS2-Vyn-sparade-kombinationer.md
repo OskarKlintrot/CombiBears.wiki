@@ -1,7 +1,7 @@
-# TS:1 Vyn sparade kombinationer
+# TS:2 Vyn sparade kombinationer
 
 ## Testmiljöer
-* iPad 
+* iPad
 * iOS9
 
 ## Testfall:
