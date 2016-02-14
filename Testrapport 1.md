@@ -52,7 +52,7 @@
 
 ***
 #### TF:2: Minimera listan och återgå till spelvyn
-**Status:** Fail
+**Status:** Unknown
 
 **Kommentar:**
 * Ingen funktionalitet angående detta testfall är implementerat
