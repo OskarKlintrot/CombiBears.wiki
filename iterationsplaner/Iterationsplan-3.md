@@ -162,9 +162,8 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
-|    |Sparade kombinationer: nalle|3|
-|    |Sparade kombinationer: soffa|3|
-|    |Sparade kombinationer: index|4|
+|    |Vyn sparade kombinationer|9|
+|    |Testfall för sparade kombinationer|1|
 |    |Användarfall|2|
 |…|…|…|
 |    |Summa|18|
@@ -264,9 +263,9 @@ Ingenting nytt från testansvariga denna iteration.
 |    |Referentgranskning|4|
 |    |Feedback från referentgruppen|2|
 |    |Basgrafik|1|
-|    |Sparade kombinationer: ikoner|3.5|
-|    |Sparade kombinationer: index|4|
+|    |Vyn sparade kombinationer|6|
+|    |Testfall för sparade kombinationer|1|
 |…|…|…|
-|    |Summa|19|
+|    |Summa|18.5|
 
 ## Risker som ska hanteras under iterationen
