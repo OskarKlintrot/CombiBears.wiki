@@ -7,7 +7,7 @@
 
 
 ### Kund-/kravansvariga
-
+Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om grafik och vilka möjligheter som ska finnas i spelet (till exempel om man ska kunna fortsätta en spelomgång efter att man har fått se alla möjliga kombinationer). Vi har inte haft någon mer kontakt med kunden under veckan utöver kundmötet.
 
 ### Testansvariga
 
