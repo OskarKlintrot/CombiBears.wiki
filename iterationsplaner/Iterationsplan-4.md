@@ -21,9 +21,17 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|1:15|
+|    |Kundmöte |Avslutat|1:00|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Referentgranskning|Avslutat|1:00|0:45|
+|    |Användarfall (alternativa scenarion)|Avslutat|1:00|1:15|
+|    |Uppdatering av risklista efter feedback från referentgruppen|Avslutat|1:30|
+|    |Sparade kombinationer-vy|Avslutat|10:00|11:15|
+|    |Sparade kombinationer-vy - Testfall|Avslutat|1:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
+|    |Summa| |18:00|18:45|
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
