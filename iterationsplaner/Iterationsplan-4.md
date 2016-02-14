@@ -117,11 +117,18 @@ Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om gra
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|2:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily scrum|Avslutat|1:00|0:45|
+|    |Referentgranskning|Avslutat|4:00|4:00|
+|    |Feedback från referentgruppen|Avslutat|2:00|1:00|
+|    |Basgrafik|Avslutat|1:00|1:00|
+|    |Vyn för sparade kombinationer|Avslutat|6:00|11:15|
+|    |Testfall för sparade kombinationer|Avslutat|1:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:30|21:45|
+|    |Tid sedan föregående iteration| | |48:15|
+|    |Tid totalt i projektet| | |70:00|
 
 ### Burn down chart
 
