@@ -21,8 +21,8 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Handledarmöte|Avslutat|0:30|0:30|
 |    |Iterationsplaneringsmöte|Avslutat|2:00|1:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
 |    |Kundmöte |Avslutat|1:00|0:30|
 |    |Daily Scrum|Avslutat|1:00|0:45|
 |    |Referentgranskning|Avslutat|1:00|0:45|
