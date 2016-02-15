@@ -190,12 +190,13 @@ Ingenting nytt från testansvariga denna iteration.
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
 |    |Handledarmöte|0.5|
+|    |Administration|0.5|
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
 |    |Spelvy|16|
 |…|…|…|
-|    |Summa|19.5|
+|    |Summa|21.5|
 
 ### Johnny Pesola
 
