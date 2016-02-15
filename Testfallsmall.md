@@ -32,4 +32,4 @@ Testfalls koderna börjar på 1 och ökas med 1 för varje testfall. Varje tests
 
 **Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en fyr-sitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
 
-**Efterkrav**: Alla startvyns komponenter renderas ut till användaren.
+**Efterkrav**: Alla startvyns komponenter har renderats ut till användaren.
