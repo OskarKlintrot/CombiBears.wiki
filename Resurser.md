@@ -8,6 +8,9 @@
  - [Resolving Conflicts](http://githowto.com/resolving_conflicts)
  - [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
+## Travis CI
+ - [Projektet på Travis CI](https://travis-ci.org/OskarKlintrot/1dv411-project)
+
 ## Trello
  - [Gruppen](https://trello.com/1dv411grupp5)
  - [Projektet](https://trello.com/b/B3bRj7vt/projekt)
