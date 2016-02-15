@@ -175,14 +175,14 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Kolla över layouten, använd Foundation vid behov|1:30| |
-|    |Inline CSS|2:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Kundmöte|0:30| |
-|    |Presentation Elaboration|4:00| |
-|    |Kravlista|2:30| |
-|    |Permutationer/kombinatorik|1:00| |
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30| |
+|    |Inline CSS|Ej påbörjat|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Kundmöte|Ej påbörjat|0:30| |
+|    |Presentation Elaboration|Ej påbörjat|4:00| |
+|    |Kravlista|Ej påbörjat|2:30| |
+|    |Permutationer/kombinatorik|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |19:00| |
 |    |Tid sedan föregående iteration| | |60:45|
@@ -195,13 +195,13 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|0:30| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Permutationer/kombinatorik|3:00| |
-|    |Välja soffa - antal sitsar i startvyn|3:00| |
-|    |Arkitektur - Design Diagram|2:00| |
-|    |Merge to Master|1:00| |
-|    |Gemensamma komponenter|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|0:30| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Permutationer/kombinatorik|Ej påbörjat|3:00| |
+|    |Välja soffa - antal sitsar i startvyn|Ej påbörjat|3:00| |
+|    |Arkitektur - Design Diagram|Ej påbörjat|2:00| |
+|    |Merge to Master|Ej påbörjat|1:00| |
+|    |Gemensamma komponenter|Ej påbörjat|2:00| |
 |…|…|…|…|…|
 |    |Summa| |18:00| |
 |    |Tid sedan föregående iteration| | |72:00|
@@ -214,9 +214,9 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Implementera React drag'n'drop i en ny spelvy|12:30| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Implementera React drag'n'drop i en ny spelvy|Ej påbörjat|12:30| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |59:30|
@@ -229,9 +229,9 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Implementera React drag'n'drop i en ny spelvy|12:30| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Implementera React drag'n'drop i en ny spelvy|Ej påbörjat|12:30| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |56:00|
@@ -241,13 +241,13 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Kolla över layouten, använd Foundation vid behov|1:30| |
-|    |Inline CSS|2:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Bakgrundsbild|3:00| |
-|    |Statisk resultatvy|6:00| |
-|    |Grundnalle - Objektgrafik i Illustrator|4:00| |
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30| |
+|    |Inline CSS|Ej påbörjat|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Bakgrundsbild|Ej påbörjat|3:00| |
+|    |Statisk resultatvy|Ej påbörjat|6:00| |
+|    |Grundnalle - Objektgrafik i Illustrator|Ej påbörjat|4:00| |
 |…|…|…|…|…|
 |    |Summa| |20:30| |
 |    |Tid sedan föregående iteration| | |45:00|
@@ -260,13 +260,13 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Kolla över layouten, använd Foundation vid behov|1:30| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testmallen|0:30| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Revidera användarfallen - Användare/System|4:00| |
-|    |Statisk startvy|4:00| |
-|    |Presentation Elaboration|4:00| |
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testmallen|Ej påbörjat|0:30| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Revidera användarfallen - Användare/System|Ej påbörjat|4:00| |
+|    |Statisk startvy|Ej påbörjat|4:00| |
+|    |Presentation Elaboration|Ej påbörjat|4:00| |
 |…|…|…|…|…|
 |    |Summa| |21:30| |
 |    |Tid sedan föregående iteration| | |46:30|
@@ -279,12 +279,12 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Kolla över layouten, använd Foundation vid behov|1:30| |
-|    |Inline CSS|2:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Statisk resultatvy - Visa lösningar|4:00| |
-|    |Statisk resultatvy - Dolda lösningar|5:00| |
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30| |
+|    |Inline CSS|Ej påbörjat|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Statisk resultatvy - Visa lösningar|Ej påbörjat|4:00| |
+|    |Statisk resultatvy - Dolda lösningar|Ej påbörjat|5:00| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |69:00|
@@ -297,13 +297,13 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
-|    |Kolla över layouten, använd Foundation vid behov|1:30| |
-|    |Inline CSS|2:00| |
-|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
-|    |Revidera testfall - Användare/System|1:00| |
-|    |Revidera användarfallen - Användare/System|4:00| |
-|    |Revidera risklistan, gå över sannolikhet/konsekvens|0:30| |
-|    |Soffor - Objektgrafik i Illustrator|3:30| |
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30| |
+|    |Inline CSS|Ej påbörjat|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
+|    |Revidera användarfallen - Användare/System|Ej påbörjat|4:00| |
+|    |Revidera risklistan, gå över sannolikhet/konsekvens|Ej påbörjat|0:30| |
+|    |Soffor - Objektgrafik i Illustrator|Ej påbörjat|3:30| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |70:00|
