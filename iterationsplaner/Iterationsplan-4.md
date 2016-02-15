@@ -39,7 +39,6 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Tid sedan föregående iteration| | |42:00|
 |    |Tid totalt i projektet| | |60:45|
 
-
 ### Oskar Klintrot    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -77,7 +76,6 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Tid sedan föregående iteration| | |42:15|
 |    |Tid totalt i projektet| | |59:30|
 
-
 ### Johnny Pesola    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -96,7 +94,6 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Tid sedan föregående iteration| | |31:45|
 |    |Tid totalt i projektet| | |56:00|
 
-
 ### Carolina Skov Pedersen    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -114,7 +111,6 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Summa| |20:00|13:45|
 |    |Tid sedan föregående iteration| | |31:15|
 |    |Tid totalt i projektet| | |45:00|
-
 
 ### Daniel Vedin    
 
@@ -135,7 +131,6 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Tid sedan föregående iteration| | |23:15|
 |    |Tid totalt i projektet| | |46:30|
 
-
 ### Marco Villegas Tello    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -149,7 +144,6 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Summa| |19:30|25:30|
 |    |Tid sedan föregående iteration| | |43:30|
 |    |Tid totalt i projektet| | |69:00|
-
 
 ### Lisa Westlund   
 
@@ -178,96 +172,142 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kolla över layouten, använd Foundation vid behov|1:30| |
+|    |Inline CSS|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Kundmöte|0:30| |
+|    |Presentation Elaboration|4:00| |
+|    |Kravlista|2:30| |
+|    |Permutationer/kombinatorik|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:00| |
+|    |Tid sedan föregående iteration| | |60:45|
+|    |Tid totalt i projektet| | |60:45|
 
 ### Oskar Klintrot
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|0:30| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Permutationer/kombinatorik|3:00| |
+|    |Välja soffa - antal sitsar i startvyn|3:00| |
+|    |Arkitektur - Design Diagram|2:00| |
+|    |Merge to Master|1:00| |
+|    |Gemensamma komponenter|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:00| |
+|    |Tid sedan föregående iteration| | |72:00|
+|    |Tid totalt i projektet| | |72:00|
 
 ### Micael Persson
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Implementera React drag'n'drop i en ny spelvy|12:30| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |59:30|
+|    |Tid totalt i projektet| | |59:30|
 
 ### Johnny Pesola
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Implementera React drag'n'drop i en ny spelvy|12:30| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |56:00|
+|    |Tid totalt i projektet| | |56:00|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kolla över layouten, använd Foundation vid behov|1:30| |
+|    |Inline CSS|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Bakgrundsbild|3:00| |
+|    |Statisk resultatvy|6:00| |
+|    |Grundnalle - Objektgrafik i Illustrator|4:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:30| |
+|    |Tid sedan föregående iteration| | |45:00|
+|    |Tid totalt i projektet| | |45:00|
 
 ### Daniel Vedin
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kolla över layouten, använd Foundation vid behov|1:30| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testmallen|0:30| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Revidera användarfallen - Användare/System|4:00| |
+|    |Statisk startvy|4:00| |
+|    |Presentation Elaboration|4:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |21:30| |
+|    |Tid sedan föregående iteration| | |46:30|
+|    |Tid totalt i projektet| | |46:30|
 
 ### Marco Villegas Tello
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kolla över layouten, använd Foundation vid behov|1:30| |
+|    |Inline CSS|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Statisk resultatvy - Visa lösningar|4:00| |
+|    |Statisk resultatvy - Dolda lösningar|5:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |69:00|
+|    |Tid totalt i projektet| | |69:00|
 
 ### Lisa Westlund
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kolla över layouten, använd Foundation vid behov|1:30| |
+|    |Inline CSS|2:00| |
+|    |Refaktorera alla komponenter till Stateless Functions|2:00| |
+|    |Revidera testfall - Användare/System|1:00| |
+|    |Revidera användarfallen - Användare/System|4:00| |
+|    |Revidera risklistan, gå över sannolikhet/konsekvens|0:30| |
+|    |Soffor - Objektgrafik i Illustrator|3:30| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |70:00|
+|    |Tid totalt i projektet| | |70:00|
 
 ## Risker som ska hanteras under iterationen
  - Lös drag'n'drop-funktionalitet
