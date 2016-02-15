@@ -230,3 +230,5 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Summa|2|
 
 ## Risker som ska hanteras under iterationen
+ - Lös drag'n'drop-funktionalitet
+ - Implementera interaktivitet med hjälp av Redux
