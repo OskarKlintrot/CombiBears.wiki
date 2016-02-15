@@ -71,10 +71,11 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Feedback från referentgruppen|Avslutat|0:30|0:00|
 |    |Spelvy|Pågående|16:00|13:00|
 |    |Vyn för sparade kombinationer|Avslutat|0:00|0:30|
+|    |Administration|Avslutat|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |21:00|16:45|
+|    |Summa| |21:30|17:15|
 |    |Tid sedan föregående iteration| | |42:15|
-|    |Tid totalt i projektet| | |59:00|
+|    |Tid totalt i projektet| | |59:30|
 
 
 ### Johnny Pesola    
