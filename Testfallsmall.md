@@ -1,24 +1,35 @@
 # Testfallsmall
 
-Placera nedan i en testspecifikation. Se [[testspecifikationsmallen|Testspecifikationsmall]].
+Placera nedan i en testspecifikation. Om det inte finns en testspecifikation som passar, skapa en ny! Se [[testspecifikationsmallen|Testspecifikationsmall]].
 
+Tänk på att hålla testfallen så enkla som möjligt. Gör hellre två eller tre testfall än att pressa in för mycket i ett ensamt testfall. Till exempel: Om en ruta ska öppnas, som gör något och sedan stängs så kan det vara tre olika testfall. Ett där rutan öppnas. Ett där det händer något när rutan används och ett när rutan stängs.
+
+Testfalls koderna börjar på 1 och ökas med 1 för varje testfall. Varje testspecifikations testfall börjar på en ny räknare.
+
+## Mall
 ### Testfallskod (TF:X): Testfalls Titel
-Krav1(, Krav2, Krav3)
+**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
 
-Användningsfall: 1(, 2, 3)
+**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
 
-Ev. förkrav eller speciell konfiguration av testmiljön.
+**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
 
-Indata: Indata specifikation, d.v.s. vilken indata skall användas
+**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
 
-Utdata: Utdata specifikation, d.v.s. vilken utdata förväntas
+**Beskrivning**: En scenario beskrivning av testfallet
 
-Steg för steg beskrivning hur testfallet genomförs, optimalt är att kunna referera till ett användarfall:
+**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
 
-* Steg 1
-* Steg 2
-    * Steg 2.1
-        * Steg 2.1.1
-* ...
+## Exempel
+### TF:1 Visa startvyn
+**Krav**: 1
 
-Efterkrav: Ev. kontroll av efterkrav, t.ex. hur man kontrollerar att databasen är uppdaterad.
+**Förkrav**: Inga
+
+**Indata**: Användaren anländer till startvyn.
+
+**Utdata**: Startvyn renderas ut.
+
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en fyr-sitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
+
+**Efterkrav**: Alla startvyns komponenter renderas ut till användaren.
