@@ -68,11 +68,12 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Spelvy pixi|Pågående|12:00|13:30|
 |    |Merge med master|Avslutat|3:00|4:15|
 |    |Läs på om redux|Pågående|1:00|2:15|
+|    |Läs på om react-dnd|Pågående|0:00|1:30|
 |    |Feedback från referentgruppen|Avslutat|0:30|0:15|
 |    |Referentgranskning|Avslutat|1:00|0:15|
-|    |Summa| |21:00|22:75|
+|    |Summa| |21:00|24:15|
 |    |Tid sedan föregående iteration| | |31:45|
-|    |Tid totalt i projektet| | |53,75|
+|    |Tid totalt i projektet| | |56:00|
 
 
 ### Carolina Skov Pedersen    
