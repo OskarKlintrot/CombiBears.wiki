@@ -41,11 +41,21 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Referentgranskning|Avslutat|4:00|3:00|
+|    |Feedback från referentgruppen|Avslutat|2:00|2:00|
+|    |Merge to master|Avslutat|1:00|2:15|
+|    |Startvy - info|Avslutat|3:00|1:30|
+|    |Startvy - soffa|Avslutat|5:00|4:15|
+|    |Startvy - container|Avslutat|0:00|2:15|
+|    |Problem med Git|Avslutat|0:00|0:30|
+|    |Spela in Redux-demo|Avslutat|0:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:30|22:00|
+|    |Tid sedan föregående iteration| | |50:00|
+|    |Tid totalt i projektet| | |72:00|
 
 ### Micael Persson    
 
