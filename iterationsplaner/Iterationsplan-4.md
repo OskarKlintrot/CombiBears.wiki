@@ -4,7 +4,8 @@
 
 
 ### Tekniskt ansvariga
-
+Pixi spelvyn anpassades och mergades med master, dock krävdes redigering i bilioteket react-pixi som inte har stöd för all funktionalitet som finns i Pixi. Det här kommer vara ett återkommande problem och är en eventuell tidsfälla. En utmaning att få till ett drop event i react-pixi biblioteket då det inte verkar finnas stöd för det.
+Vi kikar på react-dnd med react-dnd-touch-backend. Kanske inte är drag-and-drop i det mest visuellt tilltalande sättet, men klart genomförbart.
 
 ### Kund-/kravansvariga
 Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om grafik och vilka möjligheter som ska finnas i spelet (till exempel om man ska kunna fortsätta en spelomgång efter att man har fått se alla möjliga kombinationer). Vi har inte haft någon mer kontakt med kunden under veckan utöver kundmötet.
@@ -61,11 +62,17 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|1:15|
+|    |Handledarmöte|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Spelvy pixi|Pågående|12:00|13:30|
+|    |Merge med master|Avslutat|3:00|4:15|
+|    |Läs på om redux|Pågående|1:00|2:15|
+|    |Feedback från referentgruppen|Avslutat|0:30|0:15|
+|    |Referentgranskning|Avslutat|1:00|0:15|
+|    |Summa| |21:00|22:75|
+|    |Tid sedan föregående iteration| | |31:45|
+|    |Tid totalt i projektet| | |53,75|
 
 
 ### Carolina Skov Pedersen    
