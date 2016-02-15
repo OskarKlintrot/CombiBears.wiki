@@ -1,7 +1,7 @@
 ## Analyser av föregående iteration
 
 ### Projektledare
-
+Alla började koda på vyerna genom att använda våra wireframes som mall tillsammans med basgrafiken för att göra statiska vyer i React. Vi har även gjort klart referentgranskningen och tagit hand om den feedback vi fick.
 
 ### Tekniskt ansvariga
 Pixi spelvyn anpassades och mergades med master, dock krävdes redigering i bilioteket react-pixi som inte har stöd för all funktionalitet som finns i Pixi. Det här kommer vara ett återkommande problem och är en eventuell tidsfälla. En utmaning att få till ett drop event i react-pixi biblioteket då det inte verkar finnas stöd för det. Vi kikar på react-dnd med react-dnd-touch-backend. Kanske inte är drag-and-drop i det mest visuellt tilltalande sättet, men klart genomförbart.
@@ -13,7 +13,11 @@ Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om gra
 Den här iterationen skrev vi vår första testrapport. Den innehåller inte direkt mycket, men det gör ju inte applikationen heller just nu så det går nog jämnt ut till slut. Skulle vilja påminna alla att inte glömma av att skriva testfall (och testspecifikationer om det behövs) så att det går att testa applikationen i slutet av varje iteration. Den här gången var det bara två 'grupper' som skrivit.
 
 ## Mål med kommande iteration
-
+ - Dokumentera mjukvaruarkitekturen
+ - Börja implementera Redux för interaktivitet
+ - Ta fram gemensamma React-komponenter
+ - Skriva CSS för layouten av applikationen
+ - Ta fram en grund för den riktiga grafiken, till exempel nallar och soffor
 
 ## Tidsrapportering
 
