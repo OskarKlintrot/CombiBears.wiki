@@ -111,66 +111,65 @@
 
 ### Ingela Bladh
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 ### Oskar Klintrot
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 
 ### Micael Persson
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 ### Johnny Pesola
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 ### Carolina Skov Pedersen
-
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 ### Daniel Vedin
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 ### Marco Villegas Tello
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 ### Lisa Westlund
 
-|Krav|Uppgift|Skattad tid (h)|
-|----|-------|--------------:|
-|    |Iterationsplaneringsmöte|2|
-|…|…|…|
-|    |Summa|2|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|
+|----|-------|------|--------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|
+|…|…|…|…|
+|    |Summa| |2:00|
 
 ## Risker som ska hanteras under iterationen
