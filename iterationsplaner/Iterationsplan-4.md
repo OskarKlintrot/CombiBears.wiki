@@ -134,7 +134,7 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
 |    |Handledarmöte|Avslutat|0:30|0:30|
-|    |Resultatvy/React Research|på gång|16:00|22:00|
+|    |Resultatvy/React Research|Påbörjat|16:00|22:00|
 |    |Referensgranskning|Avslutat|0:30|0:30|
 |    |Referentgruppens Feedback |Avslutat|0:30|0:30|
 |…|…|…|…|…|
