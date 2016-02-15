@@ -64,11 +64,17 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 4|Avslutat|2:00|1:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Referentgranskning|Avslutat|1:00|0:30|
+|    |Feedback från referentgruppen|Avslutat|0:30|0:00|
+|    |Spelvy|Pågående|16:00|13:00|
+|    |Vyn för sparade kombinationer|Avslutat|0:00|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |21:00|16:45|
+|    |Tid sedan föregående iteration| | |42:15|
+|    |Tid totalt i projektet| | |59:00|
 
 
 ### Johnny Pesola    
