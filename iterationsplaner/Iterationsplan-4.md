@@ -4,8 +4,7 @@
 
 
 ### Tekniskt ansvariga
-Pixi spelvyn anpassades och mergades med master, dock krävdes redigering i bilioteket react-pixi som inte har stöd för all funktionalitet som finns i Pixi. Det här kommer vara ett återkommande problem och är en eventuell tidsfälla. En utmaning att få till ett drop event i react-pixi biblioteket då det inte verkar finnas stöd för det.
-Vi kikar på react-dnd med react-dnd-touch-backend. Kanske inte är drag-and-drop i det mest visuellt tilltalande sättet, men klart genomförbart.
+Pixi spelvyn anpassades och mergades med master, dock krävdes redigering i bilioteket react-pixi som inte har stöd för all funktionalitet som finns i Pixi. Det här kommer vara ett återkommande problem och är en eventuell tidsfälla. En utmaning att få till ett drop event i react-pixi biblioteket då det inte verkar finnas stöd för det. Vi kikar på react-dnd med react-dnd-touch-backend. Kanske inte är drag-and-drop i det mest visuellt tilltalande sättet, men klart genomförbart.
 
 ### Kund-/kravansvariga
 Vi hade kundmöte måndag 8 februari och fick svar på de frågor vi hade om grafik och vilka möjligheter som ska finnas i spelet (till exempel om man ska kunna fortsätta en spelomgång efter att man har fått se alla möjliga kombinationer). Vi har inte haft någon mer kontakt med kunden under veckan utöver kundmötet.
