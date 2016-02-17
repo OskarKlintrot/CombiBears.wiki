@@ -5,88 +5,235 @@
 ## Testfall:
 
 ### TF:1 Visa startvyn
-Krav 1
+**Krav**: 1
 
-Användningsfall: 1
+**Förkrav**: Inga
 
-Indata: Användaren försöker nå startvyn.
+**Indata**: Användaren anländer till startvyn.
 
-Utdata: Startvyn renderas ut.
+**Utdata**: Startvyn renderas ut.
 
-* Steg 1: Användningsfall 1.
-* Steg 2: En vy renderas ut för användaren bestående av en logotyp, en ruta med en fyr-sitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
-* Steg 3: I den fyr-sitsiga soffan är de två sitsarna längst till vänster färgade.
-* Steg 4: Bland nallarna är två av nallarna färgade i olika färger.
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en fyr-sitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
 
-Efterkrav: Inga
+**Efterkrav**: Alla startvyns komponenter har renderats ut till användaren.
 
-### TF:2 Välja antal soffplatser
-Krav 1
+### TF:2 Soffan med två sitsar är vald normalt.
+**Krav**: 1
 
-Användningsfall: 3
+**Förkrav**: Inga
 
-Indata: Användaren befinner sig på startvyn.
+**Indata**: Användaren har precis anlänt till startvyn.
 
-Utdata: En soffa innehållande 2-4 färglagda sitsar syns.
+**Utdata**: Soffan som visas har två sitsar.
 
-* Steg 1: Användningsfall 3.
-* Steg 2: Soffkudden som blivit klickad/tryckt på färgläggs tillsammans med eventuella soffkuddar till vänster om den soffkudden
-    * Steg 2.1: Om den markerade soffkudden redan är markerad så försvinner färgen från eventuella soffkuddar till höger om den soffkudden.
-    * Steg 2.2: Om den markerade soffkudden är längst till vänster så färgläggs den och den närmaste högra soffkudden.
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Som standard visas en soffa med två sitsar för användaren.
 
-Efterkrav: Inga
+**Efterkrav**: Soffan som renderas ut har två sitsar.
 
-### TF:3 Visa color picker
-Krav 1
+### TF:2 Soffan är den samma efter spel.
+**Krav**: 1
 
-Användningsfall: 2
+**Förkrav**: Användaren har precis haft ett spel igång som antingen är färdigt eller avbrutits.
 
-Indata: Användaren befinner sig på startvyn.
+**Indata**: Användaren har precis anlänt till startvyn från ett spel.
 
-Utdata: Color picker rutan visas brevid björnen användaren klickat/tryckt på.
+**Utdata**: Soffan som visas är samma som soffan i det senaste spelet.
 
-* Steg 1: Användningsfall 2.
-* Steg 2: Användaren klickar/tryckar på en björn
-* Steg 3: En ruta med färger visas brevid björnen
+**Beskrivning**: Användaren anländer till startvyn från ett pågående eller avslutat spel. Soffan som visas är samma soffa som användaren använde i sitt senaste spel.
 
-Efterkrav: Inga
+**Efterkrav**: Soffan som renderas ut är den samma som den användaren använde i sitt förra spel.
 
-### TF:4 Stäng color picker
-Krav 1
+### TF:3 Två björnar är färglagda normalt.
+**Krav**: 1
 
-Användningsfall: 2
+**Förkrav**: Inga
 
-Indata: Användaren befinner sig på startvyn och har precis tryckt på en björn för att få upp en color picker ruta.
+**Indata**: Användaren har precis anlänt till startvyn.
 
-Utdata: Color picker rutan försvinner.
+**Utdata**: Två björnar är färglagda i två slumpvalt valda olika färger.
 
-* Steg 1: Användningsfall 2.
-* Steg 2: Användaren trycker utanför color picker fönstret
-* Steg 3: Color picker fönstret stängs ner
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Som standard visas är två björnar färglagda i två slumpvalt valda olika färger.
 
-Efterkrav: Inga
+**Efterkrav**: Två björnar är färglagda.
 
-### TF:5 Öppna informationsrutan
-Krav 1
+### TF:4 Björnarna är dom samma efter spel.
+**Krav**: 1
 
-Indata: Användaren befinner sig på startvyn.
+**Förkrav**: Användaren har precis haft ett spel igång som antingen är färdigt eller avbrutits.
 
-Utdata: En ruta med information visas.
+**Indata**: Användaren har precis anlänt till startvyn från ett spel.
 
-* Steg 1: Användaren trycker på informations knappen
-* Steg 2: En ruta visas med text som beskriver applikationen.
+**Utdata**: Björnarna som visas är dom samma som björnarna i det senaste spelet.
 
-Efterkrav: Inga
+**Beskrivning**: Användaren anländer till startvyn från ett pågående eller avslutat spel. Björnarna som visas är de samma som användes i spelet.
 
-### TF:6 Stäng informationsrutan
-Krav 1
+**Efterkrav**: Björnarana som renderas ut är de samma som dom användaren använde i sitt förra spel.
 
-Indata: Användaren befinner sig på startvyn och tittar på informationen i informationsrutan.
+### TF:5 Välj större soffa
+**Krav**: 1
 
-Utdata: Informationsrutan försvinner.
+**Förkrav**: Användaren befinner sig i startvyn.
 
-* Steg 1: Användaren trycker utanför informationsrutan.
-    * Steg 1.1: Användaren trycker istället på kryssen i informationsrutan.
-* Steg 2: Informationsrutan försvinner.
+**Indata**: Användaren trycker på pilen under soffan.
 
-Efterkrav: Inga
+**Utdata**: En ny soffa med fler sittplatser syns.
+
+**Beskrivning**: Under soffan finns en pil. Om användaren klickar på pilen ska en större soffa än den gamla renderas med en mer sittplats.
+
+**Efterkrav**: En pil finns under soffan som, om man trycker på den, renderar ut en större soffa än den soffan som redan är renderad.
+
+### TF:6 Kan inte välja större soffa om soffan har fyra platser
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har valt en soffa med fyra platser
+
+**Indata**: Ingen.
+
+**Utdata**: Ingen pil syns under soffan.
+
+**Beskrivning**: När användaren har valt den största soffan med fyra sittplatser, så finns det ingen pil under soffan för att välja en större.
+
+**Efterkrav**: Det finns ingen pil under soffan när den största soffan är vald.
+
+### TF:7 Välj mindre soffa
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn.
+
+**Indata**: Användaren trycker på pilen över soffan.
+
+**Utdata**: En ny soffa med färre sittplatser syns.
+
+**Beskrivning**: Över soffan finns en pil. Om användaren klickar på pilen ska en mindre soffa än den gamla renderas med en färre sittplats.
+
+**Efterkrav**: En pil finns över soffan som, om man trycker på den, renderar ut en mindre soffa än den soffan som redan är renderad.
+
+### TF:8 Kan inte välja mindre soffa om soffan har två platser
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har valt en soffa med två platser.
+
+**Indata**: Ingen.
+
+**Utdata**: Ingen pil syns över soffan.
+
+**Beskrivning**: När användaren har valt den minsta soffan med två sittplatser, så finns det ingen pil över soffan för att välja en mindre.
+
+**Efterkrav**: Det finns ingen pil över soffan när den minsta soffan är vald.
+
+### TF:9 Visa färgpalett fönster
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn.
+
+**Indata**: Användningsfall 2, steg 1.
+
+**Utdata**: Ett färgpalett fönster visas.
+
+**Beskrivning**: När användaren klickar på en björn ska en färgpalett fönster visas brevid björnen.
+
+**Efterkrav**: En färgpalett visas bredvid björnen användaren klickat på.
+
+### TF:10 Stäng färgpalett fönstret
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har ett färgpalett fönster öppet brevid en björn.
+
+**Indata**: Användaren trycker utanför färgpalett fönstret.
+
+**Utdata**: Färgpalett fönstret försvinner.
+
+**Beskrivning**: För att stänga ett färgpalett fönster, utan att välja färg, så kan användaren trycka var som helst utanför färgpalett fönstret
+
+**Efterkrav**: Färgpalett fönstret finns inte längre på skärmen. Ingen björn har bytt färg jämfört med vad för färg dom hade innan fönstret öppnades upp.
+
+### TF:11 Välj färg på björn
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har ett färgpalett fönster öppet brevid en björn.
+
+**Indata**: Användningsfall 2, steg 2
+
+**Utdata**: Färgpalett fönstret försvinner och den valda björnen är nu i en annan färg.
+
+**Beskrivning**: Genom att klicka på en färg i färgpalett fönstret så kan användaren ändra en björns färg.
+
+**Efterkrav**: Färgpalett fönstret finns inte längre på skärmen. Den björn som valdes när färgpaletten öppnades är nu i samma färg som valdes av användaren.
+
+### TF:12 Man kan inte välja en färg som redan är vald för en björn.
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har ett färgpalett fönster öppet brevid en björn.
+
+**Indata**: Ingen.
+
+**Utdata**: Färgpaletten renderar ett kryss över alla färger som björnar redan har. Dessa färger går inte att trycka på, tillskillnad från andra färger.
+
+**Beskrivning**: Man kan inte välja färger som andra björnar redan har.
+
+**Efterkrav**: Färger som finns på andra björnar går inte att välja i färgpalett fönstret. Dessa färger har dessutom ett kryss renderat ovanför dom.
+
+### TF:13 Ta bort färg från björn
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har minst tre björnar färglagda.
+
+**Indata**: Användarfall 2, alternativt scenario 3, steg 4.
+
+**Utdata**: Den färglagda björnen blir färglös.
+
+**Beskrivning**: När användaren trycker på en björn som redan är färglagd, så tas färgen på björnen bort och björnen blir färglös.
+
+**Efterkrav**: Den färglagda björnen som tryckts på är färglös.
+
+### TF:14 Det går inte att ta bort färg från en björn om det bara finns två färgade björnar.
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har två björnar färglagda.
+
+**Indata**: Användarfall 2, alternativt scenario 3, steg 4.
+
+**Utdata**: Ett färgpalett fönster renderas bredvid björnen.
+
+**Beskrivning**: Om bara två björnar är färglagda när användaren trycker på en björn som är färglagd, så visas ett färgpalett fönster brevid den björnen istället för att den tappar sin färg och blir färglös.
+
+**Efterkrav**: Den färglagda björnen som tryckts på behåller sin färg. Ett färgpalett fönster renderas bredvid björnen.
+
+### TF:15 Öppna informationsrutan
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn.
+
+**Indata**: Användaren trycker på informationsknappen.
+
+**Utdata**: En ruta med information renderas.
+
+**Beskrivning**: En användare kan se information om appen genom att trycka på informationsknappen.
+
+**Efterkrav**: En ruta med information om appen renderas till användaren.
+
+### TF:16 Stäng informationsrutan med krysset
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har informationsrutan öppen.
+
+**Indata**: Användaren trycker på krysset i informationsrutans översta högra hörn.
+
+**Utdata**: Rutan med information försvinner.
+
+**Beskrivning**: För att stänga informationsrutan så kan användaren använda krysset i översta högra hörnet av informationsrutan.
+
+**Efterkrav**: Rutan med information försvinner.
+
+### TF:17 Stäng informationsrutan genom att klicka utanför rutan
+**Krav**: 1
+
+**Förkrav**: Användaren befinner sig i startvyn och har informationsrutan öppen.
+
+**Indata**: Användaren trycker utanför informationsrutan.
+
+**Utdata**: Rutan med information försvinner.
+
+**Beskrivning**: För att stänga informationsrutan så kan användaren trycka utanför informationsrutan.
+
+**Efterkrav**: Rutan med information försvinner.

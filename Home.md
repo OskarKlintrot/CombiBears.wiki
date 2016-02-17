@@ -29,7 +29,7 @@
 
 ### Testmallar
   - [Testrapportsmall](testrapportsmall)
-  - [Testriktlinjer](testriktlinjer)
+  - [Testfallsmall](testfallsmall)
   - [Testspecifikationsmall](testspecifikationsmall)
 
 ### Testspecifikationer
