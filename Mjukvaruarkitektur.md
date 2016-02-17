@@ -74,6 +74,8 @@ Inga tekniska konsekvenser men mycket arbete kommer behöva läggas på att ta f
 
 ## Design diagram
 
+![UML Design Diagram](pics/UMLDesignDiagram.png)
+
 ## Mappstruktur
 ``` Bash
 +---app
