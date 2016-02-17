@@ -22,6 +22,7 @@
 
 ## Arkitektur
    - [Domänmodell](Domänmodell)
+   - [Mjukvaruarkitektur](Mjukvaruarkitektur)
 
 ## Tester
   - [Testriktlinjer](testriktlinjer)
