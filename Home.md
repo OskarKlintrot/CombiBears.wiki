@@ -1,28 +1,46 @@
-﻿# Innehållsförteckning
+# Dokument av intresse för kund
+
+  - [Projektplan](projektplan)
+  - [Vision](Vision.pdf)
+  - [Kravspecifikation](kravspecifikation)
+  - [Användarfall](Användarfall)
+  - [Domänmodell](Domänmodell)
+
+# Dokument av intresse för utvecklare
+
+  - [Projektplan](projektplan)
+  - [Vision](Vision.pdf)
+  - [Kravspecifikation](kravspecifikation)
+  - [Användarfall](Användarfall)
+  - [Risklista](risklista)
+  - [Domänmodell](Domänmodell)
+  - [Mjukvaruarkitektur](Mjukvaruarkitektur)
+
+# Innehållsförteckning
 
 ## Iterationsplaner
-- [Iterationsplan 1](iterationsplan-1)
-- [Iterationsplan 2](iterationsplan-2)
-- [Iterationsplan 3](iterationsplan-3)
-- [Iterationsplan 4](iterationsplan-4)
-- [Iterationsplan 5](iterationsplan-5)
-- [Iterationsplan 6](iterationsplan-6)
-- [Iterationsplan 7](iterationsplan-7)
-- [Iterationsplan 8](iterationsplan-8)
+  - [Iterationsplan 1](iterationsplan-1)
+  - [Iterationsplan 2](iterationsplan-2)
+  - [Iterationsplan 3](iterationsplan-3)
+  - [Iterationsplan 4](iterationsplan-4)
+  - [Iterationsplan 5](iterationsplan-5)
+  - [Iterationsplan 6](iterationsplan-6)
+  - [Iterationsplan 7](iterationsplan-7)
+  - [Iterationsplan 8](iterationsplan-8)
 
 ## Projektstyrning
- - [Projektplan](projektplan)
- - [Vision](Vision.pdf)
- - [Kravspecifikation](kravspecifikation)
- - [Användarfall](Användarfall)
- - [Resurser](resurser)
- - [Riktlinjer](riktlinjer)
- - [Risklista](risklista)
- - [Roller](roller)
+  - [Projektplan](projektplan)
+  - [Vision](Vision.pdf)
+  - [Kravspecifikation](kravspecifikation)
+  - [Användarfall](Användarfall)
+  - [Resurser](resurser)
+  - [Riktlinjer](riktlinjer)
+  - [Risklista](risklista)
+  - [Roller](roller)
 
 ## Arkitektur
-   - [Domänmodell](Domänmodell)
-   - [Mjukvaruarkitektur](Mjukvaruarkitektur)
+  - [Domänmodell](Domänmodell)
+  - [Mjukvaruarkitektur](Mjukvaruarkitektur)
 
 ## Tester
   - [Testriktlinjer](testriktlinjer)
