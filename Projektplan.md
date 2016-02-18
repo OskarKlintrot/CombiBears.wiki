@@ -90,28 +90,28 @@ Javascript, CSS, HTML, Adobe CC Suite
 
 ### Milstolpar per iteration
 
-#### Iteration 2
+#### Iteration 2 - 2016-02-07
  - Vision signerad av kund och alla projektintressenter är överens
  - Stora tekniska risker undanröjda
  - Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser
  - Skickat material till referentgrupp för Inception
 
-#### Iteration 4
+#### Iteration 4 - 2016-02-21
  - Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.
  - Alla tekniska risker undanröjda
  - Rutiner för testning fastställda
  - Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.
  - Skicka material till referentgrupp för Elaboration
 
-#### Iteration 7
+#### Iteration 7 - 2016-03-13
  - Mjukvaran utvecklad och färdig för slutleverans.
  - Tillvägagångssätt för slutleverans överenskommen med kund.
  - Mailat referentgrupp material för Construction
 
-#### Iteration 8
+#### Iteration 8 - 2016-03-20
  - Slutligt acceptanstest genomfört och godkänt av kund.
 
-#### Avslut
+#### Avslut - 2016-03-31
  - All dokumentation färdig
  - Slutleverans
  - Examination
