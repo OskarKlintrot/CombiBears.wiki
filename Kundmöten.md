@@ -14,7 +14,14 @@ Vi presenterade wireframes som uppdaterats efter kundens önskemål.
 
 ## Leverans 3 - 2016-02-15
 
-![Screenshot1](pics/startpage.png)
-
 Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår master branch på GitHub. Kunden är nöjd md vad vi gjort hittills.
+
+### Screenshots
+
+![Screenshot1](pics/screenshots/titlepage.png)
+
+![Screenshot2](pics/screenshots/startpage.png)
+
+![Screenshot3](pics/screenshots/savedpage.png)
+
 
