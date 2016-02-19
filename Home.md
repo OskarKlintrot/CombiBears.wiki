@@ -5,6 +5,7 @@
   - [Kravspecifikation](kravspecifikation)
   - [Användarfall](Användarfall)
   - [Domänmodell](Domänmodell)
+  - [Kundmöten](Kundmöten)
 
 # Dokument av intresse för utvecklare
 
@@ -56,3 +57,6 @@
 
 ### Testrapporter
   - [Testrapport 1](Testrapport 1)
+  
+### Kundmöten
+  - [Kundmöten](Kundmöten)
