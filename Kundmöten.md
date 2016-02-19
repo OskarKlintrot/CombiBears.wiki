@@ -14,7 +14,7 @@ Vi presenterade wireframes som uppdaterats efter kundens önskemål.
 
 ## Leverans 3 - 2016-02-15
 
-[Screenshot av applikationen på GH-Pages](Screenshot-1.odp)
+![Screenshot1](pics/startpage.png)
 
 Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår master branch på GitHub. Kunden är nöjd md vad vi gjort hittills.
 
