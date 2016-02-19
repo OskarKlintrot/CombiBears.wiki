@@ -1,9 +1,9 @@
 # Top 5 risker
 
- 1. Risk #04: Prio 15  
- 2. Risk #11: Prio 15
- 3. Risk #10: Prio 10
- 4. Risk #13: Prio 10
+ 1. Risk #12: Prio 15  
+ 2. Risk #13: Prio 15
+ 3. Risk #15: Prio 10
+ 4. Risk #11: Prio 10
  5. Risk #01: Prio 8
 
 
@@ -38,12 +38,15 @@ Det uppstår konflikter i gruppen, antingen på grund av gruppdynamiken eller ol
 
 ## 04. Alla tar inte sitt ansvar
 Någon fullföljer inte sina uppgifter eller sköter inte sina ansvarsområden.
-* Sannolikhet: 3
-* Konsekvens: 5
-* Prioritet: 15
+* Sannolikhet: 2
+* Konsekvens: 4
+* Prioritet: 8
 * Bevakningsstrategi: Återkommande täta avstämningar.
 * Sannolikhetsstrategi: Ha tydliga rollbeskrivningar. Vara öppna med om vi inte orkar eller hinner med något.
 * Konsekvensstrategi: Två personer på varje ansvarsområde.
+
+### Uppdatering
+Sannolikhet har minskat från 3 till 2, och konsekvens har minskat från 5 till 4, då vi har kommit en bra bit in i projektet och ser att alla tar sitt ansvar.
 
 ## 05. Felaktiga val
 Fel val görs kring till exempel val av teknik.
@@ -82,35 +85,56 @@ Kunden ändrar till exempel kraven under projektets gång, eller vill lägga til
 
 ## 10. Pixi fungerar inte med React
 * Sannolikhet: 2
-* Konsekvens: 5
-* Prioritet: 10
-* Bevakningsstrategi: Detta undersöks i applikationsprototypen som byggs.
+* Konsekvens: 2
+* Prioritet: 4
+* Bevakningsstrategi: Detta undersöks i applikationsprototypen som byggs, där vi också tittar på andra alternativa lösningar.
 * Sannolikhetsstrategi: Inget vi kan påverka.
 * Konsekvensstrategi: Diskutera om vi ska stryka Pixi eller React.
 
-## 11. Gruppen hinner inte lära sig de nya teknikerna 
+### Uppdatering
+Konsekvensen har minskat från 5 till 2, då vi framför allt undersöker alternativa lösningar, och mest troligt inte kommer använda Pixi.
+
+## 11. Gruppen hinner inte lära sig de nya teknikerna
 Gruppen hinner inte lära sig de nya teknikerna (React, Redux, Pixi) tillräckligt bra för att kunna skapa applikationen med hjälp av dessa tekniker innan deadline.  
-* Sannolikhet: 3
+* Sannolikhet: 2
 * Konsekvens: 5
-* Prioritet: 15
+* Prioritet: 10
 * Bevakningsstrategi: Stämma av med gruppmedlemmarna för att se att alla känner sig bekväma med att använda de nya teknikerna för att skapa applikationen.
 * Sannolikhetsstrategi: Alla gruppmedlemmar ansvarar för att lära sig de nya teknikerna på egen hand via till exempel tutorials. De i gruppen som har mer erfarenhet av de nya teknikerna delar med sig av sin kunskap och hjälper de andra i gruppen.
 * Konsekvensstrategi: Diskutera om vi ska byta teknik.
 
+### Uppdatering
+Sannolikhet har minskat från 3 till 2, då de som är nya med teknikerna kunnat lägga mycket tid på att läsa in sig på teknikerna. Gruppen har också kommit igång med kodandet, även om alla inte har provat på att koda alla nya delar.
+
 ## 12. Applikationen fungerar inte på iPad
-* Sannolikhet: 1
+* Sannolikhet: 3
 * Konsekvens: 5
-* Prioritet: 5
-* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad eller iPad-simulator.
-* Sannolikhetsstrategi: De tekniskt ansvariga försäkrar sig om att de tekniker vi har valt passar för iPad-utveckling. 
+* Prioritet: 15
+* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad, samt via en iPad-simulator då vi har begränsad tillgång till iPads.
+* Sannolikhetsstrategi: De tekniskt ansvariga försäkrar sig om att de tekniker vi har valt passar för iPad-utveckling.
 * Konsekvensstrategi: Undersöka varför det inte fungerar och åtgärda felet.
 
+### Uppdatering
+Sannolikhet har ökat från 1 till 3, framför allt baserat på att vi har begränsad möjlighet att testa på iPads, och det är avhängt några få personer i gruppen.
+
 ## 13. Applikationens touch-funktionalitet fungerar inte
+* Sannolikhet: 3
+* Konsekvens: 5
+* Prioritet: 15
+* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad, samt via en iPad-simulator då vi har begränsad tillgång till iPads.
+* Sannolikhetsstrategi: De tekniskt ansvariga försäkrar sig om att de tekniker vi har valt har stöd för touch-funktionalitet.
+* Konsekvensstrategi: Undersöka varför det inte fungerar och åtgärda felet.
+
+### Uppdatering
+Sannolikhet har ökat från 2 till 3, framför allt baserat på att vi har begränsad möjlighet att testa på iPads, och det är avhängt några få personer i gruppen.
+
+## 15. Applikationen fungerar inte offline
+Då gruppen arbetar fram en webbapplikation som framöver ska byggas till en native app, måste vi hantera offlinefunktionalitet tills den slutliga appen är byggd. Safari stödjer inte Service Workers, varpå AppCache måste användas.
 * Sannolikhet: 2
 * Konsekvens: 5
 * Prioritet: 10
-* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad eller iPad-simulator.
-* Sannolikhetsstrategi: De tekniskt ansvariga försäkrar sig om att de tekniker vi har valt har stöd för touch-funktionalitet. 
+* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas.
+* Sannolikhetsstrategi: Implementera offlinefunktionalitet så snart applikationens grundläggande delar finns på plats.
 * Konsekvensstrategi: Undersöka varför det inte fungerar och åtgärda felet.
 
 # Stängda risker
@@ -129,4 +153,4 @@ Gruppen hinner inte lära sig de nya teknikerna (React, Redux, Pixi) tillräckli
 * Prioritet: 5
 * Bevakningsstrategi: Se till att grafik-uppgifterna delas ut varje vecka och att gruppmedlemmarna utför de uppgifter de tilldelats.
 * Sannolikhetsstrategi: De som har mest erfarenhet av att skapa grafik i gruppen tar det största ansvaret för grafik-uppgifterna. Grafiken utvecklas stegvis.
-* Konsekvensstrategi: Vi levererar appen med den inte fullt utvecklade grafiken. 
+* Konsekvensstrategi: Vi levererar appen med den inte fullt utvecklade grafiken.
