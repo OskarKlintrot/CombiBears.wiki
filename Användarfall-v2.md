@@ -18,25 +18,25 @@ Användaren har avslutat en spelomgång och ska påbörja en ny. Startvyn visar 
 Spelvyn visas.
 
 ### Aktiviteter
-#### A: Välja björn (Upprepa tills önskat antal björnar finns)
+#### A: Välja björn (upprepa tills önskat antal björnar finns)
 1. Användaren trycker på en björn.
-2. Applikationen visare en färgpalett ruta, där alla redan valda färger inte går att välja igen.
+2. Applikationen visar en färgpalettruta, där redan valda färger inte går att välja igen.
 3. Användaren väljer en färg.
-4. Applikationen stänger rutan och färgar den valda björnen.
+4. Applikationen stänger rutan och färglägger den valda björnen.
 
-#### B: Välja soffa (Upprepa tills soffan som önskas syns)
+#### B: Välja soffa (upprepa tills soffan som önskas syns)
 1. Användaren trycker på en pil under eller över soffan som visas.
 2. Applikationen visar en ny soffa.
 
 #### C: Starta
-1. Användaren trycker på start knappen.
+1. Användaren trycker på startknappen.
 2. Applikationen startar ett nytt spel med de valda speldetaljerna samt räknar ut antal kombinationer av dessa.
 
 ### Alternativa aktiviteter
 #### A(a): Användaren väljer inte björnar
 1. Applikationen använder två förvalda björnar.
 
-#### A3(a): Användaren stänger ner färgpalett rutan
+#### A3(a): Användaren stänger ner färgpalettrutan
 1. Applikationen färglägger inte björnen.
 
 #### B(a): Användaren väljer inte soffa
@@ -69,22 +69,22 @@ Användaren spelar en omgång.
 Kombinationen är sparad och visas i listan med sparade kombinationer.
 
 ### Aktiviteter
-#### A: Placera en björn (Upprepa tills alla björnar är där användaren vill ha dom)
-1. Användaren plockar upp en björn och sätter den på en ny plats
+#### A: Placera en björn (upprepa tills alla björnar är där användaren vill ha dem)
+1. Användaren plockar upp en björn och sätter den på en ny plats.
 2. Applikationen registrerar legal plats i närheten och sätter björnen där.
 
 #### B: Ta bort alla björnar ur soffan
-1. Användaren trycker på ‘börja om’ knappen
-2. Applikationen flyttar alla björnar som sitter på soffan till sina platser på golvet
+1. Användaren trycker på "börja om" knappen.
+2. Applikationen flyttar alla björnar som sitter på soffan till sina platser på golvet.
 
 #### C: Spara kombination
-1. Användaren trycker på knappen ‘Spara kombination’.
+1. Användaren trycker på knappen "Spara kombination".
 2. Applikationen lägger till kombinationen i listan av sparade kombinationer och placerar alla björnar på golvet.
 
 ### Alternativa aktiviteter
 
 #### A2(a): Det finns ingen legalplats i närheten
-1. Applikationen placerar björnen på en ledig plats på golvet
+1. Applikationen placerar björnen på en ledig plats på golvet.
 
 #### C1(a): Alla nallar är inte utplacerade
 1. Användaren kan inte klicka på knappen, vilket visas grafiskt.
@@ -97,7 +97,7 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 * Aktivitet C
 
 ### Alternativa flöden
-#### 1: Användaren ångrar sig efter att ha placerat björnar i soffan och tar bort dom
+#### 1: Användaren ångrar sig efter att ha placerat björnar i soffan och tar bort dem
 * Aktivitet A
 * Aktivitet B
 * Huvudflöde
