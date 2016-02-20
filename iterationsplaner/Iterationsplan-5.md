@@ -54,17 +54,17 @@
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
-|    |Handledarmöte|Ej påbörjat|0:30|0:30|
-|    |Daily Scrum|Ej påbörjat|1:00|1:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
 |    |Fixa master branchen|Avslutat|1:00|1:30|
 |    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00|0:00|
 |    |Revidera testfall - Användare/System|Ej påbörjat|1:00|0:00|
-|    |Administration|Påbörjat|1:00|0:45|
-|    |Implementera React drag'n'drop i en ny spelvy|Ej påbörjat|12:30|16:45|
+|    |Administration|Avslutat|1:00|0:45|
+|    |Implementera React drag'n'drop i en ny spelvy|Pågående|12:30|18:15|
 |…|…|…|…|…|
-|    |Summa| |21:00|24:00|
+|    |Summa| |21:00|25:30|
 |    |Tid sedan föregående iteration| | |56:00|
-|    |Tid totalt i projektet| | |80:00|
+|    |Tid totalt i projektet| | |81:30|
 
 
 ### Carolina Skov Pedersen    
