@@ -81,7 +81,7 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte|Avslutat|2:00|1:15|
-|    |Handledarmöte|0:30|0:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
 |    |Daily Scrum|Avslutat|1:00|0:30|
 |    |Spelvy pixi|Pågående|12:00|13:30|
 |    |Merge med master|Avslutat|3:00|4:15|

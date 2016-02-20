@@ -203,12 +203,15 @@ Ingenting nytt från testansvariga denna iteration.
 |Krav|Uppgift|Skattad tid (h)|
 |----|-------|--------------:|
 |    |Iterationsplaneringsmöte|2|
+|    |Spelvy pixi|12|
+|    |Merge med master|3|
+|    |Läs på om redux|1|
 |    |Handledarmöte|0.5|
 |    |Daily Scrum|1|
 |    |Referentgranskning|1|
 |    |Feedback från referentgruppen|0.5|
 |…|…|…|
-|    |Summa|3.5|
+|    |Summa|21|
 
 ### Carolina Skov Pedersen
 
