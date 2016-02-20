@@ -40,12 +40,12 @@ Spelvyn visas.
 1. Applikationen använder den förvalda soffan.
 
 ### Huvudflöde
-* Aktivitet 1
-* Aktivitet 2
-* Aktivitet 3
+* Aktivitet A
+* Aktivitet B
+* Aktivitet C
 
 ### Alternativa flöden
 #### 1: Användaren väljer soffa före björnar
-* Aktivitet 2
-* Aktivitet 1
-* Aktivitet 3
+* Aktivitet B
+* Aktivitet A
+* Aktivitet C
