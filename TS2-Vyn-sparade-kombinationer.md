@@ -7,40 +7,27 @@
 ## Testfall:
 
 ### TF:1 Visa vyn Sparade kombinationer
-Krav 1, U8
+**Krav**: 1, U8
 
-Användningsfall: 8
+**Förkrav**: Användaren har en spelomgång igång (FRÅGA: och har sparat minst en kombination?).
 
-Användaren har sparat minst en kombination (U7).
+**Indata**: Användaren klickar på pilen för att maximera listan över sparade kombinationer.
 
-Indata:
-* U7
-* Användaren klickar på pilen för att visa sparade kombinationer.
+**Utdata**: Vyn för sparade kombinationer visas.
 
-Utdata:
-* Listan över sparade kombinationer expanderas från höger till vänster.
-* Aktörens alla sparade kombinationer visas i en minimerbar lista.
-* En knapp som kan dras åt höger för att minimera listan igen visas till vänster.
+**Beskrivning**: Användaren väljer att maximera listan över sparade kombinationer, bestående av bilder på soffor med nallar i. Listan visas i helskärm. Utöver kombinationerna visas knapparna "Ny soffa" (startar en ny spelomgång), "Visa resultat", samt en pil för att minimera listan så att den visas i högerspalten i spelvyn.
 
-
-* Steg 1: Användningsfall 8
-* Steg 2: En vy renderas ut för användaren bestående av en lista med sparade kombinationer, samt ikoner för Ny soffa, Visa resultat och en pil för att minimera listan.
-   * Steg 2.1: Om användaren valt att spela med fler nallar än sittplatser i soffan, visas icke utplacerade nallar till höger om soffan.
-   * Steg 2.2: Om användaren valt att spela med färre nallar än sittplatser i soffan, visas en eller två tomma soffplatser.
-
-Efterkrav: Inga.
+**Efterkrav**: Vyns samtliga komponenter har renderats ut till användaren.
 
 ### TF:2 Minimera listan och återgå till spelvyn
-Krav 1, U8
+**Krav**: 1, U8
 
-Användningsfall: 8
+**Förkrav**: Användaren har valt att expandera listan med sparade kombinationer (TF:1).
 
-Användaren har valt att expandera listan med sparade kombinationer (TF:1).
+**Indata**: Användaren klickar på pilen för att minimera listan.
 
-Indata: Användaren klickar på pilen för att minimera listan och återgå till spelvyn.
+**Utdata**: Spelvyn visas för användaren, där listan över sparade kombinationer minimerats och visas i högerspalten.
 
-Utdata: Listan minimeras och spelvyn visas för användaren.
+**Beskrivning**: Användaren väljer att minimera listan över sparade kombinationer, så att den visas i högerspalten i spelvyn.
 
-* Steg 1: TF:1
-* Steg 2: Användaren klickar på pilen till vänster för att minimera listan.
-* Steg 3: Listan minimeras och spelvyn visas för användaren.
+**Efterkrav**: Spelvyn visas.
