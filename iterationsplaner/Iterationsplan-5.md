@@ -9,7 +9,7 @@ Vi kan nog också konstatera att risken med att drag and drop inte funkar är un
 Nästa vecka får vi ta fram testfall m.m. så vi kan dokumentera att allt funkar.
 
 ### Kund-/kravansvariga
-
+De första statiska vyerna visades för kunden under ett kort möte måndagen den 15 februari, och hon verkade nöjd. Under torsdagen den 18 februari klargjorde kunden att de björnar som inte får plats i soffan när man har valt fler björnar än soffplatser inte behöver synas bredvid soffan i listan över sparade kombinationer (egentligen permutationer), och att om man har 4 björnar och 2 soffplatser ska kunna få ut 12 permutationer.
 
 ### Testansvariga
 
