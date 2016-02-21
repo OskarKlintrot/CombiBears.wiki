@@ -13,7 +13,7 @@
 
 **Utdata**: Startvyn renderas ut.
 
-**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en fyr-sitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en tvåsitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
 
 **Efterkrav**: Alla startvyns komponenter har renderats ut till användaren.
 
@@ -74,13 +74,13 @@
 
 **Förkrav**: Användaren befinner sig i startvyn.
 
-**Indata**: Användaren trycker på pilen under soffan.
+**Indata**: Användaren trycker på pilen över soffan.
 
 **Utdata**: En ny soffa med fler sittplatser syns.
 
-**Beskrivning**: Under soffan finns en pil. Om användaren klickar på pilen ska en större soffa än den gamla renderas med en mer sittplats.
+**Beskrivning**: Över soffan finns en pil. Om användaren klickar på pilen ska en större soffa än den gamla renderas med en mer sittplats.
 
-**Efterkrav**: En pil finns under soffan som, om man trycker på den, renderar ut en större soffa än den soffan som redan är renderad.
+**Efterkrav**: En pil finns över soffan som, om man trycker på den, renderar ut en större soffa än den soffan som redan är renderad.
 
 ### TF:6 Kan inte välja större soffa om soffan har fyra platser
 **Krav**: 1
@@ -89,24 +89,24 @@
 
 **Indata**: Ingen.
 
-**Utdata**: Ingen pil syns under soffan.
+**Utdata**: Ingen pil syns över soffan.
 
-**Beskrivning**: När användaren har valt den största soffan med fyra sittplatser, så finns det ingen pil under soffan för att välja en större.
+**Beskrivning**: När användaren har valt den största soffan med fyra sittplatser, så finns det ingen pil över soffan för att välja en större.
 
-**Efterkrav**: Det finns ingen pil under soffan när den största soffan är vald.
+**Efterkrav**: Det finns ingen pil över soffan när den största soffan är vald.
 
 ### TF:7 Välj mindre soffa
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn.
 
-**Indata**: Användaren trycker på pilen över soffan.
+**Indata**: Användaren trycker på pilen under soffan.
 
 **Utdata**: En ny soffa med färre sittplatser syns.
 
-**Beskrivning**: Över soffan finns en pil. Om användaren klickar på pilen ska en mindre soffa än den gamla renderas med en färre sittplats.
+**Beskrivning**: Under soffan finns en pil. Om användaren klickar på pilen ska en mindre soffa än den gamla renderas med en färre sittplats.
 
-**Efterkrav**: En pil finns över soffan som, om man trycker på den, renderar ut en mindre soffa än den soffan som redan är renderad.
+**Efterkrav**: En pil finns under soffan som, om man trycker på den, renderar ut en mindre soffa än den soffan som redan är renderad.
 
 ### TF:8 Kan inte välja mindre soffa om soffan har två platser
 **Krav**: 1
@@ -115,11 +115,11 @@
 
 **Indata**: Ingen.
 
-**Utdata**: Ingen pil syns över soffan.
+**Utdata**: Ingen pil syns under soffan.
 
-**Beskrivning**: När användaren har valt den minsta soffan med två sittplatser, så finns det ingen pil över soffan för att välja en mindre.
+**Beskrivning**: När användaren har valt den minsta soffan med två sittplatser, så finns det ingen pil under soffan för att välja en mindre.
 
-**Efterkrav**: Det finns ingen pil över soffan när den minsta soffan är vald.
+**Efterkrav**: Det finns ingen pil under soffan när den minsta soffan är vald.
 
 ### TF:9 Visa färgpalett fönster
 **Krav**: 1
