@@ -44,12 +44,23 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 ### Oskar Klintrot    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|4:00|4:45|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Refaktorera alla komponenter till Stateless Functions|Avslutat|0:30|1:00|
+|    |Revidera testfall - Användare/System|Avslutat|1:00|0:45|
+|    |Permutationer/kombinatorik|Avslutat|3:00|3:45|
+|    |Välja soffa - antal sitsar i startvyn|Avslutat|3:00|2:45|
+|    |Arkitektur - Design Diagram|Avslutat|2:00|3:00|
+|    |Merge to Master|Avslutat|1:00|1:30|
+|    |Presentation|Avslutat|0:00|3:00|
+|    |Uppdatera dokumentationen efter Tobias feedback|Avslutat|0:00|1:30|
+|    |Gemensamma komponenter|Ej påbörjat|2:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:00|23:30|
+|    |Tid sedan föregående iteration| | |72:00|
+|    |Tid totalt i projektet| | |95:30|
 
 ### Micael Persson    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
