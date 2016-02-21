@@ -13,7 +13,7 @@
 
 **Utdata**: Startvyn renderas ut.
 
-**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en fyr-sitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en tvåsitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
 
 **Efterkrav**: Alla startvyns komponenter har renderats ut till användaren.
 
