@@ -23,12 +23,22 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Kolla över layouten, använd Foundation vid behov|Pågående|1:30|7:00|
+|    |Inline CSS|Avslutat|2:00|0:45|
+|    |Refaktorera alla komponenter till Stateless Functions|Avslutat|2:00|0:30|
+|    |Revidera testfall - Användare/System|Avslutat|1:00|0:30|
+|    |Kundmöte|Avslutat|0:30|0:15|
+|    |Lägga upp info om kundmöten på wikin på GitHub| |0:45|
+|    |Presentation Elaboration (förbereda/sätta sig in i React/Redux-flödet)|Avslutat|4:00|8:00|
+|    |Lyssna på presentationer Elaboration|Avslutat| |2:15|
+|    |Kravlista|Avslutat|2:30|1:15|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
-
+|    |Summa| |19:00|26:15|
+|    |Tid sedan föregående iteration| | |60:45|
+|    |Tid totalt i projektet| | |87|
 
 ### Oskar Klintrot    
 
