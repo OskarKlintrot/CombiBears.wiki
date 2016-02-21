@@ -122,12 +122,23 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 ### Lisa Westlund   
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|4:00|4:15|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Kolla över layouten, använd Foundation vid behov|Pågående|1:30|6:15|
+|    |Inline CSS|Avslutat|2:00|0:45|
+|    |Refaktorera alla komponenter till Stateless Functions|Avslutat|2:00|0:30|
+|    |Revidera testfall - Användare/System|Avslutat|1:00|0:30|
+|    |Revidera användarfallen - Användare/System|Avslutat|4:00|4:30|
+|    |Revidera risklistan, gå över sannolikhet/konsekvens|Avslutat|0:30|0:45|
+|    |Soffor - Objektgrafik i Illustrator|Pågående|3:30|6:15|
+|    |Kolla på presentationer för Elaboration|Avslutat|0:00|2:30|
+|    |Uppdatera dokument utifrån feedback|Avslutat|0:00|1:15|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00|29:00 |
+|    |Tid sedan föregående iteration| | |70:00|
+|    |Tid totalt i projektet| | |99:00|
 
 ### Burn down chart
 
