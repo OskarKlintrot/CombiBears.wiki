@@ -217,8 +217,9 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
 |    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
 |    |Implementera React drag'n'drop i en ny spelvy|Ej påbörjat|12:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |…|…|…|…|…|
-|    |Summa| |20:00| |
+|    |Summa| |20:30| |
 |    |Tid sedan föregående iteration| | |59:30|
 |    |Tid totalt i projektet| | |59:30|
 
