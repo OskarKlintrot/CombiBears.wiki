@@ -31,10 +31,11 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |    |Refaktorera alla komponenter till Stateless Functions|Avslutat|2:00|0:30|
 |    |Revidera testfall - Användare/System|Avslutat|1:00|0:30|
 |    |Kundmöte|Avslutat|0:30|0:15|
-|    |Lägga upp info om kundmöten på wikin på GitHub| |0:45|
 |    |Presentation Elaboration (förbereda/sätta sig in i React/Redux-flödet)|Avslutat|4:00|8:00|
-|    |Lyssna på presentationer Elaboration|Avslutat| |2:15|
 |    |Kravlista|Avslutat|2:30|1:15|
+|    |Permutationer/kombinatorik|Ej påbörjat|1:00| |
+|    |Lyssna på presentationer Elaboration|Avslutat| |2:15|
+|    |Lägga upp info om kundmöten på wikin på GitHub|Avslutat| |0:45|
 |…|…|…|…|…|
 |    |Summa| |19:00|26:15|
 |    |Tid sedan föregående iteration| | |60:45|
