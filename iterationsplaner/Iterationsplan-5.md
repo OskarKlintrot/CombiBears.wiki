@@ -221,13 +221,19 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Handledarmöte|Ej påbörjat|0:30| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Kolla över layouten, använd Foundation vid behov|På gång|1:30|30|
+|    |Inline CSS||2:00|0:00|
+|    |Refaktorera alla komponenter till Stateless Functions|På gång|2:00|0:30|
+|    |Revidera testfall - Användare/System|På gång|1:00|0:30|
+|    |Kravlista|Avslutat|1:00|0:30|
+|    |Statisk resultatvy - Visa lösningar|Avslutat|5:00 |10:00|
+|    |Statisk resultatvy - Dolda lösningar|Avslutat| 4:00|5:00|
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| 21|
+|    |Tid sedan föregående iteration| | |69:00|
+|    |Tid totalt i projektet| | |90:00|
 
 ### Lisa Westlund
 
