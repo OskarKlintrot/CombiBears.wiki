@@ -4,7 +4,9 @@
 
 
 ### Tekniskt ansvariga
-
+Det finns nu väldigt basic drag and drop funktionalitet i spelvyn.
+Vi kan nog också konstatera att risken med att drag and drop inte funkar är undanröjd. Jag (Micael) har provat att bygga till en iOS-app med cordova samt testat i emulatorn och det ser ut att funka hyfsat.
+Nästa vecka får vi ta fram testfall m.m. så vi kan dokumentera att allt funkar.
 
 ### Kund-/kravansvariga
 
@@ -39,14 +41,20 @@
 |    |Tid totalt i projektet| | |0:00|
 
 ### Micael Persson    
-
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:45|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00|0:00|
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00|0:00|
+|    |Implementera React drag'n'drop i en ny spelvy|Avslutat|12:30|17:45|
+|    |Testa på iPad|Avslutat|0:00|0:30|
+|    |Administration|Avslutat|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:30|24:00|
+|    |Tid sedan föregående iteration| | |59:30|
+|    |Tid totalt i projektet| | |83:30|
 
 
 ### Johnny Pesola    
