@@ -83,7 +83,7 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 
 ### Alternativa aktiviteter
 
-#### A2(a): Det finns ingen legalplats i närheten
+#### A2(a): Det finns ingen legal plats i närheten
 1. Applikationen placerar björnen på en ledig plats på golvet.
 
 #### C1(a): Alla nallar är inte utplacerade
@@ -106,3 +106,35 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 * Huvudflöde
 * (Aktivitet B)
 * Huvudflöde
+
+
+## AF 3: Spela omgång
+-
+
+
+## AF 4: Visa resultat
+
+### Användare
+Elever i åldersgruppen 6-9 år.
+
+### Beskrivning av användningsfall
+Användaren väljer att visa resultat, för att se om samtliga kombinationer hittats eller ej. Användaren har möjlighet att visa lösningen för ej hittade kombinationer.
+
+### Startvillkor
+Användaren spelar en omgång.
+
+### Slutvillkor
+Användaren ser resultatet.
+
+### Aktiviteter
+#### A: Visa resultat
+1. Användaren klickar på "Visa resultat"
+2. Applikationen beräknar resultatet och visar dels en mätare bestående av antal möjliga kombinationer och antal hittade kombinationer, dels en lista av samtliga hittade kombinationer i form av nallar i soffor. De kombinationer som eventuellt inte hittats visas i form av platshållare sist i listan.
+
+#### B: Visa lösning
+1. Användaren klickar på "Visa lösning".
+2. Applikationen visar de ej hittade kombinationerna genom att byta ut platshållarbilderna till kombinationer som visar lösningarna.
+
+### Huvudflöde
+* Aktivitet A
+* (Aktivitet B)
