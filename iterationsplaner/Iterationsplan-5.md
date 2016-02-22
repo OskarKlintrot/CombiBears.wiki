@@ -1,12 +1,10 @@
 ## Analyser av föregående iteration
 
 ### Projektledare
-
+Denna veckan har vi börjat få till viss interaktivitet i applikationen. Både startvyn och spelvyn har kopplats till Redux, även om inte all funktionalitet finns på plats än. Vi har även gått igenom och städat upp i koden, css:en och dokumentationen.
 
 ### Tekniskt ansvariga
-Det finns nu väldigt basic drag and drop funktionalitet i spelvyn.
-Vi kan nog också konstatera att risken med att drag and drop inte funkar är undanröjd. Jag (Micael) har provat att bygga till en iOS-app med cordova samt testat i emulatorn och det ser ut att funka hyfsat.
-Nästa vecka får vi ta fram testfall m.m. så vi kan dokumentera att allt funkar.
+Det finns nu väldigt basic drag and drop funktionalitet i spelvyn. Vi kan nog också konstatera att risken med att drag and drop inte funkar är undanröjd. Vi har provat att bygga till en iOS-app med cordova samt testat i emulatorn och det ser ut att funka hyfsat. Nästa vecka får vi ta fram testfall m.m. så vi kan dokumentera att allt funkar.
 
 ### Kund-/kravansvariga
 De första statiska vyerna visades för kunden under ett kort möte måndagen den 15 februari, och hon verkade nöjd. Under torsdagen den 18 februari klargjorde kunden att de björnar som inte får plats i soffan när man har valt fler björnar än soffplatser inte behöver synas bredvid soffan i listan över sparade kombinationer (egentligen permutationer), och att om man har 4 björnar och 2 soffplatser ska kunna få ut 12 permutationer.
@@ -16,6 +14,11 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 
 ## Mål med kommande iteration
 
+  - Implementera tillräckligt med funktionalitet för att få ett flöde genom applikationen, både med avseende på användaren och staten
+  - Jobba med layouten, skapa ett enhetligt utseende och placera ut komponenterna på rätt positioner i applikationen
+  - Testa applikationen på en riktig iPad
+  - Arbeta vidare med grafiken, framförallt med ikoner, nallar och bakgrundsbilden
+  - Göra klart referentgranskningen och ta hand om feedbacken vi får
 
 ## Tidsrapportering
 
@@ -259,3 +262,6 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |    |Tid totalt i projektet| | |0:00|
 
 ## Risker som ska hanteras under iterationen
+
+  - Testa applikationen på en fysisk iPad
+  - Uppskatta att den funktionalitet vi ska implementera faktiskt kommer hinnas med under construction-fasen
