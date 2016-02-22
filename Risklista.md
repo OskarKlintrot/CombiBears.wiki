@@ -1,11 +1,10 @@
 # Top 5 risker
 
- 1. Risk #12: Prio 15  
- 2. Risk #13: Prio 15
- 3. Risk #15: Prio 10
- 4. Risk #11: Prio 10
- 5. Risk #01: Prio 8
-
+ 1. Risk #16: Prio 15  
+ 2. Risk #12: Prio 15  
+ 3. Risk #13: Prio 15
+ 4. Risk #15: Prio 10
+ 5. Risk #11: Prio 10
 
 # Öppna risker
 
@@ -126,6 +125,15 @@ Då gruppen arbetar fram en webbapplikation som framöver ska byggas till en nat
 * Sannolikhetsstrategi: Implementera offlinefunktionalitet så snart applikationens grundläggande delar finns på plats.
 * Konsekvensstrategi: Undersöka varför det inte fungerar och åtgärda felet.
 
+## 16. Funktionalitet visar sig vara för omfattande för att kunna implementeras i tid
+Eftersom det har varit mycket nya tekniker och i stort sett ingen av oss har tidigare gjort varken spel eller appar. Detta har gjort det svårt att uppskatta hur mycket vi kommer kunna hinna med.
+* Sannolikhet: 3
+* Konsekvens: 5
+* Prioritet: 15
+* Bevakningsstrategi: Kontinuerlig avstämning av hur långt alla har kommit
+* Sannolikhetsstrategi: Se till att alla håller tidsplaneringen
+* Konsekvensstrategi: Diskutera med kunden vilken funktionalitet som är viktigast
+
 # Stängda risker
 
 ## 09. Kunden kan inte lägga upp applikationen på AppStore
@@ -135,14 +143,6 @@ Då gruppen arbetar fram en webbapplikation som framöver ska byggas till en nat
 * Bevakningsstrategi: Detta undersöks i Inception-fasen och en diskussion hålls med kunden.
 * Sannolikhetsstrategi: Inget vi kan påverka.
 * Konsekvensstrategi: Skapa en app som fungerar som en web-app i första hand men också kan fungera som en app på App Store.
-
-## 14. Gruppen hinner inte eller kan inte skapa all grafik som krävs
-* Sannolikhet: 1
-* Konsekvens: 5
-* Prioritet: 5
-* Bevakningsstrategi: Se till att grafik-uppgifterna delas ut varje vecka och att gruppmedlemmarna utför de uppgifter de tilldelats.
-* Sannolikhetsstrategi: De som har mest erfarenhet av att skapa grafik i gruppen tar det största ansvaret för grafik-uppgifterna. Grafiken utvecklas stegvis.
-* Konsekvensstrategi: Vi levererar appen med den inte fullt utvecklade grafiken.
 
 ## 10. Pixi fungerar inte med React
 * Sannolikhet: 2
@@ -154,3 +154,11 @@ Då gruppen arbetar fram en webbapplikation som framöver ska byggas till en nat
 
 ### Uppdatering
 Konsekvensen har minskat från 5 till 2, då vi framför allt undersöker alternativa lösningar, och mest troligt inte kommer använda Pixi.
+
+## 14. Gruppen hinner inte eller kan inte skapa all grafik som krävs
+* Sannolikhet: 1
+* Konsekvens: 5
+* Prioritet: 5
+* Bevakningsstrategi: Se till att grafik-uppgifterna delas ut varje vecka och att gruppmedlemmarna utför de uppgifter de tilldelats.
+* Sannolikhetsstrategi: De som har mest erfarenhet av att skapa grafik i gruppen tar det största ansvaret för grafik-uppgifterna. Grafiken utvecklas stegvis.
+* Konsekvensstrategi: Vi levererar appen med den inte fullt utvecklade grafiken.
