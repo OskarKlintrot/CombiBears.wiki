@@ -83,17 +83,6 @@ Kunden ändrar till exempel kraven under projektets gång, eller vill lägga til
 * Sannolikhetsstrategi: Hålla uppe kommunikationen i gruppen så att eventuella försvinnanden på grund av överbelastning eller liknande upptäcks i tid.
 * Konsekvensstrategi: Snabbt meddela kursansvariga om att personen är okontaktbar och försöka att dela upp personens uppgifter på resten av gruppen.
 
-## 10. Pixi fungerar inte med React
-* Sannolikhet: 2
-* Konsekvens: 2
-* Prioritet: 4
-* Bevakningsstrategi: Detta undersöks i applikationsprototypen som byggs, där vi också tittar på andra alternativa lösningar.
-* Sannolikhetsstrategi: Inget vi kan påverka.
-* Konsekvensstrategi: Diskutera om vi ska stryka Pixi eller React.
-
-### Uppdatering
-Konsekvensen har minskat från 5 till 2, då vi framför allt undersöker alternativa lösningar, och mest troligt inte kommer använda Pixi.
-
 ## 11. Gruppen hinner inte lära sig de nya teknikerna
 Gruppen hinner inte lära sig de nya teknikerna (React, Redux, Pixi) tillräckligt bra för att kunna skapa applikationen med hjälp av dessa tekniker innan deadline.  
 * Sannolikhet: 2
@@ -154,3 +143,14 @@ Då gruppen arbetar fram en webbapplikation som framöver ska byggas till en nat
 * Bevakningsstrategi: Se till att grafik-uppgifterna delas ut varje vecka och att gruppmedlemmarna utför de uppgifter de tilldelats.
 * Sannolikhetsstrategi: De som har mest erfarenhet av att skapa grafik i gruppen tar det största ansvaret för grafik-uppgifterna. Grafiken utvecklas stegvis.
 * Konsekvensstrategi: Vi levererar appen med den inte fullt utvecklade grafiken.
+
+## 10. Pixi fungerar inte med React
+* Sannolikhet: 2
+* Konsekvens: 2
+* Prioritet: 4
+* Bevakningsstrategi: Detta undersöks i applikationsprototypen som byggs, där vi också tittar på andra alternativa lösningar.
+* Sannolikhetsstrategi: Inget vi kan påverka.
+* Konsekvensstrategi: Diskutera om vi ska stryka Pixi eller React.
+
+### Uppdatering
+Konsekvensen har minskat från 5 till 2, då vi framför allt undersöker alternativa lösningar, och mest troligt inte kommer använda Pixi.
