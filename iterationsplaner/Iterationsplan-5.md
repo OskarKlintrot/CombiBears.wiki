@@ -125,12 +125,20 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 ### Marco Villegas Tello    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Kolla över layouten, använd Foundation vid behov|På gång|1:30|30|
+|    |Inline CSS||2:00|0:00|
+|    |Refaktorera alla komponenter till Stateless Functions|På gång|2:00|0:30|
+|    |Revidera testfall - Användare/System|På gång|1:00|0:30|
+|    |Kravlista|Avslutat|1:00|0:30|
+|    |Statisk resultatvy - Visa lösningar|Avslutat|5:00 |10:00|
+|    |Statisk resultatvy - Dolda lösningar|Avslutat| 4:00|5:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00|21:00|
+|    |Tid sedan föregående iteration| | |69:00|
+|    |Tid totalt i projektet| | |90:00|
 
 
 ### Lisa Westlund   
@@ -166,23 +174,35 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kundmöte|Ej påbörjat|0:30| |
+|    |Sparade permutationsvyn: Lägg till länkar till de andra vyerna|Ej påbörjat|0:30| |
+|    |Sparade permutationsvyn: Hämta sparade permutationer från Redux Store och rendera ut dynamiskt|Ej påbörjat|5:00| |
+|    |Spelvyn: Lägg till ikoner och länkar till andra vyer|Ej påbörjat|3:00| |
+|    |Feedback från referentgranskning|Ej påbörjat|2:00| |
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|5:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |87:00|
+|    |Tid totalt i projektet| | |87:00|
 
 ### Oskar Klintrot
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00| |
+|    |Skapa en gemensam komponent för att rendera ut björnar|Ej påbörjat|4:00| |
+|    |Startvyn: Spara valda nall-kombinationer i Redux Store|Ej påbörjat |1:00| |
+|    |Spelvyn: Göra det möjligt att flytta nallar, dvs en flyttad nalle ska tas bort från sin föregående plats|Ej påbörjat|2:30| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |14:30| |
+|    |Tid sedan föregående iteration| | |95:30|
+|    |Tid totalt i projektet| | |95:30|
 
 ### Micael Persson
 
@@ -190,11 +210,16 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00| |
+|    |Testfall spelvyn|Ej påbörjat|4:00| |
+|    |Referentgranskning|Ej påbörjat|3:00| |
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |15:00| |
+|    |Tid sedan föregående iteration| | |83:30|
+|    |Tid totalt i projektet| | |83:30|
 
 ### Johnny Pesola
 
@@ -202,20 +227,33 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00| |
+|    |Feedback från referentgranskning|Ej påbörjat|2:00| |
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|2:00| |
+|    |Spelvyn: Permutationer ska sparas i Redux Store|Ej påbörjat|6:00| |
+|    |Ikoner|Ej påbörjat|4:00| | (Prioritera tasken ovan, Johnny!)
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |81:30|
+|    |Tid totalt i projektet| | |81:30|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Kundmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Bakgrundsbild|Ej påbörjat|1:00| |
+|    |Ikoner|Ej påbörjat|5:00| |
+|    |Nallegrafik|Ej påbörjat|7:00| |
+|    |Resultatvyn: Research|Ej påbörjat|4:00| |
+|    |Resultatvyn: CSS inline|Ej påbörjat|4:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
+|    |Summa| |25:30| |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
@@ -225,9 +263,17 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00| |
+|    |Startvyn: Spara valda nall-kombinationer i Redux Store|Ej påbörjat|1:00| |
+|    |Planera användartestning|Ej påbörjat|3:00| |
+|    |Startvyn: Bara en colorpicker ska kunna vara öppen på samma gång|Ej påbörjat|4:00| |
+|    |Startvyn: Stäng colorpicker när man klickar utanför rutan|Ej påbörjat|4:00| |
+|    |Testrapport 2|Ej påbörjat|2:00| |
+|    |Foundation|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
+|    |Summa| |21:00| |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
@@ -235,31 +281,33 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
-|    |Handledarmöte|Avslutat|0:30|0:30|
-|    |Kolla över layouten, använd Foundation vid behov|På gång|1:30|30|
-|    |Inline CSS||2:00|0:00|
-|    |Refaktorera alla komponenter till Stateless Functions|På gång|2:00|0:30|
-|    |Revidera testfall - Användare/System|På gång|1:00|0:30|
-|    |Kravlista|Avslutat|1:00|0:30|
-|    |Statisk resultatvy - Visa lösningar|Avslutat|5:00 |10:00|
-|    |Statisk resultatvy - Dolda lösningar|Avslutat| 4:00|5:00|
+|    |Iterationsplaneringsmöte|Avslutat|3:00| |
+|    |Handledarmöte|Avslutat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Referentgranskning|Ej påbörjat|3:00| |
+|    |Testfall|Ej påbörjat|3:00| |
+|    |Resultatvyn: CSS inline|Ej påbörjat|1:00| |
+|    |Redux research|Ej påbörjat|4:00| |
 |…|…|…|…|…|
-|    |Summa| |20:00| 21|
-|    |Tid sedan föregående iteration| | |69:00|
+|    |Summa| |15:00| |
+|    |Tid sedan föregående iteration| | |90:00|
 |    |Tid totalt i projektet| | |90:00|
 
 ### Lisa Westlund
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Soffor|Påbörjat|2:00| |
+|    |Sparade permutationsvyn: Hämta sparade permutationer från Redux Store och rendera ut dynamiskt|Ej påbörjat|3:00| |
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |11:00| |
+|    |Tid sedan föregående iteration| | |99:00|
+|    |Tid totalt i projektet| | |99:00|
 
 ## Risker som ska hanteras under iterationen
 
