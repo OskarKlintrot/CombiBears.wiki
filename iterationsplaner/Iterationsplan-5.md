@@ -182,8 +182,9 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |    |Spelvyn: Lägg till ikoner och länkar till andra vyer|Ej påbörjat|3:00| |
 |    |Feedback från referentgranskning|Ej påbörjat|2:00| |
 |    |Skapa en gemensam soffa-komponent|Ej påbörjat|5:00| |
+|    |Testfall|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |20:00| |
+|    |Summa| |21:00| |
 |    |Tid sedan föregående iteration| | |87:00|
 |    |Tid totalt i projektet| | |87:00|
 
