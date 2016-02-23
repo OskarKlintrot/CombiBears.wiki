@@ -13,7 +13,7 @@
 
 **Utdata**: Startvyn renderas ut.
 
-**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en tvåsitsig soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
+**Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Appen renderar då ut startvyn bestående av en logotyp, en ruta med en soffa, en ruta med en fyra nallar, en startknapp samt en informations knapp.
 
 **Efterkrav**: Alla startvyns komponenter har renderats ut till användaren.
 
@@ -237,3 +237,16 @@
 **Beskrivning**: För att stänga informationsrutan så kan användaren trycka utanför informationsrutan.
 
 **Efterkrav**: Rutan med information försvinner.
+
+### TF:19 Bara ett färgpalett fönster kan vara öppet åt gången
+**Krav**: 1
+
+**Förkrav**: Användaren har ett färgpalett fönster öppet.
+
+**Indata**: Användaren försöker öppna ännu ett färgpalett fönster.
+
+**Utdata**: Det första färgpalett fönstret försvinner och ett nytt fönster öppnas.
+
+**Beskrivning**: Bara ett färgpalett fönster kan vara öppet åt gången. Om användaren försöker öppna ett till fönster så stänger sig det första fönstret och ett annat öppnas.
+
+**Efterkrav**: Det första färgpalett fönstret har försvunnit och ett annat färgpalett fönster har öppnats.
