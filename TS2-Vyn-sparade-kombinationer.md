@@ -15,7 +15,7 @@
 
 **Utdata**: Vyn för sparade kombinationer visas.
 
-**Beskrivning**: Användaren väljer att maximera listan över sparade kombinationer, bestående av bilder på soffor med nallar i. Listan visas i helskärm. Utöver kombinationerna visas knapparna "Ny soffa" (startar en ny spelomgång), "Visa resultat", samt en pil för att minimera listan så att den visas i högerspalten i spelvyn.
+**Beskrivning**: Användaren väljer att maximera listan över sparade kombinationer, bestående av bilder på soffor med nallar i. Listan visas i helskärm. Utöver kombinationerna visas knapparna "Ny soffa" (avslutar den pågående spelomgången), "Visa resultat", samt en pil för att minimera listan så att den visas i högerspalten i spelvyn.
 
 **Efterkrav**: Vyns samtliga komponenter har renderats ut till användaren.
 
@@ -32,8 +32,8 @@
 
 **Efterkrav**: Spelvyn visas.  
 
-### TF:3 Starta en ny spelomgång från vyn Sparade kombinationer
-**Krav**: 1, U8
+### TF:3 Avsluta en pågående spelomgång från vyn Sparade kombinationer
+**Krav**: 1, U4
 
 **Förkrav**: Användaren har valt att expandera listan med sparade kombinationer (TF:1).
 
@@ -41,12 +41,12 @@
 
 **Utdata**: Sparade kombinationer raderas och startmenyn visas.
 
-**Beskrivning**: Användaren klickar på "Ny soffa" för att starta en ny spelomgång. Sparade kombinationer raderas och startmenyn visas.
+**Beskrivning**: Användaren klickar på "Ny soffa" för att avsluta den pågående spelomgången. Sparade kombinationer raderas och startmenyn visas.
 
 **Efterkrav**: Startmenyn visas.  
 
 ### TF:4 Visa resultat
-**Krav**: 1, U8
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har valt att expandera listan med sparade kombinationer (TF:1).
 
@@ -54,6 +54,6 @@
 
 **Utdata**: Resultatvyn visas.
 
-**Beskrivning**: Användaren klickar på knappen "Visa resultat". Användarens sparade kombinationer visas och en statusbar visar med siffror och antal rutor hur många kombinationer som hittats av hur många möjliga. De kombinationer som inte hittats visas som platshållare. Knapparna "Ny soffa" (startar en ny spelomgång), "Visa lösning" och "Fortsätt spelomgång" visas.
+**Beskrivning**: Användaren klickar på knappen "Visa resultat". Användarens sparade kombinationer visas och en statusbar visar med siffror och antal rutor hur många kombinationer som hittats av hur många möjliga. De kombinationer som inte hittats visas som platshållare. Knapparna "Ny soffa" (avslutar den pågående spelomgången), "Visa lösning" och "Fortsätt spelomgång" visas.
 
 **Efterkrav**: Resultatvyns samtliga komponenter har renderats ut till användaren.
