@@ -261,9 +261,9 @@ Den här iterationen skrev vi vår första testrapport. Den innehåller inte dir
 |    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
 |    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30| |
 |    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00| |
-|    |Revidera testmallen|Ej påbörjat|0:30| |
 |    |Revidera testfall - Användare/System|Ej påbörjat|1:00| |
 |    |Revidera användarfallen - Användare/System|Ej påbörjat|4:00| |
 |    |Statisk startvy|Ej påbörjat|4:00| |

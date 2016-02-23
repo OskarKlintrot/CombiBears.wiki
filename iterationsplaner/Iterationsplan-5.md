@@ -10,7 +10,7 @@ Det finns nu väldigt basic drag and drop funktionalitet i spelvyn. Vi kan nog o
 De första statiska vyerna visades för kunden under ett kort möte måndagen den 15 februari, och hon verkade nöjd. Under torsdagen den 18 februari klargjorde kunden att de björnar som inte får plats i soffan när man har valt fler björnar än soffplatser inte behöver synas bredvid soffan i listan över sparade kombinationer (egentligen permutationer), och att om man har 4 björnar och 2 soffplatser ska kunna få ut 12 permutationer.
 
 ### Testansvariga
-
+Vi har reviderat hur testfall ska skrivas. Det innebär mindre men fler testfall vilket gör det tydligare vad varje testfall faktiskt testar och vad man kanske har glömt att skriva testfall om. Testrapport 2 kommer skrivas tidigt den här iterationen.
 
 ## Mål med kommande iteration
 
@@ -116,10 +116,20 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30|0:00|
+|    |Refaktorera alla komponenter till Stateless Functions|Avslutat|2:00|2:00|
+|    |Revidera testfall - Användare/System|Avslutat|1:00|3:00|
+|    |Revidera användarfallen - Användare/System|Avslutat|4:00|4:45|
+|    |Statisk startvy|Avslutat|4:00|4:00|
+|    |Presentation Elaboration|Avslutat|4:00|6:00|
+|    |Lyssna på presentationer|Avslutat|2:30|2:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |23:00|26:15|
+|    |Tid sedan föregående iteration| | |47:30|
+|    |Tid totalt i projektet| | |72:45|
 
 
 ### Marco Villegas Tello    
@@ -275,8 +285,8 @@ De första statiska vyerna visades för kunden under ett kort möte måndagen de
 |    |Foundation|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |21:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |71:45|
+|    |Tid totalt i projektet| | |71:45|
 
 ### Marco Villegas Tello
 

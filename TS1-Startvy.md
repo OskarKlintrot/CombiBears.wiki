@@ -30,7 +30,7 @@
 
 **Efterkrav**: Soffan som renderas ut har två sitsar.
 
-### TF:2 Soffan är den samma efter spel.
+### TF:3 Soffan är den samma efter spel.
 **Krav**: 1
 
 **Förkrav**: Användaren har precis haft ett spel igång som antingen är färdigt eller avbrutits.
@@ -43,7 +43,7 @@
 
 **Efterkrav**: Soffan som renderas ut är den samma som den användaren använde i sitt förra spel.
 
-### TF:3 Två björnar är färglagda normalt.
+### TF:4 Två björnar är färglagda normalt.
 **Krav**: 1
 
 **Förkrav**: Inga
@@ -56,7 +56,7 @@
 
 **Efterkrav**: Två björnar är färglagda.
 
-### TF:4 Björnarna är dom samma efter spel.
+### TF:5 Björnarna är dom samma efter spel.
 **Krav**: 1
 
 **Förkrav**: Användaren har precis haft ett spel igång som antingen är färdigt eller avbrutits.
@@ -69,7 +69,7 @@
 
 **Efterkrav**: Björnarana som renderas ut är de samma som dom användaren använde i sitt förra spel.
 
-### TF:5 Välj större soffa
+### TF:6 Välj större soffa
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn.
@@ -82,7 +82,7 @@
 
 **Efterkrav**: En pil finns över soffan som, om man trycker på den, renderar ut en större soffa än den soffan som redan är renderad.
 
-### TF:6 Kan inte välja större soffa om soffan har fyra platser
+### TF:7 Kan inte välja större soffa om soffan har fyra platser
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har valt en soffa med fyra platser
@@ -95,7 +95,7 @@
 
 **Efterkrav**: Det finns ingen pil över soffan när den största soffan är vald.
 
-### TF:7 Välj mindre soffa
+### TF:8 Välj mindre soffa
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn.
@@ -108,7 +108,7 @@
 
 **Efterkrav**: En pil finns under soffan som, om man trycker på den, renderar ut en mindre soffa än den soffan som redan är renderad.
 
-### TF:8 Kan inte välja mindre soffa om soffan har två platser
+### TF:9 Kan inte välja mindre soffa om soffan har två platser
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har valt en soffa med två platser.
@@ -121,7 +121,7 @@
 
 **Efterkrav**: Det finns ingen pil under soffan när den minsta soffan är vald.
 
-### TF:9 Visa färgpalett fönster
+### TF:10 Visa färgpalett fönster
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn.
@@ -134,7 +134,7 @@
 
 **Efterkrav**: En färgpalett visas bredvid björnen användaren klickat på.
 
-### TF:10 Stäng färgpalett fönstret
+### TF:11 Stäng färgpalett fönstret
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har ett färgpalett fönster öppet brevid en björn.
@@ -147,7 +147,7 @@
 
 **Efterkrav**: Färgpalett fönstret finns inte längre på skärmen. Ingen björn har bytt färg jämfört med vad för färg dom hade innan fönstret öppnades upp.
 
-### TF:11 Välj färg på björn
+### TF:12 Välj färg på björn
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har ett färgpalett fönster öppet brevid en björn.
@@ -160,7 +160,7 @@
 
 **Efterkrav**: Färgpalett fönstret finns inte längre på skärmen. Den björn som valdes när färgpaletten öppnades är nu i samma färg som valdes av användaren.
 
-### TF:12 Man kan inte välja en färg som redan är vald för en björn.
+### TF:13 Man kan inte välja en färg som redan är vald för en björn.
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har ett färgpalett fönster öppet brevid en björn.
@@ -173,7 +173,7 @@
 
 **Efterkrav**: Färger som finns på andra björnar går inte att välja i färgpalett fönstret. Dessa färger har dessutom ett kryss renderat ovanför dom.
 
-### TF:13 Ta bort färg från björn
+### TF:14 Ta bort färg från björn
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har minst tre björnar färglagda.
@@ -186,7 +186,7 @@
 
 **Efterkrav**: Den färglagda björnen som tryckts på är färglös.
 
-### TF:14 Det går inte att ta bort färg från en björn om det bara finns två färgade björnar.
+### TF:15 Det går inte att ta bort färg från en björn om det bara finns två färgade björnar.
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har två björnar färglagda.
@@ -199,7 +199,7 @@
 
 **Efterkrav**: Den färglagda björnen som tryckts på behåller sin färg. Ett färgpalett fönster renderas bredvid björnen.
 
-### TF:15 Öppna informationsrutan
+### TF:16 Öppna informationsrutan
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn.
@@ -212,7 +212,7 @@
 
 **Efterkrav**: En ruta med information om appen renderas till användaren.
 
-### TF:16 Stäng informationsrutan med krysset
+### TF:17 Stäng informationsrutan med krysset
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har informationsrutan öppen.
@@ -225,7 +225,7 @@
 
 **Efterkrav**: Rutan med information försvinner.
 
-### TF:17 Stäng informationsrutan genom att klicka utanför rutan
+### TF:18 Stäng informationsrutan genom att klicka utanför rutan
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har informationsrutan öppen.
