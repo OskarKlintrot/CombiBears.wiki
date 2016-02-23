@@ -30,4 +30,30 @@
 
 **Beskrivning**: Användaren väljer att minimera listan över sparade kombinationer, så att den visas i högerspalten i spelvyn.
 
-**Efterkrav**: Spelvyn visas.
+**Efterkrav**: Spelvyn visas.  
+
+### TF:3 Starta en ny spelomgång från vyn Sparade kombinationer
+**Krav**: 1, U8
+
+**Förkrav**: Användaren har valt att expandera listan med sparade kombinationer (TF:1).
+
+**Indata**: Användaren klickar på knappen "Ny soffa".
+
+**Utdata**: Sparade kombinationer raderas och startmenyn visas.
+
+**Beskrivning**: Användaren klickar på "Ny soffa" för att starta en ny spelomgång. Sparade kombinationer raderas och startmenyn visas.
+
+**Efterkrav**: Startmenyn visas.  
+
+### TF:4 Visa resultat
+**Krav**: 1, U8
+
+**Förkrav**: Användaren har valt att expandera listan med sparade kombinationer (TF:1).
+
+**Indata**: Användaren klickar på knappen "Visa resultat".
+
+**Utdata**: Resultatvyn visas.
+
+**Beskrivning**: Användaren klickar på knappen "Visa resultat". Användarens sparade kombinationer visas och en statusbar visar med siffror och antal rutor hur många kombinationer som hittats av hur många möjliga. De kombinationer som inte hittats visas som platshållare. Knapparna "Ny soffa" (startar en ny spelomgång), "Visa lösning" och "Fortsätt spelomgång" visas.
+
+**Efterkrav**: Resultatvyns samtliga komponenter har renderats ut till användaren.
