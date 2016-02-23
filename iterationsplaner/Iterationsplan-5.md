@@ -279,12 +279,12 @@ Vi har reviderat hur testfall ska skrivas. Det innebär mindre men fler testfall
 |    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00| |
 |    |Startvyn: Spara valda nall-kombinationer i Redux Store|Ej påbörjat|1:00| |
 |    |Planera användartestning|Ej påbörjat|3:00| |
-|    |Startvyn: Bara en colorpicker ska kunna vara öppen på samma gång|Ej påbörjat|4:00| |
+|    |Startvyn: Bara en colorpicker ska kunna vara öppen på samma gång|Ej påbörjat|4:00|
 |    |Startvyn: Stäng colorpicker när man klickar utanför rutan|Ej påbörjat|4:00| |
-|    |Testrapport 2|Ej påbörjat|2:00| |
+|    |Testrapport 2|Ej påbörjat|0:30| |
 |    |Foundation|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |21:00| |
+|    |Summa| |19:30| |
 |    |Tid sedan föregående iteration| | |71:45|
 |    |Tid totalt i projektet| | |71:45|
 
