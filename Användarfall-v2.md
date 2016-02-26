@@ -53,7 +53,6 @@ Spelvyn visas.
 * Aktivitet A
 * Aktivitet C
 
-
 ## AF 2: Spara kombination
 
 ### Användare
@@ -107,10 +106,53 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 * (Aktivitet B)
 * Huvudflöde
 
-
 ## AF 3: Spela omgång
--
 
+### Användare
+Elever i åldersgruppen 6-9 år.
+
+### Beskrivning av användningsfall
+Användaren spelar en omgång.
+
+### Startvillkor
+Användaren har tryckt på "starta" knappen i startvyn.
+
+### Slutvillkor
+Användaren skickas till resultatvyn.
+
+### Alternativt Slutvillkor
+Användaren skickas till startvyn.
+
+### Aktiviteter
+#### A: Spara en kombination (upprepa som längst tills det inte finns några kombinationer kvar)
+1. Användarfall 2
+
+#### B: Spelet är slut
+1. Applikationen meddelar användaren om att spelet är slut.
+2. Användaren trycker bort meddelande.
+3. Applikationen skickar användaren till resultatvyn.
+
+#### C: Se lösning
+1. Användaren navigerar till resultatvyn och trycker på knappen "se lösning".
+2. Applikationen visar alla möjliga kombinationer, där de kombinationer som användaren inte hittat är speciellt markerade.
+
+#### D: Avsluta spelet
+1. Användaren trycker på "ny soffa" knappen.
+2. Applikationen skickar användaren till startvyn.
+
+### Huvudflöde
+* Aktivitet A
+* Aktivitet B
+
+### Alternativa flöden
+#### 1: Användaren tittar på facit innan spelet är slut
+* Aktivitet A
+* Aktivitet C
+* Aktivitet B
+
+#### 2: Användaren avslutar pågående spel
+* (Aktivitet A)
+* Aktivitet D
 
 ## AF 4: Visa resultat
 
