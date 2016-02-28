@@ -33,7 +33,7 @@
 |    |Skapa en gemensam soffa-komponent|Ej påbörjat|5:00| |
 |    |Testfall|Avslutat|1:00|0:30|
 |    |Sparade permutationsvyn: Göra sofflistan till en egen komponent|Avslutat| |0:30|
-|    |Skapa exempeluträkningar av permutationer| |0:30|
+|    |Skapa exempeluträkningar av permutationer|Avslutat| |0:30|
 |…|…|…|…|…|
 |    |Summa| |21:00|16:00|
 |    |Tid sedan föregående iteration| | |87:00|
