@@ -42,7 +42,7 @@ Vi har reviderat hur testfall ska skrivas. Det innebär mindre men fler testfall
 |…|…|…|…|…|
 |    |Summa| |19:00|26:15|
 |    |Tid sedan föregående iteration| | |60:45|
-|    |Tid totalt i projektet| | |87|
+|    |Tid totalt i projektet| | |87:00|
 
 ### Oskar Klintrot    
 
