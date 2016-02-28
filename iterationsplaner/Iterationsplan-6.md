@@ -23,7 +23,7 @@
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Avslutat|2:00|3:00|
 |    |Handledarmöte|Avslutat|0:30|0:30|
-|    |Administration|Avslutat|0:30|0:15|
+|    |Administration|Avslutat|0:30|0:30|
 |    |Daily Scrum|Avslutat|1:00|0:30|
 |    |Kundmöte|Avslutat|0:30|0:15|
 |    |Sparade permutationsvyn: Lägg till länkar till de andra vyerna|Avslutat|0:30|0:30|
@@ -35,9 +35,9 @@
 |    |Sparade permutationsvyn: Göra sofflistan till en egen komponent|Avslutat| |0:30|
 |    |Skapa exempeluträkningar av permutationer|Avslutat| |0:30|
 |…|…|…|…|…|
-|    |Summa| |21:00|16:00|
+|    |Summa| |21:00|15:45|
 |    |Tid sedan föregående iteration| | |87:00|
-|    |Tid totalt i projektet| | |93:00|
+|    |Tid totalt i projektet| | |102:45|
 
 ### Oskar Klintrot    
 
