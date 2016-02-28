@@ -1,6 +1,7 @@
-# Testspecifikationskod (TS:X) Titel
-## Testmiljöer
-* Google Chrome
+# TS:3 Spelvy
+##Testmiljöer
+* iPAD
+* iOS9
 
 ## Testfall:
 ### Testfallskod (TF:1): Visa spelvyn i början av spelomgång
@@ -55,7 +56,9 @@
 
 **Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
 
+
 ## Testfallskod (TF:5): Spara kombination
+
 **Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
 
 **Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
