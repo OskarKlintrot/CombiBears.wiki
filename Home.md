@@ -54,6 +54,7 @@
 ### Testspecifikationer
   - [TS1 Startvy](TS1 Startvy)
   - [TS2 Vyn sparade kombinationer](TS2 Vyn sparade kombinationer)
+  - [TS3 Spelvy](TS3 Spelvy)
 
 ### Testrapporter
   - [Testrapport 1](Testrapport 1)
