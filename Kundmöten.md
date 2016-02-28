@@ -10,7 +10,7 @@ Vi presenterade wireframes för att ge en idé om hur vi tänkt oss att applikat
 
 [Wireframes - version 2](Wireframesv2.pdf)
 
-Vi presenterade wireframes som uppdaterats efter kundens önskemål.
+Vi presenterade wireframes som uppdaterats efter kundens önskemål. De har uppdaterats igen efter detta möte men de som bifogas här är de som presenterades under mötet.
 
 ## Leverans 3 - 2016-02-15
 
