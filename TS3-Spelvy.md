@@ -57,7 +57,7 @@
 **Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
 
 
-## Testfallskod (TF:5): Spara kombination
+### Testfallskod (TF:5): Spara kombination
 
 **Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
 
@@ -71,7 +71,7 @@
 
 **Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
 
-## Testfallskod (TF:6): Det går inte att spara kombination med nallar i startområdet
+### Testfallskod (TF:6): Det går inte att spara kombination med nallar i startområdet
 **Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
 
 **Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
@@ -84,7 +84,7 @@
 
 **Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
 
-## Testfallskod (TF:7): Sparade kombinationslistan uppdateras vid sparning av kombination
+### Testfallskod (TF:7): Sparade kombinationslistan uppdateras vid sparning av kombination
 **Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
 
 **Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
@@ -97,7 +97,7 @@
 
 **Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
 
-## Testfallskod (TF:8): Det går inte att spara samma kombination två gånger
+### Testfallskod (TF:8): Det går inte att spara samma kombination två gånger
 **Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
 
 **Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
