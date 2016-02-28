@@ -20,13 +20,22 @@
 ### Ingela Bladh    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Administration|Avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Kundmöte|Avslutat|0:30|0:15|
+|    |Sparade permutationsvyn: Lägg till länkar till de andra vyerna|Avslutat|0:30|0:30|
+|    |Sparade permutationsvyn: Hämta sparade permutationer från Redux Store och rendera ut dynamiskt|Pågående|5:00|7:15|
+|    |Spelvyn: Lägg till ikoner och länkar till andra vyer|Avslutat|3:00|1:45|
+|    |Sparade permutationsvyn: Göra sofflistan till en egen komponent|Avslutat||0:30|
+|    |Testfall|Avslutat|1:00|0:30|
+|    |Skapa exempeluträkningar av permutationer| |0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
-
+|    |Summa| |16:00| |
+|    |Tid sedan föregående iteration| | |87:00|
+|    |Tid totalt i projektet| | |93:00|
 
 ### Oskar Klintrot    
 
