@@ -29,8 +29,10 @@
 |    |Sparade permutationsvyn: Lägg till länkar till de andra vyerna|Avslutat|0:30|0:30|
 |    |Sparade permutationsvyn: Hämta sparade permutationer från Redux Store och rendera ut dynamiskt|Pågående|5:00|7:15|
 |    |Spelvyn: Lägg till ikoner och länkar till andra vyer|Avslutat|3:00|1:45|
-|    |Sparade permutationsvyn: Göra sofflistan till en egen komponent|Avslutat| |0:30|
+|    |Feedback från referentgranskning|Ej påbörjat|2:00| |
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|5:00| |
 |    |Testfall|Avslutat|1:00|0:30|
+|    |Sparade permutationsvyn: Göra sofflistan till en egen komponent|Avslutat| |0:30|
 |    |Skapa exempeluträkningar av permutationer| |0:30|
 |…|…|…|…|…|
 |    |Summa| |21:00|16:00|
