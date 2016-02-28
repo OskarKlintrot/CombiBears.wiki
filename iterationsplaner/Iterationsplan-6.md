@@ -41,12 +41,19 @@
 ### Micael Persson    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Klart|2:00|3:00 |
+|    |Handledarmöte|Klart|0:30|0:45|
+|    |Administration|Klart|0:30|0:30|
+|    |Daily Scrum|Klart|1:00|1:00|
+|    |Datastruktur: Hur ska björnarna representeras?|Klart|2:00|0:30|
+|    |Testfall spelvyn|Påbörjat|4:00|3:00|
+|    |Referentgranskning|Klart|3:00|3:00|
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|2:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |15:00|11:45|
+|    |Tid sedan föregående iteration| | |83:30|
+|    |Tid totalt i projektet| | |95:15|
 
 
 ### Johnny Pesola    
