@@ -2,21 +2,23 @@
 
 ### Projektledare
 
+Vi jobbade på flödet genom applikationen men har inte kommit hela vägen. Vi har jobbat en hel del med grafiken som nu börjar se bra ut.
 
 ### Tekniskt ansvariga
 
-All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på ipad.
-Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på datastruktur finns på sparade kombinationer men detta måste spikas. Måste ta tag i testningen av spelvyn.
+All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på ipad. Nu sparas spelvyns sparade kombinationer som state i Redux. Ett förslag på datastruktur finns på sparade kombinationer men detta måste spikas. Måste ta tag i testningen av spelvyn.
 
 ### Kund-/kravansvariga
-Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback under mötet i måndags (22/2) som vi vidarebefordrat till resten av gruppen och diskuterat.
-Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i soff-valsmenyn, och att nallarna inte bör vara vita i nalle-valsmenyn då barn kan tolka vit som en färg som kan användas i spelet.
+Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback under mötet i måndags (22/2) som vi vidarebefordrat till resten av gruppen och diskuterat. Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i soff-valsmenyn, och att nallarna inte bör vara vita i nalle-valsmenyn då barn kan tolka vit som en färg som kan användas i spelet.
 
 ### Testansvariga
 
 
 ## Mål med kommande iteration
 
+  - Bli klar med implentationen av ett flöde genom applikationen
+  - Se till att all data hämtas från Redux och städa bort all dummy-data
+  - Börja återanvända komponenter för att få ett enhetligt utseende och minska kodbasen
 
 ## Tidsrapportering
 
@@ -46,18 +48,18 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|3:00|4:00|
-|    |Handledarmöte|Ej påbörjat|0:30|0:30|
-|    |Administration|Ej påbörjat|0:30|0:00|
-|    |Daily Scrum|Ej påbörjat|1:00|0:45|
-|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00|0:30|
-|    |Skapa en gemensam komponent för att rendera ut björnar|Ej påbörjat|4:00|2:30|
+|    |Iterationsplaneringsmöte|Färdigt|3:00|4:00|
+|    |Handledarmöte|Färdigt|0:30|0:30|
+|    |Administration|Färdigt|0:30|0:30|
+|    |Daily Scrum|Färdigt|1:00|0:45|
+|    |Datastruktur: Hur ska björnarna representeras?|Färdigt|2:00|0:30|
+|    |Skapa en gemensam komponent för att rendera ut björnar|Färdigt|4:00|2:30|
 |    |Startvyn: Spara valda nall-kombinationer i Redux Store|Ej påbörjat |1:00|0:45|
 |    |Spelvyn: Göra det möjligt att flytta nallar, dvs en flyttad nalle ska tas bort från sin föregående plats|Ej påbörjat|2:30|0:00|
 |…|…|…|…|…|
-|    |Summa| |14:30|9:00|
+|    |Summa| |14:30|9:30|
 |    |Tid sedan föregående iteration| | |95:30|
-|    |Tid totalt i projektet| | |104:30|
+|    |Tid totalt i projektet| | |105:00|
 
 ### Micael Persson    
 
@@ -264,3 +266,6 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Tid totalt i projektet| | |106:00|
 
 ## Risker som ska hanteras under iterationen
+
+  - Se till att data-flödet genom applikationen faktiskt fungerar
+  - Få klart applikationen så att vi kan testa den nästa iteration
