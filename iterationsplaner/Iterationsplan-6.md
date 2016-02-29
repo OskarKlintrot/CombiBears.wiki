@@ -96,11 +96,20 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|2:00 |
+|    |Handledarmöte|Avslutat|0:30|0:30 |
+|    |Kundmöte|Avslutat|0:30|0:15|
+|    |Administration|Avslutat|0:30| |
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Bakgrundsbild|Avslutat|1:00|2:00 |
+|    |Ikoner|Pågående|7:00| |
+|    |Nallegrafik|Avslutat|12:00| |
+|    |Resultatvyn: Research|Pågående|4:00|1:00 |
+|    |Resultatvyn: CSS inline|Ej påbörjat|4:00|0:00 |
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |25:30|25:45|
+|    |Tid sedan föregående iteration| | |49:00|
+|    |Tid totalt i projektet| | |74:45|
 
 
 ### Daniel Vedin    
