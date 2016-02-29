@@ -124,12 +124,21 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 ### Daniel Vedin    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|2:00|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00| |
+|    |Startvyn: Spara valda nall-kombinationer i Redux Store|Pågående|1:00|3:00|
+|    |Planera användartestning|Pågående|3:00|0:30|
+|    |Startvyn: Bara en colorpicker ska kunna vara öppen på samma gång|Avslutat|4:00|1:00|
+|    |Startvyn: Stäng colorpicker när man klickar utanför rutan|Avslutat|4:00|1:00|
+|    |Testrapport 2|Avslutat|0:30|0:30|
+|    |Foundation|Avslutat|1:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:30|12:30|
+|    |Tid sedan föregående iteration| | |71:45|
+|    |Tid totalt i projektet| | |84:15|
 
 
 ### Marco Villegas Tello    
