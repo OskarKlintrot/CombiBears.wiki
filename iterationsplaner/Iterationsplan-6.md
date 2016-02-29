@@ -5,6 +5,8 @@
 
 ### Tekniskt ansvariga
 
+All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på ipad.
+Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på datastruktur finns på sparade kombinationer med detta måste spikas. 
 
 ### Kund-/kravansvariga
 
@@ -82,7 +84,7 @@
 |    |Spelvyn: Permutationer ska sparas i Redux Store|Klart|6:00|12:15|
 |    |Spelvyn: Refactoring|Klart|0:00|2:00|
 |    |Spelvyn: Skriv tester|Pågående|0:00|0:45|
-|    |Ikoner|Ej påbörjat|4:00|0:00| 
+|    |Ikoner|Ej påbörjat|4:00|0:00|
 |…|…|…|…|…|
 |    |Summa| |20:00|20:45|
 |    |Tid sedan föregående iteration| | |81:30|
