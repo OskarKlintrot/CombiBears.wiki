@@ -9,7 +9,8 @@ All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på 
 Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på datastruktur finns på sparade kombinationer men detta måste spikas. Måste ta tag i testningen av spelvyn.
 
 ### Kund-/kravansvariga
-
+Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback under mötet i måndags (22/2) som vi vidarebefordrat till resten av gruppen och diskuterat. 
+Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i soff-valsmenyn, och att nallarna inte bör vara vita i nalle-valsmenyn då barn kan tolka vit som en färg som kan användas i spelet. 
 
 ### Testansvariga
 
