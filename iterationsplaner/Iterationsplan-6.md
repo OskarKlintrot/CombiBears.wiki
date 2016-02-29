@@ -6,7 +6,7 @@
 ### Tekniskt ansvariga
 
 All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på ipad.
-Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på datastruktur finns på sparade kombinationer med detta måste spikas. 
+Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på datastruktur finns på sparade kombinationer men detta måste spikas. 
 
 ### Kund-/kravansvariga
 
