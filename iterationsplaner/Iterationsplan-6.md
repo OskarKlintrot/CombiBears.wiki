@@ -44,12 +44,19 @@ Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på dat
 ### Oskar Klintrot    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00|4:00|
+|    |Handledarmöte|Ej påbörjat|0:30|0:30|
+|    |Administration|Ej påbörjat|0:30|0:00|
+|    |Daily Scrum|Ej påbörjat|1:00|0:45|
+|    |Datastruktur: Hur ska björnarna representeras?|Ej påbörjat|2:00|0:30|
+|    |Skapa en gemensam komponent för att rendera ut björnar|Ej påbörjat|4:00|2:30|
+|    |Startvyn: Spara valda nall-kombinationer i Redux Store|Ej påbörjat |1:00|0:45|
+|    |Spelvyn: Göra det möjligt att flytta nallar, dvs en flyttad nalle ska tas bort från sin föregående plats|Ej påbörjat|2:30|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |14:30|9:00|
+|    |Tid sedan föregående iteration| | |95:30|
+|    |Tid totalt i projektet| | |104:30|
 
 ### Micael Persson    
 
