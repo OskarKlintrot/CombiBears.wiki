@@ -186,22 +186,44 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Kundmöte|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Spelvyn: Redirecta till resultvyn om alla har hittats|Ej påbörjat|5:00| |
+|    |Sparade Permutationer: Hämta sparade permutationer istället för facit|Ej påbörjat|0:30| |
+|    |Sparade permutationer ska synas i spelvyn|Ej påbörjat|5:00| |
+|    |Sparade permutationsvyn: Implementera gemensam soffa-komponent|Ej påbörjat|2:00| |
+|    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |
+|    |Testfall för sparade permutationer i spelvyn|Ej påbörjat|1:00| |
+|    |Visualisera redan sparad permutation|5:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |87:00|
+|    |Summa| |25:00| |
+|    |Tid sedan föregående iteration| | |102:45|
 |    |Tid totalt i projektet| | |102:45|
 
 ### Oskar Klintrot
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Startvyn: Mappa testfall med krav|Ej påbörjat|1:00| |
+|    |Startvyn: Återställ Game-state vid rendering av sidan|Ej påbörjat|0:30| |
+|    |Startvyn: Byt colorpicker färger till accessoarer|Ej påbörjat|1:30| |
+|    |Startvyn: Fixa så att björnarna uppdateras när man väljer björn|Ej påbörjat|1:00| |
+|    |Startvyn: Kan inte starta spel utan minst 2 nallar.|Ej påbörjat|3:00| |
+|    |Startvyn: Sittande björn-arrayen|Ej påbörjat|2:00| |
+|    |Merge to master|Ej påbörjat|2:00| |
+|    |Startvyn som root|Ej påbörjat|0:30| |
+|    |Dokumentation: Flytta dokumentation från Google Docs till Github Wiki|Ej påbörjat|3:00| |
+|    |Offline-läge/AppCache|Ej påbörjat|4:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |95:30|
-|    |Tid totalt i projektet| | |104:30|
+|    |Summa| |24:30| |
+|    |Tid sedan föregående iteration| | |105:00|
+|    |Tid totalt i projektet| | |105:00|
 
 ### Micael Persson
 
@@ -210,9 +232,15 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Spelvyn: Mappa testfall med krav|Ej påbörjat|1:00| |
+|    |Spelvyn: Koppla soffans storlek till Redux|Ej påbörjat|1:00| |
+|    |Testfall för spelvyn|Ej påbörjat|4:00| |
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|6:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |83:30|
+|    |Summa| |17:00| |
+|    |Tid sedan föregående iteration| | |95:15|
 |    |Tid totalt i projektet| | |95:15|
 
 ### Johnny Pesola
@@ -222,9 +250,16 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Spelvyn: Spara permutationer med nycklar istället för strängar|Ej påbörjat|4:00| |
+|    |Ikoner|Påbörjat|2:00| |
+|    |Spelvyn: Man ska inte kunna spara samma kombination två gånger|Ej påbörjat|3:00| |
+|    |Spelvyn: En nalle som släpps utanför soffan ska tillbaka till sitt ide|Ej påbörjat|2:00| |
+|    |Testa på iPad|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |81:30|
+|    |Summa| |17:00| |
+|    |Tid sedan föregående iteration| | |102:45|
 |    |Tid totalt i projektet| | |102:45|
 
 ### Carolina Skov Pedersen
@@ -232,10 +267,19 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Kundmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Ikoner|Påbörjat|3:00| |
+|    |Resultatvyn: CSS inline|Påbörjat|5:00| |
+|    |Pull request: Results view|Påbörjat|3:00| |
+|    |Resultatvyn: Implementera gemensam soffa-komponent|Påbörjat|3:00| |
+|    |Resultatvyn: Hämta datan från Redux Store och rendera ut resultatet dynamiskt|Påbörjat|4:00| |
+|    |Resultatvyn: Refaktorera till stateless functions|Påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |49:00|
+|    |Summa| |25:30| |
+|    |Tid sedan föregående iteration| | |74:45|
 |    |Tid totalt i projektet| | |74:45|
 
 ### Daniel Vedin
@@ -245,10 +289,20 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Startvyn: Colorpicker har funktionalitet för att välja bort en nalle.|Ej påbörjat|3:00| |
+|    |Startvyn: Colorpicker markerar att redan använda färger inte går att använda|Ej påbörjat|1:30| |
+|    |Startvyn: Fixa så att björnarna uppdateras när man väljer björn|Ej påbörjat|1:00| |
+|    |Testrapport 3|Ej påbörjat|0:30| |
+|    |Feedback från Tobias|Ej påbörjat|1:00| |
+|    |Dokument för användartestning|Ej påbörjat|1:00| |
+|    |Blurra bakgrunden i alla vyer utom i spelvyn|5:00| |
+|    |Drag'n'drop is not working properly in Firefox #135391570|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:00| |
+|    |Tid sedan föregående iteration| | |84:15|
+|    |Tid totalt i projektet| | |84:15|
 
 ### Marco Villegas Tello
 
@@ -257,21 +311,35 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Pull request: Results view|Påbörjat|3:00| |
+|    |Resultatvyn: Mappa testfall med krav|Ej påbörjat|1:00| |
+|    |Resultatvyn: Hämta datan från Redux Store och rendera ut resultatet dynamiskt|Påbörjat|4:00| |
+|    |Resultatvyn: Refaktorera till stateless functions|Påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |90|
+|    |Summa| |15:00| |
+|    |Tid sedan föregående iteration| 102:00|
 |    |Tid totalt i projektet| | |102:00|
 
 ### Lisa Westlund
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
+|    |Spelvyn: Redirecta till resultvyn om alla har hittats|Ej påbörjat|5:00| |
+|    |Sparade permutationer ska synas i spelvyn|Ej påbörjat|5:00| |
+|    |Sittkuddar åt nallarna|Ej påbörjat|0:30| |
+|    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |
+|    |Testfall för sparade permutationer i spelvyn|Ej påbörjat|1:00| |
+|    |Visualisera redan sparad permutation|5:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |99:00|
+|    |Summa| |23:30| |
+|    |Tid sedan föregående iteration| | |106:00|
 |    |Tid totalt i projektet| | |106:00|
 
 ## Risker som ska hanteras under iterationen
