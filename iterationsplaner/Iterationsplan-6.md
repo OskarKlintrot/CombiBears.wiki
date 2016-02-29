@@ -81,14 +81,14 @@ Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på dat
 |    |Datastruktur: Hur ska björnarna representeras?|Pågående|2:00|1:00|
 |    |Feedback från referentgranskning|Ej påbörjat|2:00|0:00|
 |    |Skapa en gemensam soffa-komponent|Klart|2:00|2:00|
-|    |Spelvyn: Permutationer ska sparas i Redux Store|Klart|6:00|12:15|
+|    |Spelvyn: Permutationer ska sparas i Redux Store|Klart|6:00|12:45|
 |    |Spelvyn: Refactoring|Klart|0:00|2:00|
 |    |Spelvyn: Skriv tester|Pågående|0:00|0:45|
 |    |Ikoner|Ej påbörjat|4:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |20:00|20:45|
+|    |Summa| |20:00|21:15|
 |    |Tid sedan föregående iteration| | |81:30|
-|    |Tid totalt i projektet| | |102:15|
+|    |Tid totalt i projektet| | |102:45|
 
 
 ### Carolina Skov Pedersen    
