@@ -9,8 +9,8 @@ All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på 
 Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på datastruktur finns på sparade kombinationer men detta måste spikas. Måste ta tag i testningen av spelvyn.
 
 ### Kund-/kravansvariga
-Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback under mötet i måndags (22/2) som vi vidarebefordrat till resten av gruppen och diskuterat. 
-Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i soff-valsmenyn, och att nallarna inte bör vara vita i nalle-valsmenyn då barn kan tolka vit som en färg som kan användas i spelet. 
+Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback under mötet i måndags (22/2) som vi vidarebefordrat till resten av gruppen och diskuterat.
+Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i soff-valsmenyn, och att nallarna inte bör vara vita i nalle-valsmenyn då barn kan tolka vit som en färg som kan användas i spelet.
 
 ### Testansvariga
 
@@ -177,8 +177,8 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |87:00|
+|    |Tid totalt i projektet| | |102:45|
 
 ### Oskar Klintrot
 
@@ -189,8 +189,8 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |95:30|
+|    |Tid totalt i projektet| | |104:30|
 
 ### Micael Persson
 
@@ -201,8 +201,8 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |83:30|
+|    |Tid totalt i projektet| | |95:15|
 
 ### Johnny Pesola
 
@@ -213,8 +213,8 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |81:30|
+|    |Tid totalt i projektet| | |102:45|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -224,8 +224,8 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |49:00|
+|    |Tid totalt i projektet| | |74:45|
 
 ### Daniel Vedin
 
@@ -248,8 +248,8 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |90|
+|    |Tid totalt i projektet| | |102:00|
 
 ### Lisa Westlund
 
@@ -260,7 +260,7 @@ Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i sof
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |99:00|
+|    |Tid totalt i projektet| | |106:00|
 
 ## Risker som ska hanteras under iterationen
