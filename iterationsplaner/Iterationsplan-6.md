@@ -132,12 +132,18 @@ Nu sparas spelvyns sparade kombinationer som state i redux. Ett förslag på dat
 ### Lisa Westlund   
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Soffor|Avslutat|2:00|1:45|
+|    |Sparade permutationsvyn: Hämta sparade permutationer från Redux Store och rendera ut dynamiskt|Pågående|3:00|0:00|
+|    |Skapa en gemensam soffa-komponent|Ej påbörjat|1:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |11:00|7:00|
+|    |Tid sedan föregående iteration| | |99:00|
+|    |Tid totalt i projektet| | |106:00|
 
 ### Burn down chart
 
