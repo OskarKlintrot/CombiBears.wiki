@@ -100,15 +100,23 @@ Vi har reviderat hur testfall ska skrivas. Det innebär mindre men fler testfall
 |    |Tid totalt i projektet| | |81:30|
 
 
-### Carolina Skov Pedersen    
+### Carolina Skov Pedersen (Bortrest + Sjuk)   
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|0:00|
+|    |Daily Scrum|Ej påbörjat|1:00|0:00|
+|    |Kolla över layouten, använd Foundation vid behov|Ej påbörjat|1:30|0:00|
+|    |Inline CSS|Ej påbörjat|2:00|0:00|
+|    |Refaktorera alla komponenter till Stateless Functions|Ej påbörjat|2:00|0:00|
+|    |Revidera testfall - Användare/System|Ej påbörjat|1:00|0:00|
+|    |Bakgrundsbild|Ej påbörjat|3:00|2:00|
+|    |Statisk resultatvy|Ej påbörjat|6:00|0:00|
+|    |Grundnalle - Objektgrafik i Illustrator|Ej påbörjat|4:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:30|4:00|
+|    |Tid sedan föregående iteration| | |45:00|
+|    |Tid totalt i projektet| | |49:00|
 
 
 ### Daniel Vedin    
