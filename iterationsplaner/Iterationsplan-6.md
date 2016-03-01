@@ -336,7 +336,7 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Sittkuddar åt nallarna|Ej påbörjat|0:30| |
 |    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |
 |    |Testfall för sparade permutationer i spelvyn|Ej påbörjat|1:00| |
-|    |Visualisera redan sparad permutation|5:00| |
+|    |Visualisera redan sparad permutation|Ej påbörjat|5:00| |
 |…|…|…|…|…|
 |    |Summa| |23:30| |
 |    |Tid sedan föregående iteration| | |106:00|
