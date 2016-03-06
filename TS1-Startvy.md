@@ -28,7 +28,7 @@
 
 **Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Som standard visas en soffa med två sitsar för användaren.
 
-**Efterkrav**: Soffan som renderas ut har två sitsar.
+**Efterkrav**: Soffan som renderats ut har två sitsar.
 
 ### TF:3 Soffan är den samma efter spel.
 **Krav**: 1
@@ -41,7 +41,7 @@
 
 **Beskrivning**: Användaren anländer till startvyn från ett pågående eller avslutat spel. Soffan som visas är samma soffa som användaren använde i sitt senaste spel.
 
-**Efterkrav**: Soffan som renderas ut är den samma som den användaren använde i sitt förra spel.
+**Efterkrav**: Soffan som renderats ut är den samma som den användaren använde i sitt förra spel.
 
 ### TF:4 Två björnar är färglagda normalt.
 **Krav**: 1
@@ -50,7 +50,7 @@
 
 **Indata**: Användaren har precis anlänt till startvyn.
 
-**Utdata**: Två björnar är färglagda i två slumpvalt valda olika färger.
+**Utdata**: Två björnar färgläggs i två slumpvalt valda olika färger.
 
 **Beskrivning**: Användaren anländer till startvyn på något sätt, till exempel genom att öppna appen. Som standard visas är två björnar färglagda i två slumpvalt valda olika färger.
 
@@ -63,11 +63,11 @@
 
 **Indata**: Användaren har precis anlänt till startvyn från ett spel.
 
-**Utdata**: Björnarna som visas är dom samma som björnarna i det senaste spelet.
+**Utdata**: Samma björnar visas som användaren hade i sitt förra spel.
 
 **Beskrivning**: Användaren anländer till startvyn från ett pågående eller avslutat spel. Björnarna som visas är de samma som användes i spelet.
 
-**Efterkrav**: Björnarana som renderas ut är de samma som dom användaren använde i sitt förra spel.
+**Efterkrav**: Björnarana som renderats ut är de samma som dom användaren använde i sitt förra spel.
 
 ### TF:6 Välj större soffa
 **Krav**: 1
@@ -130,9 +130,9 @@
 
 **Utdata**: Ett färgpalett fönster visas.
 
-**Beskrivning**: När användaren klickar på en björn ska en färgpalett fönster visas brevid björnen.
+**Beskrivning**: När användaren klickar på en björn ska en färgpalett fönster visas vid björnen.
 
-**Efterkrav**: En färgpalett visas bredvid björnen användaren klickat på.
+**Efterkrav**: En färgpalett visas vid björnen användaren klickat på.
 
 ### TF:11 Stäng färgpalett fönstret
 **Krav**: 1
@@ -171,7 +171,7 @@
 
 **Beskrivning**: Man kan inte välja färger som andra björnar redan har.
 
-**Efterkrav**: Färger som finns på andra björnar går inte att välja i färgpalett fönstret. Dessa färger har dessutom ett kryss renderat ovanför dom.
+**Efterkrav**: Färger som finns på andra björnar går inte att välja i färgpalett fönstret. Dessa färger är speciellt markerade.
 
 ### TF:14 Ta bort färg från björn
 **Krav**: 1
@@ -180,11 +180,11 @@
 
 **Indata**: Användarfall 2, alternativt scenario 3, steg 4.
 
-**Utdata**: Den färglagda björnen blir färglös.
+**Utdata**: Den färglagda björnen byts ut mot en plus ikon.
 
-**Beskrivning**: När användaren trycker på en björn som redan är färglagd, så tas färgen på björnen bort och björnen blir färglös.
+**Beskrivning**: När användaren trycker på "ta bort björnen" knappen så försvinner björnen och ersätts av en plus ikon.
 
-**Efterkrav**: Den färglagda björnen som tryckts på är färglös.
+**Efterkrav**: Den färglagda björnen som tryckts på ersätts av en plus ikon.
 
 ### TF:15 Det går inte att ta bort färg från en björn om det bara finns två färgade björnar.
 **Krav**: 1
@@ -193,11 +193,11 @@
 
 **Indata**: Användarfall 2, alternativt scenario 3, steg 4.
 
-**Utdata**: Ett färgpalett fönster renderas bredvid björnen.
+**Utdata**: Ingenting händer.
 
-**Beskrivning**: Om bara två björnar är färglagda när användaren trycker på en björn som är färglagd, så visas ett färgpalett fönster brevid den björnen istället för att den tappar sin färg och blir färglös.
+**Beskrivning**: Om bara två björnar är färglagda när användaren trycker på en "ta bort björnen" knappen så händer ingenting.
 
-**Efterkrav**: Den färglagda björnen som tryckts på behåller sin färg. Ett färgpalett fönster renderas bredvid björnen.
+**Efterkrav**: Den färglagda björnen som är vald behåller sin färg.
 
 ### TF:16 Öppna informationsrutan
 **Krav**: 1

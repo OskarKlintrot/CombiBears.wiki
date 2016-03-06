@@ -4,7 +4,7 @@
 * iOS9
 
 ## Testfall:
-### Testfallskod (TF:1): Visa spelvyn i början av spelomgång
+### TF:1: Visa spelvyn i början av spelomgång
 **Krav**: U1, AF 3: Spela omgång
 
 **Förkrav**: AF 1: Starta en spelomgång
@@ -17,7 +17,7 @@
 
 **Efterkrav**: Spelvyn har renderats med data från redux state.
 
-### Testfallskod (TF:2): Flytta en nalle till en tom plats på soffan
+### TF:2: Flytta en nalle till en tom plats på soffan
 **Krav**: U5, AF 2: Spara kombination
 
 **Förkrav**: TF:1
@@ -30,20 +30,20 @@
 
 **Efterkrav**: I redux state har nallens ID tagits bort från `state.game.bearsOnStart` och lagts till i `state.game.bearsOnSofa`.
 
-### Testfallskod (TF:3): Flytta nallen till en redan upptagen soffplats
+### TF:3: Flytta nallen till en redan upptagen soffplats
 **Krav**: U5, AF 2: Spara kombination
 
 **Förkrav**: TF:2
 
 **Indata**: Användaren drar en till nalle till samma plats som i TF:2 och släpper
 
-**Utdata**: Nallen som blir dragen byter plats med nallen på soffan. Nallen som tidigare satt i soffan hamnar i startområdet.
+**Utdata**: Nallen som blir dragen byter plats med nallen på soffan. Nallen som tidigare satt i soffan hamnar i den nallen som blev dragens startposition.
 
 **Beskrivning**: När användaren släpper en nalle på en redan upptagen plats så byter nallarna plats.
 
 **Efterkrav**: I redux state har nallarnas IDn bytt plats i `state.game.bearsOnSofa` respektive `state.game.bearsOnStart`
 
-### Testfallskod (TF:4): Flytta nallen till startområdet från soffan
+### TF:4: Flytta nallen till startområdet från soffan
 **Krav**: U6, AF 2: Spara kombination
 
 **Förkrav**: TF:2
@@ -56,9 +56,7 @@
 
 **Efterkrav**: I redux state har nallens ID tagits bort från `state.game.bearsOnSofa`och lagts till i `state.game.bearsOnStart`.
 
-
-
-### Testfallskod (TF:5): Spara kombination
+### TF:5: Spara kombination
 
 **Krav**: U7, AF 2: Spara kombination
 
@@ -72,7 +70,7 @@
 
 **Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
 
-### Testfallskod (TF:6): Det går inte att spara kombination om inte alla nallar använts
+### TF:6: Det går inte att spara kombination om inte alla nallar använts
 **Krav**: U7, AF 2: Spara kombination
 
 **Förkrav**: Alla nallar har inte placerats på en soffplats.
@@ -85,7 +83,7 @@
 
 **Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen är ogiltig.
 
-### Testfallskod (TF:7): Sparade kombinationslistan uppdateras vid sparning av kombination
+### TF:7: Sparade kombinationslistan uppdateras vid sparning av kombination
 **Krav**: U8, AF 2: Spara kombination
 
 **Förkrav**: TF:5
@@ -98,7 +96,7 @@
 
 **Efterkrav**: Soffan har renderats i listan med sparade kombinationer.
 
-### Testfallskod (TF:8): Det går inte att spara samma kombination två gånger
+### TF:8: Det går inte att spara samma kombination två gånger
 **Krav**: U7, AF 2: Spara kombination
 
 **Förkrav**: TF:5

@@ -60,7 +60,6 @@
 
 **Efterkrav**: -  
 
-
 ### TF:5 Visa sparade permutationer i ett fönster i spelvyn
 **Krav**: 1
 
