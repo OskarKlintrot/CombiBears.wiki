@@ -34,9 +34,9 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Sparade permutationsvyn: Implementera gemensam soffa-komponent|Avslutat|2:00|3:00|
 |    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |
 |    |Testfall för sparade permutationer i spelvyn|Avslutat|1:00|1:15|
-|    |Visualisera senast sparad/redan sparad permutation|5:00|6:45|
+|    |Visualisera senast sparad/redan sparad permutation|Avslutat|5:00|6:45|
 |…|…|…|…|…|
-|    |Summa| |25:00| |
+|    |Summa| |25:00|36:45|
 |    |Tid sedan föregående iteration| | |102:45|
 |    |Tid totalt i projektet| | |102:45|
 
