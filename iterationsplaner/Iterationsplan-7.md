@@ -132,7 +132,7 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Resultview: rendera ut numeriska lista med hittade och resterande kombinationer |Avslutat|4:00|10:00|
 |    |Resultview: rendera ut all kombinationer dynamiskt|Avslutat|4:00|8:00|
 |    |Resultview: css|Avslutat|4:00|8:00|
-|    |Resultatvyn: Hämta datan från Redux Store och rendera ut hittade kombinationer dynamiskt |5:00|10:00|
+|    |Resultatvyn: Hämta datan från Redux Store och rendera ut hittade kombinationer dynamiskt|Avslutat|5:00|10:00|
 |…|…|…|…|…|
 |    |Summa| |17:00|42:30|
 |    |Tid sedan föregående iteration| | |102:00|
