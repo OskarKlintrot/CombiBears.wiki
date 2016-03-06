@@ -189,13 +189,13 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Administration|Ej påbörjat|0:30| |
 |    |Kundmöte|Ej påbörjat|0:30| |
 |    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
-|    |Spelvyn: Redirecta till resultvyn om alla har hittats|Ej påbörjat|5:00| |
+|    |Spelvyn: Redirecta till resultatvyn om alla har hittats|Ej påbörjat|5:00| |
 |    |Sparade Permutationer: Hämta sparade permutationer istället för facit|Ej påbörjat|0:30| |
 |    |Sparade permutationer ska synas i spelvyn|Ej påbörjat|5:00| |
 |    |Sparade permutationsvyn: Implementera gemensam soffa-komponent|Ej påbörjat|2:00| |
 |    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |
 |    |Testfall för sparade permutationer i spelvyn|Ej påbörjat|1:00| |
-|    |Visualisera redan sparad permutation|5:00| |
+|    |Visualisera redan sparad permutation|Ej påbörjat|5:00| |
 |…|…|…|…|…|
 |    |Summa| |25:00| |
 |    |Tid sedan föregående iteration| | |102:45|
@@ -331,7 +331,7 @@ Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback und
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |    |Administration|Ej påbörjat|0:30| |
 |    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00| |
-|    |Spelvyn: Redirecta till resultvyn om alla har hittats|Ej påbörjat|5:00| |
+|    |Spelvyn: Redirecta till resultatvyn om alla har hittats|Ej påbörjat|5:00| |
 |    |Sparade permutationer ska synas i spelvyn|Ej påbörjat|5:00| |
 |    |Sittkuddar åt nallarna|Ej påbörjat|0:30| |
 |    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |

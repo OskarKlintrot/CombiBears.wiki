@@ -1,11 +1,11 @@
 # TS:3 Spelvy
-##Testmiljöer
+## Testmiljöer
 * iPAD
 * iOS9
 
 ## Testfall:
 ### Testfallskod (TF:1): Visa spelvyn i början av spelomgång
-**Krav**: 1, AF 3: Spela omgång
+**Krav**: U1, AF 3: Spela omgång
 
 **Förkrav**: AF 1: Starta en spelomgång
 
@@ -18,7 +18,7 @@
 **Efterkrav**: Spelvyn har renderats med data från redux state.
 
 ### Testfallskod (TF:2): Flytta en nalle till en tom plats på soffan
-**Krav**: 1, AF 3: Spela omgång
+**Krav**: U5, AF 2: Spara kombination
 
 **Förkrav**: TF:1
 
@@ -28,84 +28,85 @@
 
 **Beskrivning**: Användaren flyttar en nalle från startområdet och släpper den på en soffplats. Nallen tas då bort från startområdet och visas istället på soffplatsen där den släpptes.
 
-**Efterkrav**: Redux state har uppdaterats med den nya informationen om nallens position.
+**Efterkrav**: I redux state har nallens ID tagits bort från `state.game.bearsOnStart` och lagts till i `state.game.bearsOnSofa`.
 
 ### Testfallskod (TF:3): Flytta nallen till en redan upptagen soffplats
-**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U5, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: TF:2
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren drar en till nalle till samma plats som i TF:2 och släpper
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Nallen som blir dragen byter plats med nallen på soffan. Nallen som tidigare satt i soffan hamnar i startområdet.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: När användaren släpper en nalle på en redan upptagen plats så byter nallarna plats.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: I redux state har nallarnas IDn bytt plats i `state.game.bearsOnSofa` respektive `state.game.bearsOnStart`
 
 ### Testfallskod (TF:4): Flytta nallen till startområdet från soffan
-**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U6, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: TF:2
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren drar nallen som placerats på soffan till en plats i startområdet.
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Nallen försvinner från soffan och rendereras i startområdet.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: Användaren flyttar en nalle från soffan och släpper den på en plats i startområdet. Nallen tas då bort från soffplatsen och visas istället på platsen i startområdet där den släpptes.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: I redux state har nallens ID tagits bort från `state.game.bearsOnSofa`och lagts till i `state.game.bearsOnStart`.
+
 
 
 ### Testfallskod (TF:5): Spara kombination
 
-**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U7, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: Det sitter björnar på alla platser i soffan.
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren klickar på knappen för att spara kombination
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Kombinationen lagras i staten och spelplanen nollställs
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: Användaren sparar en giltig kombination.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
 
-### Testfallskod (TF:6): Det går inte att spara kombination med nallar i startområdet
-**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+### Testfallskod (TF:6): Det går inte att spara kombination om inte alla nallar använts
+**Krav**: U7, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: Alla nallar har inte placerats på en soffplats.
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren klickar på knappen för att spara kombination
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen är ogiltig.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: Användaren försöker spara en kombination fastän alla nallar inte fått en plats.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen är ogiltig.
 
 ### Testfallskod (TF:7): Sparade kombinationslistan uppdateras vid sparning av kombination
-**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U8, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: TF:5
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren klickar på knappen för att spara kombination.
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Den senaste sparade kombinationen renderas i listan med sparade kombinationer.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: När användaren sparar en giltig kombination ska den renderas i en lista med andra sparade kombinationer.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: Soffan har renderats i listan med sparade kombinationer.
 
 ### Testfallskod (TF:8): Det går inte att spara samma kombination två gånger
-**Krav**: X(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U7, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: TF:5
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren klickar på knappen för att spara kombination. Den nuvarande kombinationen på soffan är samma som sparades i TF:5.
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen redan sparats en gång.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: Användaren försöker spara en kombination som redan sparats en gång.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen redan sparats..
