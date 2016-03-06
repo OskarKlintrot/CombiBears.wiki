@@ -7,6 +7,7 @@
 
 
 ### Kund-/kravansvariga
+Inget kundmöte denna vecka på grund av semester.
 
 
 ### Testansvariga
