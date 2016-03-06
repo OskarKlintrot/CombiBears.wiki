@@ -120,12 +120,23 @@ Inget kundmöte denna vecka på grund av semester.
 ### Lisa Westlund   
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|4:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Avstämningsmöte torsdag 13:00|Avslutat|1:00|2:45|
+|    |Spelvyn: Redirecta till resultatvyn om alla har hittats|Avslutat|5:00|1:30|
+|    |Sparade permutationer ska synas i spelvyn|Avslutat|5:00|10:15|
+|    |Sittkuddar åt nallarna|Avslutat|0:30|2:30|
+|    |Testfall för sparade permutationsvyn (finns ej kvar)|Ej påbörjat|1:00|0:00|
+|    |Testfall för sparade permutationer i spelvyn|Avslutat|1:00|1:15|
+|    |Visualisera senast sparad/redan sparad permutation|Avslutat|5:00|5:45|
+|    |Responsiv gemensam soffakomponent|Avslutat| |2:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |23:30|32:30|
+|    |Tid sedan föregående iteration| | |106:00|
+|    |Tid totalt i projektet| | |138:30|
 
 ### Burn down chart
 
