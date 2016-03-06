@@ -21,12 +21,24 @@ Inget kundmöte denna vecka på grund av semester.
 ### Ingela Bladh    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Kundkontakt|Avslutat|0:30|0:15|
+|    |Avstämningsmöte torsdag 13:00|Avslutat|1:00|2:45|
+|    |Spelvyn: Redirecta till resultatvyn om alla har hittats|Avslutat|5:00|3:45|
+|    |Sparade Permutationer: Hämta sparade permutationer istället för facit|Avslutat|0:30|0:30|
+|    |Sparade permutationer ska synas i spelvyn|Avslutat|5:00|13:30|
+|    |Sparade permutationsvyn: Implementera gemensam soffa-komponent|Avslutat|2:00|3:00|
+|    |Testfall för sparade permutationsvyn|Ej påbörjat|1:00| |
+|    |Testfall för sparade permutationer i spelvyn|Avslutat|1:00|1:15|
+|    |Visualisera senast sparad/redan sparad permutation|5:00|6:45|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |25:00| |
+|    |Tid sedan föregående iteration| | |102:45|
+|    |Tid totalt i projektet| | |102:45|
 
 
 ### Oskar Klintrot    
