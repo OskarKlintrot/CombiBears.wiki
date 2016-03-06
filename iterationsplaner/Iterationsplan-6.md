@@ -12,7 +12,7 @@ All teknik verkar fungera som det ska. Applikationen ser ut att fungera bra på 
 Kunden verkar nöjd med det som levererats hittills. Vi fick en del feedback under mötet i måndags (22/2) som vi vidarebefordrat till resten av gruppen och diskuterat. Mer specifikt angående val av nallar, att sofforna skulle vara lika stora i soff-valsmenyn, och att nallarna inte bör vara vita i nalle-valsmenyn då barn kan tolka vit som en färg som kan användas i spelet.
 
 ### Testansvariga
-
+Den här iterationen har vi skrivit testrapport 3. Vi har även tagit fram riktlinjer för användartestning.
 
 ## Mål med kommande iteration
 

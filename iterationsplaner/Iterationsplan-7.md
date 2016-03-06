@@ -98,12 +98,27 @@ Inget kundmöte denna vecka på grund av semester.
 ### Daniel Vedin    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Administration|Avslutat|0:30|0:45|
+|    |Avstämningsmöte torsdag 13:00|Avslutat|1:00|2:45|
+|    |Startvyn: Colorpicker har funktionalitet för att välja bort en nalle.|Avslutat|3:00|1:45|
+|    |Startvyn: Colorpicker markerar att redan använda färger inte går att använda|Avslutat|1:30|1:00|
+|    |Startvyn: Fixa så att björnarna uppdateras när man väljer björn|Avslutat|1:00|0:30|
+|    |Testrapport 3|Avslutat|0:30|0:45|
+|    |Dokument för användartestning|Avslutat|1:00|1:30|
+|    |Blurra bakgrunden i alla vyer utom i spelvyn|Avslutat|5:00|3:00|
+|    |Drag'n'drop is not working properly in Firefox #135391570|Avslutat|1:00|0:30|
+|    |Startvyn: Anpassa vyn efter iPad|Avslutat|5:00|7:00|
+|    |Startvyn: Byt colorpicker färger till accessoararer|Avslutat|1:00|1:00|
+|    |Startvyn: Förbättra stilen allmänt|Avslutat|4:00|4:00|
+|    |Startvyn: Skapa ikoner för och implementera 'ny björn'|Avslutat|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |28:30|29:45|
+|    |Tid sedan föregående iteration| | |84:15|
+|    |Tid totalt i projektet| | |114:00|
 
 
 ### Marco Villegas Tello    
