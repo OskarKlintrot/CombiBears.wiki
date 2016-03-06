@@ -72,41 +72,41 @@
 
 **Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
 
-### Testfallskod (TF:6): Det går inte att spara kombination om soffan inte är full
+### Testfallskod (TF:6): Det går inte att spara kombination om inte alla nallar använts
 **Krav**: U7, AF 2: Spara kombination
 
-**Förkrav**: Soffan på spelplanen har lediga platser.
+**Förkrav**: Alla nallar har inte placerats på en soffplats.
 
 **Indata**: Användaren klickar på knappen för att spara kombination
 
-**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen redan sparats en gång.
+**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen är ogiltig.
 
-**Beskrivning**: Användaren försöker spara en kombination fastän soffan inte är full.
+**Beskrivning**: Användaren försöker spara en kombination fastän alla nallar inte fått en plats.
 
 **Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen är ogiltig.
 
 ### Testfallskod (TF:7): Sparade kombinationslistan uppdateras vid sparning av kombination
-**Krav**: U8(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U8, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: TF:5
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren klickar på knappen för att spara kombination.
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Den senaste sparade kombinationen renderas i listan med sparade kombinationer.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: När användaren sparar en giltig kombination ska den renderas i en lista med andra sparade kombinationer.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: Soffan har renderats i listan med sparade kombinationer.
 
 ### Testfallskod (TF:8): Det går inte att spara samma kombination två gånger
-**Krav**: U7(, Y, Z) (Om testfallet är kopplat till ett användarfall, kopiera vad som står på användarfallet ang. krav. Testfallet MÅSTE vara kopplat till ett krav)
+**Krav**: U7, AF 2: Spara kombination
 
-**Förkrav**: Förkrav eller speciell konfiguration av testmiljön. Vad för saker behöver ha hänt innan testfallet är relevant?
+**Förkrav**: TF:5
 
-**Indata**: Referens till användarfall och steg i användarfallet (Användarfall: Steg X). Alternativt, om det inte finns något steg som matchar, en kort beskrivning av vad användaren gör.
+**Indata**: Användaren klickar på knappen för att spara kombination. Den nuvarande kombinationen på soffan är samma som sparades i TF:5.
 
-**Utdata**: Vad förväntas applikationen göra när ovanstående indata skickas in i applikationen?
+**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen redan sparats en gång.
 
-**Beskrivning**: En scenario beskrivning av testfallet
+**Beskrivning**: Användaren försöker spara en kombination som redan sparats en gång.
 
-**Efterkrav**: Exakt vad som förväntas ha hänt/ändrats när testfallen är över. Detta inkluderar redux state data. Inkludera inte saker så som "... med en knapp som går att trycka på för att ...", detta hör till separata testfall.
+**Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen redan sparats..
