@@ -1,5 +1,7 @@
 # TS:2 Vyn sparade permutationer
 
+**Denna vy har tagits bort från och med iteration 6. Se [TS4-Sparade-permutationer-i-spelvyn](TS4-Sparade-permutationer-i-spelvyn.md) **
+
 ## Testmiljöer
 * iPad
 * iOS9
