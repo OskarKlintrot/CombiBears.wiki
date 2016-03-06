@@ -51,7 +51,7 @@ Medan användaren testar, notera hur användaren använder applikationen. Man ka
 
 Tänk på att inte kommentera användarens användning högt.
 
-Om användaren har missat att använda funktioner i applikationen, be efter användaren testa dessa efter att användaren har kört igenom sin primära uppgift.
+Om användaren har missat att använda funktioner i applikationen efter att användaren har kört igenom sin primära uppgift, be användaren göra sin primära uppgift igen, notera skillnader i användandet. Om användaren missar funktionerna igen, be användaren testa dessa specifikt.
 ### Efter testning
 Gör en kort intervju med användaren. Frågor som är relevanta här är bland annat:
 * Vad tycker du om applikationen?
