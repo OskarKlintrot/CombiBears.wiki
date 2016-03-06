@@ -38,7 +38,7 @@ Inget kundmöte denna vecka på grund av semester.
 |…|…|…|…|…|
 |    |Summa| |25:00|36:45|
 |    |Tid sedan föregående iteration| | |102:45|
-|    |Tid totalt i projektet| | |102:45|
+|    |Tid totalt i projektet| | |139:30|
 
 
 ### Oskar Klintrot    
