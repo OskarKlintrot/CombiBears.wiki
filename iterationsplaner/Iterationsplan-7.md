@@ -125,11 +125,18 @@ Inget kundmöte denna vecka på grund av semester.
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Avstämningsmöte torsdag |Avslutat|1:00|2:45|
+|    |Resultview: rendera ut lista med hittade och resterande kombinationer |Avslutat|4:00|10:00|
+|    |Resultview: rendera ut hittade kombinationer dynamiskt|Avslutat|4:00|8:00|
+|    |Resultview: css|Avslutat|4:00|8:00|
+|    |Resultatvyn: Hämta datan från Redux Store och rendera ut all hittade kombinationer dynamiskt|5:00|8:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |17:00|40:30|
+|    |Tid sedan föregående iteration| | |102:00|
+|    |Tid totalt i projektet| | |142:30|
 
 
 ### Lisa Westlund   
