@@ -4,7 +4,7 @@
 
 
 ### Tekniskt ansvariga
-
+Applikationen fungerar att byggas med Cordova och köra på en iPad 2. Till veckan tänkte jag (Micael) gå igenom alla testfallen på iPaden.
 
 ### Kund-/kravansvariga
 Inget kundmöte denna vecka på grund av semester.
