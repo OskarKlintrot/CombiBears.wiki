@@ -54,12 +54,23 @@ Inget kundmöte denna vecka på grund av semester.
 ### Micael Persson    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Avstämningsmöte torsdag 13:00|Avslutat|1:00|2:45|
+|    |Spelvyn: Mappa testfall med krav|Avslutat|1:00|0:45|
+|    |Spelvyn: Koppla soffans storlek till Redux|Avslutat|1:00|1:00|
+|    |Testfall för spelvyn|Avslutat|4:00|3:00|
+|    |Skapa en gemensam soffa-komponent|Avslutat|6:00|5:00|
+|    |Leta användartestare|Avslutat|0:00|0:30|
+|    |GIT-support (resultview)|Avslutat|0:00|0:30|
+|    |Testa på iPad|Avslutat|0:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |17:00|20:45|
+|    |Tid sedan föregående iteration| | |95:15|
+|    |Tid totalt i projektet| | |116|
 
 
 ### Johnny Pesola    
