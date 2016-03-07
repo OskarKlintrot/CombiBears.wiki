@@ -4,7 +4,7 @@
 
 
 ### Tekniskt ansvariga
-Applikationen fungerar att byggas med Cordova och köra på en iPad 2. Till veckan tänkte jag (Micael) gå igenom alla testfallen på iPaden.
+Applikationen fungerar att byggas med Cordova och köra på en iPad 2. Till veckan tänkte jag (Micael) gå igenom alla testfallen på iPaden. Spelvyn fungerar som det är tänkt. Den mesta, om inte all funktionalitet är nu implementerad. Den störta tekniska risken som finns kvar är hur appen ska fungera offline, om den inte blir en native app.
 
 ### Kund-/kravansvariga
 Inget kundmöte denna vecka på grund av semester.
@@ -76,12 +76,31 @@ Inget kundmöte denna vecka på grund av semester.
 ### Johnny Pesola    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Avstämningsmöte torsdag 13:00|Avslutat|1:00|2:45|
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Administration|Avslutat|0:30|1:15|
+|    |Ikoner|Ej påbörjad|2:00|0:00|
+|    |Testa på iPad|Avslutat|1:00|1:00|
+|    |Oplanerade möten|Avslutat|0:00|1:15|
+|    |Logotyp|Pågående|0:00|1:00|
+|    |Diverse grafik|Pågående|0:00|1:30|
+|    |Björnar från svg till png|Avslutat|0:00|0:30|
+|    |Spelvyn: Spara permutationer med nycklar istället för strängar|Avslutat|4:00|3:30|
+|    |Spelvyn: Man ska inte kunna spara samma kombination två gånger|Avslutat|3:00|2:30|
+|    |Spelvyn: En nalle som släpps utanför soffan ska tillbaka till sitt ide|Avslutat|2:00|4:00|
+|    |Spelvyn: Byte av soffa|Avslutat|0:00|0:30|
+|    |Spelvyn: Nallarna flyttas till startplats efter spara|Avslutat|0:00|1:00|
+|    |Spelvyn: Nallarna byter plats vid drop|Avslutat|0:00|1:30|
+|    |Spelvyn: Implementera kuddar/pallar på startplatsen|Avslutat|0:00|1:00|
+|    |Spelvyn: Skicka data till Saved combinations|Avslutat|0:00|2:30|
+|    |Spelvyn: CSS & Refactoring|Avslutat|0:00|4:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |17:00|34:15|
+|    |Tid sedan föregående iteration| | |102:45|
+|    |Tid totalt i projektet| | |137:00|
 
 
 ### Carolina Skov Pedersen    
