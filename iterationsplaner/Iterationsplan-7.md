@@ -1,10 +1,10 @@
 ## Analyser av föregående iteration
 
 ### Projektledare
-
+Den mesta funktionalitet är implementerad. Just nu saknas dock resultatvyn. Det går att starta spelet och spela en hel omgång fram till att resultatvyn ska visas.
 
 ### Tekniskt ansvariga
-Applikationen fungerar att byggas med Cordova och köra på en iPad 2. Till veckan tänkte jag (Micael) gå igenom alla testfallen på iPaden. Spelvyn fungerar som det är tänkt. Den mesta, om inte all funktionalitet är nu implementerad. Den störta tekniska risken som finns kvar är hur appen ska fungera offline, om den inte blir en native app.
+Applikationen fungerar att byggas med Cordova och köra på en iPad 2. Till veckan tänkte vi gå igenom alla testfallen på iPaden. Spelvyn fungerar som det är tänkt. Den mesta, om inte all funktionalitet är nu implementerad. Den största tekniska risken som finns kvar är hur appen ska fungera offline, om den inte blir en native app.
 
 ### Kund-/kravansvariga
 Inget kundmöte denna vecka på grund av semester.
@@ -13,7 +13,9 @@ Inget kundmöte denna vecka på grund av semester.
 
 
 ## Mål med kommande iteration
-
+  - Få klart applikationen
+  - Bestämma tillvägagångssätt med kund inför slutleverans
+  - Maila referentgrupp material för Construction
 
 ## Tidsrapportering
 
@@ -295,3 +297,5 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Tid totalt i projektet| | |0:00|
 
 ## Risker som ska hanteras under iterationen
+  - Resultatvyn fungerar fortfarande inte
+  - Webbappen fungerar inte offline än
