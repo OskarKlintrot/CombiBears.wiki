@@ -52,7 +52,7 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Administration|Ej påbörjat|0:30|0:30|
 |    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00|2:45|
 |    |Startvyn: Mappa testfall med krav|Ej påbörjat|1:00|0:00|
-|    |Startvyn: Återställ Game-state vid rendering av sidan|Ej påbörjat|0:30|0:00|
+|    |Startvyn: Återställ Game-state vid rendering av sidan|Ej påbörjat|0:30|0:30|
 |    |Startvyn: Byt colorpicker färger till accessoarer|Ej påbörjat|1:30|0:00|
 |    |Startvyn: Fixa så att björnarna uppdateras när man väljer björn|Ej påbörjat|1:00|2:00|
 |    |Startvyn: Kan inte starta spel utan minst 2 nallar.|Ej påbörjat|3:00|0:45|
@@ -63,9 +63,9 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Offline-läge/AppCache|Ej påbörjat|4:00|0:00|
 |    |Bugfix: Spara korrekt antal rätta permutationer|Ej påbörjat|0:00|1:30|
 |…|…|…|…|…|
-|    |Summa| |21:30| |
+|    |Summa| |22:00| |
 |    |Tid sedan föregående iteration| | |105:00|
-|    |Tid totalt i projektet| | |126:30|
+|    |Tid totalt i projektet| | |127:00|
 
 ### Micael Persson    
 
@@ -86,7 +86,7 @@ Inget kundmöte denna vecka på grund av semester.
 |…|…|…|…|…|
 |    |Summa| |17:00|20:45|
 |    |Tid sedan föregående iteration| | |95:15|
-|    |Tid totalt i projektet| | |116|
+|    |Tid totalt i projektet| | |116:00|
 
 
 ### Johnny Pesola    
@@ -205,58 +205,99 @@ Inget kundmöte denna vecka på grund av semester.
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Kundmöte|Ej påbörjat|1:00| |
+|    |Genomför användartestning|Ej påbörjat|1:00| |
+|    |Spelvyn: Fixa höjden på saved permutations|Påbörjat|0:30| |
+|    |Issue: Saved permutation scroll is not working #138935483|Ej påbörjat|2:00| |
+|    |Spelvyn: Animera visualisering av redan sparad/senast sparad permutation|Påbörjat|2:00| |
+|    |Ta bort vyn SavedCombinations och routes till den samt rensa soffan.|Ej påbörjat|0:30| |
+|    |Startvyn: Skriv text till info knappen|Ej påbörjat|3:00| |
+|    |Skriv testfall|Påbörjat|0:30| |
+|    |Uppdatera kravlistan|Ej påbörjat|0:30| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:00| |
+|    |Tid sedan föregående iteration| | |139:30|
+|    |Tid totalt i projektet| | |139:30|
 
 ### Oskar Klintrot
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Startvyn: Mappa testfall med krav|Ej påbörjat|1:00| |
+|    |Dokumentation: Flytta dokumentation från Google Docs till Github Wiki|Ej påbörjat|3:00| |
+|    |Offline-läge/AppCache|Ej påbörjat|4:00| |
+|    |Persistant storage Redux Store|Ej påbörjat|2:00| |
+|    |Resultatvyn: Refaktorera resultatvyn|Ej påbörjat|6:00| |
+|    |Merge to master|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |24:00| |
+|    |Tid sedan föregående iteration| | |127:00|
+|    |Tid totalt i projektet| | |127:00|
 
 ### Micael Persson
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Genomför användartestning|Ej påbörjat|1:00| |
+|    |Spelvyn: Skriv tester|Ej påbörjat|1:00| |
+|    |Bygg och testa applikationen som iPad-app|Ej påbörjat|2:00| |
+|    |Implementera custom app-ikon i Cordova|Ej påbörjat|1:00| |
+|    |Implementera custom splashscreen i Cordova|Ej påbörjat|1:00| |
+|    |Grattis-meddelande|Ej påbörjat|5:00| |
+|    |Sammanfatta användartestning|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:00| |
+|    |Tid sedan föregående iteration| | |116:00|
+|    |Tid totalt i projektet| | |116:00|
 
 ### Johnny Pesola
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Spelvyn: Skriv tester|Ej påbörjat|1:00| |
+|    |Issue: Dragged bear is tiny #138909116|Ej påbörjat|2:00| |
+|    |Spelvyn: Reset-knappen lika stor som de andra knapparna|Ej påbörjat|0:30| |
+|    |Spelvyn: Alla knappar lite mindre (Lika stora som plussen på startvyn)|Ej påbörjat|0:30| |
+|    |Spelvyn: Bock-ikonen upp till höger hörn|Ej påbörjat|0:30| |
+|    |Splashscreen|Påbörjad|4:00| |
+|    |BearGoesWhere?-logga|Ej påbörjat|6:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:30| |
+|    |Tid sedan föregående iteration| | |137:00|
+|    |Tid totalt i projektet| | |137:00|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Kundmöte|Ej påbörjat|1:00| |
+|    |Resultatvyn: Refaktorera resultatvyn|Ej påbörjat|6:00| |
+|    |Bakgrundsbilden|Ej påbörjat|1:00| |
+|    |Färg på ikoner|Ej påbörjat|1:00| |
+|    |Sprite: Ikoner - SVG|Ej påbörjat|2:00| |
+|    |Sprite: Björnar - PNG|Ej påbörjat|2:00| |
+|    |Sprite: Accessoarer - SVG|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
+|    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
@@ -264,37 +305,53 @@ Inget kundmöte denna vecka på grund av semester.
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Testrapport 5|Ej påbörjat|0:30| |
+|    |Alla vyer: Ta bort möjligheten för användaren att markera och dra bilder och text|Ej påbörjat|0:30| |
+|    |Genomför användartestning|Ej påbörjat|2:00| |
+|    |Resultatvyn: CSS inline|Ej påbörjat|12:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |114:00|
+|    |Tid totalt i projektet| | |114:00|
 
 ### Marco Villegas Tello
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Resultatvyn: Mappa testfall med krav|Påbörjad|0:30| |
+|    |Genomför användartestning|Ej påbörjat|6:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |11:30| |
+|    |Tid sedan föregående iteration| | |144:30|
+|    |Tid totalt i projektet| | |144:30|
 
 ### Lisa Westlund
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Genomför användartestning|Ej påbörjat|2:00| |
+|    |Spelvyn: Fixa höjden på saved permutations|Påbörjat|0:30| |
+|    |Issue: Saved permutation scroll is not working #138935483|Ej påbörjat|2:00| |
+|    |Spelvyn: Animera visualisering av redan sparad/senast sparad permutation|Påbörjat|2:00| |
+|    |Ta bort vyn SavedCombinations och routes till den samt rensa soffan.|Ej påbörjat|0:30| |
+|    |Startvyn: Skriv text till info knappen|Ej påbörjat|3:00| |
+|    |Skriv testfall|Påbörjat|0:30| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:30| |
+|    |Tid sedan föregående iteration| | |138:30|
+|    |Tid totalt i projektet| | |138:30|
 
 ## Risker som ska hanteras under iterationen
   - Resultatvyn fungerar fortfarande inte
