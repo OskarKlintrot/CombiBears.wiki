@@ -58,6 +58,7 @@
   - [TS2 Vyn sparade kombinationer](TS2 Vyn sparade kombinationer)
   - [TS3 Spelvy](TS3 Spelvy)
   - [TS4 Sparade permutationer i spelvyn](TS4 Sparade permutationer i spelvyn)
+  - [TS5 Resultatvyn](TS5 Resultatvyn)
 
 ### Testrapporter
   - [Testrapport 1](Testrapport 1)
