@@ -9,7 +9,6 @@ Applikationen fungerar att byggas med Cordova och köra på en iPad 2. Till veck
 ### Kund-/kravansvariga
 Inget kundmöte denna vecka på grund av semester.
 
-
 ### Testansvariga
 
 
@@ -44,12 +43,27 @@ Inget kundmöte denna vecka på grund av semester.
 ### Oskar Klintrot    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00|4:45|
+|    |Handledarmöte|Ej påbörjat|0:30|0:30|
+|    |Daily Scrum|Ej påbörjat|1:00|1:00|
+|    |Administration|Ej påbörjat|0:30|0:30|
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00|2:45|
+|    |Startvyn: Mappa testfall med krav|Ej påbörjat|1:00|0:00|
+|    |Startvyn: Återställ Game-state vid rendering av sidan|Ej påbörjat|0:30|0:00|
+|    |Startvyn: Byt colorpicker färger till accessoarer|Ej påbörjat|1:30|0:00|
+|    |Startvyn: Fixa så att björnarna uppdateras när man väljer björn|Ej påbörjat|1:00|2:00|
+|    |Startvyn: Kan inte starta spel utan minst 2 nallar.|Ej påbörjat|3:00|0:45|
+|    |Startvyn: Sittande björn-arrayen|Ej påbörjat|2:00|2:45|
+|    |Merge to master|Ej påbörjat|2:00|4:45|
+|    |Startvyn som root|Ej påbörjat|0:30|0:15|
+|    |Dokumentation: Flytta dokumentation från Google Docs till Github Wiki|Ej påbörjat|3:00|0:00|
+|    |Offline-läge/AppCache|Ej påbörjat|4:00|0:00|
+|    |Bugfix: Spara korrekt antal rätta permutationer|Ej påbörjat|0:00|1:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |21:30| |
+|    |Tid sedan föregående iteration| | |105:00|
+|    |Tid totalt i projektet| | |126:30|
 
 ### Micael Persson    
 
