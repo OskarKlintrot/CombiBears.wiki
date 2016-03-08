@@ -108,3 +108,42 @@
 **Beskrivning**: Användaren försöker spara en kombination som redan sparats en gång.
 
 **Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen redan sparats..
+
+### TF:9: Omstartsknappen tömmer soffan
+**Krav**: U7, AF 2: Spara kombination
+
+**Förkrav**: TF:2
+
+**Indata**: Användaren klickar på "Omstartsknappen".
+
+**Utdata**: Soffan töms och björnarna renderas i startområdet i samma ordning om de satt i soffan.
+
+**Beskrivning**: Användaren ska kunna tömma soffan och börja om utan att återställa spelet helt genom att t.ex. ladda om sidan.
+
+**Efterkrav**: `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som `state.game.bearsOnSofa` hade tidigare.
+
+### TF:10: Spara en kombination med färre antal björnar än sittplatser i spelet
+**Krav**: U7, AF 2: Spara kombination
+
+**Förkrav**: Användaren har valt att spela med 3 björnar och en soffa med 4 sittplatser
+
+**Indata**: Användaren placerar ut alla tillgängliga björnar på soffan och väljer att spara kombinationen.
+
+**Utdata**: Kombinationen lagras i staten och spelplanen nollställs.
+
+**Beskrivning**: Användaren ska kunna spela med färre björnar än sittplatser. Alla björnar måste användas för att fylla ut soffan så gott det går för att kunna spara.
+
+**Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
+
+### TF:11: Spara en kombination med fler antal björnar än sittplatser i spelet
+**Krav**: U7, AF 2: Spara kombination
+
+**Förkrav**: Användaren har valt att spela med 4 björnar och en soffa med 3 sittplatser.
+
+**Indata**: Användaren placerar ut tre av björnarna och fyller där med alla platser i soffan och väljer att spara kombinationen.
+
+**Utdata**: Kombinationen lagras i staten och spelplanen nollställs.
+
+**Beskrivning**: Användaren ska kunna spela med fler björnar än sittplatser. Alla sittplatser måste fyllas med björnar för att kunna spara.
+
+**Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
