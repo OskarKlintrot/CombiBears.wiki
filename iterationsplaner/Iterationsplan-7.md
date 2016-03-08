@@ -346,10 +346,9 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Issue: Saved permutation scroll is not working #138935483|Ej påbörjat|2:00| |
 |    |Spelvyn: Animera visualisering av redan sparad/senast sparad permutation|Påbörjat|2:00| |
 |    |Ta bort vyn SavedCombinations och routes till den samt rensa soffan.|Ej påbörjat|0:30| |
-|    |Startvyn: Skriv text till info knappen|Ej påbörjat|3:00| |
 |    |Skriv testfall|Påbörjat|0:30| |
 |…|…|…|…|…|
-|    |Summa| |16:30| |
+|    |Summa| |13:30| |
 |    |Tid sedan föregående iteration| | |138:30|
 |    |Tid totalt i projektet| | |138:30|
 
