@@ -16,7 +16,7 @@
 
 **Utdata**: Spelvyns högra spalt, där de sparade permutationerna kommer att visas, har en genomskinlig vit bakgrund. Ikonen för att visa popup med sparade permutationer visas ej.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren anländer till spelvyn efter att ha startat en spelomgång. I spelvyn visas den spalt där sparade permutationer kommer placeras.
 
 **Efterkrav**: -
 
@@ -30,7 +30,7 @@
 
 **Utdata**: Den permutation som sparats visas överst i listan.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren befinner sig i spelvyn och väljer att spara en permutation, genom att klicka på knappen för att spara. Permutationen som sparats visas sedan överst i spalten till höger.
 
 **Efterkrav**: -
 
@@ -43,7 +43,7 @@
 
 **Utdata**: Den permutation som sparats markeras med en grön bakgrund. Den gröna bakgrunden försvinner efter två sekunder.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren befinner sig i spelvyn och väljer att spara en permutation, genom att klicka på knappen för att spara. Permutationen som sparats visas sedan överst i spalten till höger. Den permutation som senast sparats markeras med en grön bakgrund som försvinner efter två sekunder. Endast en permutation åt gången får ha en grön bakgrund. Om en grön bakgrund syns ska ingen röd bakgrund för att visualisera redan sparad permutation synas.
 
 **Efterkrav**: -
 
@@ -54,22 +54,22 @@
 
 **Indata**: Användaren försöker spara en permutation som redan sparats genom att klicka på sparaknappen.
 
-**Utdata**: Permutationen läggs inte till i listan igen. Den redan sparade permutationen får en röd bakgrund som försvinner efter två sekunder. Listan av sparade permutationer scrollas till den redan sparade permutationen.
+**Utdata**: Permutationen läggs inte till i listan igen. Den redan sparade permutationen får en röd bakgrund. Listan av sparade permutationer scrollas till den redan sparade permutationen.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren befinner sig i spelvyn och försöker spara en permutation som redan har sparats. Den redan sparade permutationen visas med en röd bakgrund och scrollas in i viewporten. Permutationen läggs inte till i listan igen. Den röda bakgrunden finns kvar ända tills användaren försöker spara en ny permutation. Endast en permutation åt gången får ha en röd bakgrund. Om en röd bakgrund syns ska ingen grön bakgrund för att visualisera senast sparad permutation synas.
 
-**Efterkrav**: -  
+**Efterkrav**: -
 
 ### TF:5 Visa sparade permutationer i ett fönster i spelvyn
 **Krav**: 1
 
 **Förkrav**: Användaren har en spelomgång igång och har sparat minst en permutation.
 
-**Indata**: Användaren klickar på pilen för att öppna fönstret sparade permutationer.
+**Indata**: Användaren klickar på ikonen för att öppna fönstret sparade permutationer.
 
 **Utdata**: Sparade permutationer visas i ett fönster över spelvyn. Permutationerna är utplacerade i ordningen "senast sparad först" och listan läses från vänster till höger. Varje rad innehåller fyra permutationer vid stora och mellanstora skärmar. På mindre skärmar (mindre än 640 pixlar i bredd) visas de två och två. En knapp finns för att stänga fönstret.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren har sparat minst en permutation och klickar på ikonen för att visa samtliga sparade permutationer. En popup dyker upp, där samtliga sparade permutationer finns listade.
 
 **Efterkrav**: -
 
@@ -82,7 +82,7 @@
 
 **Utdata**: Fönstret stängs. Spelvyn visas för användaren, där listan över sparade permutationer visas i högerspalten.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren har valt att visa samtliga sparade permutationer och klickar på krysset för att stänga popupen med sparade permutationer. Popupen stängs och användaren befinner sig åter i spelvyn.
 
 **Efterkrav**: -
 
@@ -95,7 +95,7 @@
 
 **Utdata**: Fönstret stängs. Spelvyn visas för användaren, där listan över sparade permutationer visas i högerspalten.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren har valt att visa samtliga sparade permutationer och klickar någonstans utanför popupen för att stänga popupen med sparade permutationer. Popupen stängs och användaren befinner sig åter i spelvyn.
 
 **Efterkrav**: -  
 
@@ -108,6 +108,6 @@
 
 **Utdata**: Användaren omdirigeras till resultatvyn.
 
-**Beskrivning**: -
+**Beskrivning**: Användaren sparar den sista möjliga permutationen och omdirigeras då automatiskt till resultatvyn.
 
 **Efterkrav**: -  
