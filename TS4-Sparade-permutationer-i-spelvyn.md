@@ -61,7 +61,7 @@
 **Efterkrav**: -
 
 ### TF:5 Visa sparade permutationer i ett fönster i spelvyn
-**Krav**: 1
+**Krav**: 1, U8
 
 **Förkrav**: Användaren har en spelomgång igång och har sparat minst en permutation.
 
@@ -74,7 +74,7 @@
 **Efterkrav**: -
 
 ### TF:6 Stänga fönstret för sparade permutationer genom att klicka på krysset
-**Krav**: 1
+**Krav**: 1, U8
 
 **Förkrav**: Användaren har valt att öppna fönstret med sparade permutationer (TF:3).
 
@@ -87,7 +87,7 @@
 **Efterkrav**: -
 
 ### TF:7 Stänga fönstret för sparade permutationer genom att klicka utanför fönstret
-**Krav**: 1
+**Krav**: 1, U8
 
 **Förkrav**: Användaren har valt att öppna fönstret med sparade permutationer (TF:3).
 
