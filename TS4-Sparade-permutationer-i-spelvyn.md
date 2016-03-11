@@ -22,7 +22,7 @@
 
 
 ### TF:2 Permutation som sparas läggs till i spalten för sparade permutationer
-**Krav**: 1
+**Krav**: 1, U7
 
 **Förkrav**: Användaren har en spelomgång igång.
 
@@ -35,7 +35,7 @@
 **Efterkrav**: -
 
 ### TF:3 Senast sparad permutation visualiseras
-**Krav**: 1
+**Krav**: 1, U7
 
 **Förkrav**: Användaren har en spelomgång igång.
 
@@ -48,7 +48,7 @@
 **Efterkrav**: -
 
 ### TF:4 Redan sparad permutation visualiseras
-**Krav**: 1
+**Krav**: 1, U7
 
 **Förkrav**: Användaren har en spelomgång igång och har sparat minst en permutation.
 
