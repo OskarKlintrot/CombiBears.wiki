@@ -33,3 +33,15 @@ Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår mast
 ![Screenshot2](pics/screenshots/startpagev2.png)
 
 ![Screenshot3](pics/screenshots/savedpagev2.png)
+
+## Leverans 5 - 2016-03-07
+
+![Screenshot1](pics/screenshots/startpagev3.png)
+![Screenshot2](pics/screenshots/gamepagev2.png)
+![Screenshot3](pics/screenshots/resultpage.png)
+![Screenshot4](pics/screenshots/solutionpage.png)
+
+Vi visade upp webbapplikationen för kunden, samt delade en länk så kunden kunde testa applikationen på egen hand.
+
+
+
