@@ -35,13 +35,22 @@ Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår mast
 ![Screenshot3](pics/screenshots/savedpagev2.png)
 
 ## Leverans 5 - 2016-03-07
+Vi visade upp webbapplikationen för kunden, samt delade en länk så kunden kunde testa applikationen på egen hand.
+Kunden lämnade feedback på följande punkter:
+* Val av nalle ska ske på samma sätt som val av soffa. (Inga plustecken)
+* Kunden ville ha en annan gul färg på ikonerna, skickade oss en hexkod att använda. 
+* Iom. färgbyte av ikoner, ville kunden att vi skulle byta färg på den gula soffan.
+* Kunden ville byta ikon på spara-knappen till något annat än en diskett.
+* Ville att pilen på listan över sparade permutationer i spelvyn skulle bytas ut då den i nuläget var missvisande, eftersom man inte kan "dra" listan åt vänster.
+* Ville att nallarna i resultatsvyn skulle visas upp i logisk ordning så kombinationerna blev lättare för barnen att följa.
+* NOTIS. Vid senare telefonmöte i veckan, informerades vi att steg 2 av resultatsvyn (uppvisandet av alla möjliga permutationer) skulle tas bort då den inte längre tjänade något syfte. 
 
 ![Screenshot1](pics/screenshots/startpagev3.png)
 ![Screenshot2](pics/screenshots/gamepagev2.png)
 ![Screenshot3](pics/screenshots/resultpage.png)
 ![Screenshot4](pics/screenshots/solutionpage.png)
 
-Vi visade upp webbapplikationen för kunden, samt delade en länk så kunden kunde testa applikationen på egen hand.
+
 
 
 
