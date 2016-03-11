@@ -45,6 +45,9 @@ Kunden lämnade feedback på följande punkter:
 * Ville att nallarna i resultatsvyn skulle visas upp i logisk ordning så kombinationerna blev lättare för barnen att följa.
 * NOTIS. Vid senare telefonmöte i veckan, informerades vi att steg 2 av resultatsvyn (uppvisandet av alla möjliga permutationer) skulle tas bort då den inte längre tjänade något syfte. 
 
+Vi har bokat tid med kunden för slutligt acceptanstest klockan 15.30 den 17'e mars.
+Vi har kontaktat Karlstads Universitets IT avdelning och meddelat att vi kan leverera applikationen både som en webb app och en iPad app beroende på hur de vill göra. Vi väntar på svar från dem, med mer detaljer om hur slutleverans skall gå till.
+
 ![Screenshot1](pics/screenshots/startpagev3.png)
 ![Screenshot2](pics/screenshots/gamepagev2.png)
 ![Screenshot3](pics/screenshots/resultpage.png)
