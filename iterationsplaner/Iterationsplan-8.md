@@ -24,7 +24,7 @@
 |    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
 |    |Handledarmöte|Avslutat|0:30|0:15|
 |    |Daily Scrum|Avslutat|1:00|1:15|
-|    |Administration|Avslutat|0:30| |
+|    |Administration|Avslutat|0:30|0:30|
 |    |Kundmöte|Avslutat|1:00|1:00|
 |    |Genomför användartestning|Avslutat|1:00|0:15|
 |    |Spelvyn: Fixa höjden på saved permutations|Pågående|0:30|1:00|
@@ -36,9 +36,9 @@
 |    |Uppdatera kravlistan|Pågående|0:30|0:30|
 |    |Sparade permutationer i spelvyn|Avslutat| |0:30|
 |…|…|…|…|…|
-|    |Summa| |16:00| |
+|    |Summa| |16:00|17:00|
 |    |Tid sedan föregående iteration| | |139:30|
-|    |Tid totalt i projektet| | |139:30|
+|    |Tid totalt i projektet| | |156:30|
 
 
 ### Oskar Klintrot    
