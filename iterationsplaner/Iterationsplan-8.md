@@ -20,12 +20,25 @@
 ### Ingela Bladh    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|1:15|
+|    |Administration|Avslutat|0:30| |
+|    |Kundmöte|Avslutat|1:00|1:00|
+|    |Genomför användartestning|Avslutat|1:00|0:15|
+|    |Spelvyn: Fixa höjden på saved permutations|Pågående|0:30|1:00|
+|    |Issue: Saved permutation scroll is not working #138935483|Avslutat|2:00|1:00|
+|    |Spelvyn: Animera visualisering av redan sparad/senast sparad permutation|Avslutat|2:00|4:30|
+|    |Ta bort vyn SavedCombinations och routes till den samt rensa soffan.|Avslutat|0:30|0:15|
+|    |Startvyn: Skriv text till info knappen|Pågående|3:00|2:45|
+|    |Skriv testfall|Avslutat|0:30|0:45|
+|    |Uppdatera kravlistan|Pågående|0:30|0:30|
+|    |Sparade permutationer i spelvyn|Avslutat| |0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:00| |
+|    |Tid sedan föregående iteration| | |139:30|
+|    |Tid totalt i projektet| | |139:30|
 
 
 ### Oskar Klintrot    
