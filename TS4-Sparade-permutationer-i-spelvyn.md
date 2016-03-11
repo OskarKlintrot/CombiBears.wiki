@@ -8,7 +8,7 @@
 
 
 ### TF:1 Spalten för sparade permutationer i spelvyn visas
-**Krav**: 1
+**Krav**: 1, U1
 
 **Förkrav**: Användaren har startat en spelomgång och har inte sparat någon permutation ännu.
 
