@@ -100,7 +100,7 @@
 **Efterkrav**: -  
 
 ### TF:8 När samtliga permutationer hittats omdirigeras användaren till resultatvyn
-**Krav**: 1
+**Krav**: 1, U7
 
 **Förkrav**: Användaren har en spelomgång igång.
 
