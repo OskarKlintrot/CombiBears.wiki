@@ -279,8 +279,8 @@ Den här iterationen har vi skrivit testrapport 3. Vi har även tagit fram riktl
 |    |Resultatvyn: Refaktorera till stateless functions|Påbörjat|2:00| |
 |…|…|…|…|…|
 |    |Summa| |25:30| |
-|    |Tid sedan föregående iteration| | |74:45|
-|    |Tid totalt i projektet| | |74:45|
+|    |Tid sedan föregående iteration| | |49:00|
+|    |Tid totalt i projektet| | |74:30|
 
 ### Daniel Vedin
 
