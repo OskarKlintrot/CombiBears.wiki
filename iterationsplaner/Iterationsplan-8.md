@@ -55,7 +55,7 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|2:00|
 |…|…|…|…|…|
 |    |Summa| |2:00|2:00|
 |    |Tid sedan föregående iteration| | |0:00|
@@ -77,10 +77,20 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15 |
+|    |Daily Scrum|Avslutat|1:00|0:45|
+|    |Administration|Avslutat|0:30| |
+|    |Kundmöte|Avslutat|1:00|1:30|
+|    |Resultatvyn: Refaktorera resultatvyn|Avslutat|6:00|11:00 |
+|    |Bakgrundsbilden|Avslutat|1:00|0:00|
+|    |Färg på ikoner|Ej påbörjat|1:00|tid kommer|
+|    |Sprite: Ikoner - SVG|Ej påbörjat|2:00|tid kommer|
+|    |Sprite: Björnar - PNG|Ej påbörjat|2:00|tid kommer|
+|    |Sprite: Accessoarer - SVG|Ej påbörjat|2:00|tid kommer|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
+|    |Summa| |2:00|27:30|
+|    |Tid sedan föregående iteration| | |85:00|
 |    |Tid totalt i projektet| | |0:00|
 
 
