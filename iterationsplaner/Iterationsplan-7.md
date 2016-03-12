@@ -123,9 +123,20 @@ Inget kundmöte denna vecka på grund av semester.
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte 1|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Kundmöte|Ej påbörjat|0:30|0:15 |
+|    |Daily Scrum|Ej påbörjat|1:00|0:30 |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Avstämningsmöte torsdag 13:00|Ej påbörjat|1:00|2:45|
+|    |Ikoner|Påbörjat|3:00|3:00|
+|    |Resultatvyn: CSS inline|Påbörjat|5:00|0:00|
+|    |Pull request: Results view|Påbörjat|3:00|0:00|
+|    |Resultatvyn: Implementera gemensam soffa-komponent|Påbörjat|3:00|0:00|
+|    |Resultatvyn: Hämta datan från Redux Store och rendera ut resultatet dynamiskt|Påbörjat|4:00|0:00|
+|    |Resultatvyn: Refaktorera till stateless functions|Påbörjat|2:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
+|    |Summa| |2:00|10:30|
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
