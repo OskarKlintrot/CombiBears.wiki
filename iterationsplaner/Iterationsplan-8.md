@@ -80,7 +80,7 @@
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|3:30|
 |    |Handledarmöte|Avslutat|0:30|0:15 |
 |    |Daily Scrum|Avslutat|1:00|0:45|
-|    |Administration|Avslutat|0:30| |
+|    |Administration|Påbörjat|0:30|0:30|
 |    |Kundmöte|Avslutat|1:00|1:30|
 |    |Resultatvyn: Refaktorera resultatvyn|Avslutat|6:00|11:00 |
 |    |Bakgrundsbilden|Avslutat|1:00|0:00|
@@ -89,7 +89,7 @@
 |    |Sprite: Björnar - PNG|Ej påbörjat|2:00|tid kommer|
 |    |Sprite: Accessoarer - SVG|Ej påbörjat|2:00|tid kommer|
 |…|…|…|…|…|
-|    |Summa| |2:00|27:30|
+|    |Summa| |2:00|28:00|
 |    |Tid sedan föregående iteration| | |85:00|
 |    |Tid totalt i projektet| | |0:00|
 
