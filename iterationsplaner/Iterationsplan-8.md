@@ -89,20 +89,20 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
 |    |Iterationsplaneringsmöte 1|Avslutat|2:00|3:30|
-|    |Handledarmöte|Avslutat|0:30|0:15 |
+|    |Handledarmöte|Avslutat|0:30|0:30 |
 |    |Daily Scrum|Avslutat|1:00|0:45|
-|    |Administration|Påbörjat|0:30|1:00|
+|    |Administration|Påbörjat|0:30|1:15|
 |    |Kundmöte|Avslutat|1:00|1:30|
-|    |Resultatvyn: Refaktorera resultatvyn|Avslutat|6:00|11:00 |
+|    |Resultatvyn: Refaktorera resultatvyn|Avslutat|6:00|15:00 |
 |    |Bakgrundsbilden|Avslutat|1:00|0:00|
 |    |Färg på ikoner|Avslutat|1:00|0:45|
 |    |Sprite: Ikoner - SVG|Avslutat|2:00|1:45|
 |    |Sprite: Björnar - PNG|Avslutat|2:00|1:30|
 |    |Sprite: Accessoarer - SVG|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|24:00|
+|    |Summa| |2:00|28:30|
 |    |Tid sedan föregående iteration| | |85:00|
-|    |Tid totalt i projektet| | |109:00|
+|    |Tid totalt i projektet| | |113:30|
 
 
 ### Daniel Vedin    
