@@ -7,7 +7,7 @@
 
 
 ### Kund-/kravansvariga
-Kunden har känts lite oberäknelig den här veckan. Funktionalitet som tidigare har efterfrågats (resultatvyn) har nu blivit ombedd att tas bort eller ändras. Kunden har även haft frågor gällande utseendet på appen gällande färger på ikoner och soffor. Gruppen jobbar på att genomföra dessa ändringar och förhoppningsvis hinner vi ändra allting innan slutleveransen skall göras. 
+Kunden har känts lite oberäknelig den här veckan. Funktionalitet som tidigare har efterfrågats (resultatvyn) har nu blivit ombedd att tas bort eller ändras. Kunden har även haft frågor gällande utseendet på appen gällande färger på ikoner och soffor. Gruppen jobbar på att genomföra dessa ändringar och förhoppningsvis hinner vi ändra allting innan slutleveransen skall göras.
 
 ### Testansvariga
 
@@ -44,12 +44,22 @@ Kunden har känts lite oberäknelig den här veckan. Funktionalitet som tidigare
 ### Oskar Klintrot    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00|4:30|
+|    |Handledarmöte|Ej påbörjat|0:30|0:30|
+|    |Daily Scrum|Ej påbörjat|1:00|1:45|
+|    |Administration|Ej påbörjat|0:30|0:30|
+|    |Startvyn: Mappa testfall med krav|Ej påbörjat|1:00|0:00|
+|    |Dokumentation: Flytta dokumentation från Google Docs till Github Wiki|Ej påbörjat|3:00|0:00|
+|    |Offline-läge/AppCache|Ej påbörjat|4:00|7:00|
+|    |Persistant storage Redux Store|Ej påbörjat|2:00|2:00|
+|    |Resultatvyn: Refaktorera resultatvyn|Ej påbörjat|6:00|10:45|
+|    |Merge to master|Ej påbörjat|2:00|1:30|
+|    |Layout|Ej påbörjat|0:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |29:30| |
+|    |Tid sedan föregående iteration| | |127:00|
+|    |Tid totalt i projektet| | |156:30|
 
 ### Micael Persson    
 
