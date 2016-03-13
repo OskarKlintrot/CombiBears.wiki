@@ -7,7 +7,7 @@
 
 
 ### Kund-/kravansvariga
-
+Kunden har känts lite oberäknelig den här veckan. Funktionalitet som tidigare har efterfrågats (resultatvyn) har nu blivit ombedd att tas bort eller ändras. Kunden har även haft frågor gällande utseendet på appen gällande färger på ikoner och soffor. Gruppen jobbar på att genomföra dessa ändringar och förhoppningsvis hinner vi ändra allting innan slutleveransen skall göras. 
 
 ### Testansvariga
 
