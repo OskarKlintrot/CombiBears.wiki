@@ -129,12 +129,22 @@ Kunden har känts lite oberäknelig den här veckan. Funktionalitet som tidigare
 ### Lisa Westlund   
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|4:00|4:30|
+|    |Handledarmöte|avslutat|0:30|0:15|
+|    |Daily Scrum|Avslutat|1:00|1:45|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Genomför användartestning|Avslutat|2:00|2:00|
+|    |Spelvyn: Fixa höjden på saved permutations|Påbörjat|0:30|1:00|
+|    |Issue: Saved permutation scroll is not working #138935483|Avslutat|2:00|1:00|
+|    |Spelvyn: Animera visualisering av redan sparad/senast sparad permutation|Avslutat|2:00|4:30|
+|    |Ta bort vyn SavedCombinations och routes till den samt rensa soffan.|Avslutat|0:30|0:15|
+|    |Skriv testfall|Avslutat|0:30|0:30|
+|    |Sparade permutationer i spelvyn|Avslutat|0:00|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |13:30|16:45|
+|    |Tid sedan föregående iteration| | |138:30|
+|    |Tid totalt i projektet| | |155:15|
 
 ### Burn down chart
 
