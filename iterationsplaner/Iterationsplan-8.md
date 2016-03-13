@@ -4,10 +4,10 @@
 
 
 ### Tekniskt ansvariga
-
+Björnarna har nu trevliga animationer som höjer spelkänslan. Dessa animationer verkar inte påverka prestandan alltför negativt på ipaden. Vi provade också att ha en svg bakgrund i appen, men denna tog ner prestandan avsevärt så vi bytte tillbaka till en jpg bakgrund. Några buggar hittades i appen när vi provade appen på ipad. Att lösa dessa i nästa iteration har prio.
 
 ### Kund-/kravansvariga
-Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gällande applikationens funktionalitet den här veckan, vilket vi löste med ett extra kundmöte på Skype. Funktionalitet som vi tidigare hade förstått som efterfrågad (resultatvyn) har nu tagits bort eller ändras enligt kundens specifikationer. 
+Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gällande applikationens funktionalitet den här veckan, vilket vi löste med ett extra kundmöte på Skype. Funktionalitet som vi tidigare hade förstått som efterfrågad (resultatvyn) har nu tagits bort eller ändras enligt kundens specifikationer.
 I övrigt har Kunden haft frågor gällande utseendet på appen gällande färger på ikoner och soffor. Gruppen jobbar på att genomföra dessa ändringar och förhoppningsvis hinner vi ändra allting innan slutleveransen skall göras.
 
 ### Testansvariga
@@ -76,12 +76,29 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 ### Johnny Pesola    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:15|
+|    |Daily Scrum|Ej påbörjat|1:00|1:15|
+|    |Administration|Ej påbörjat|0:30|1:00|
+|    |Spelvyn: Skriv tester|Ej påbörjat|1:00|0:00|
+|    |Issue: Dragged bear is tiny #138909116|Avslutat|2:00|0:30|
+|    |Spelvyn: Reset-knappen lika stor som de andra knapparna|Avslutat|0:30|0:15|
+|    |Spelvyn: Alla knappar lite mindre (Lika stora som plussen på startvyn)|Avslutat|0:30|0:30|
+|    |Spelvyn: Bock-ikonen upp till höger hörn|Avslutat|0:30|0:15|
+|    |Spelvyn: Ikoner, visuell feedback|Avslutat|0:00|0:30|
+|    |Spelvyn: Animering av björnar|Avslutat|0:00|5:45|
+|    |Spelvyn: CSS optimering|Avslutat|0:00|2:45|
+|    |Spelvyn: Gör responsiv|Avslutat|0:00|5:15|
+|    |Spelvyn: Bugfixar|Avslutat|0:00|1:45|
+|    |Spelvyn: Redirecta om det inte går att spela|Avslutat|0:00|0:30|
+|    |Rita en SVG av JPG bakgrundsbilden|Avslutat|0:00|3:30|
+|    |Splashscreen|Påbörjad|4:00|0:00|
+|    |CombiBears-logga|Ej påbörjat|6:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |19:30|27:30|
+|    |Tid sedan föregående iteration| | |137:00|
+|    |Tid totalt i projektet| | |164:30|
 
 
 ### Carolina Skov Pedersen    
