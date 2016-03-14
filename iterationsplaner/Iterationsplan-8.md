@@ -7,8 +7,7 @@ Alla delar finns på plats i appen. Det finns en hel del buggar kvar att lösa k
 Björnarna har nu trevliga animationer som höjer spelkänslan. Dessa animationer verkar inte påverka prestandan alltför negativt på ipaden. Vi provade också att ha en svg bakgrund i appen, men denna tog ner prestandan avsevärt så vi bytte tillbaka till en jpg bakgrund. Några buggar hittades i appen när vi provade appen på ipad. Att lösa dessa i nästa iteration har prio.
 
 ### Kund-/kravansvariga
-Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gällande applikationens funktionalitet den här veckan, vilket vi löste med ett extra kundmöte på Skype. Funktionalitet som vi tidigare hade förstått som efterfrågad (resultatvyn) har nu tagits bort eller ändras enligt kundens specifikationer.
-I övrigt har Kunden haft frågor gällande utseendet på appen gällande färger på ikoner och soffor. Gruppen jobbar på att genomföra dessa ändringar och förhoppningsvis hinner vi ändra allting innan slutleveransen skall göras.
+Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gällande applikationens funktionalitet den här veckan, vilket vi löste med ett extra kundmöte på Skype. Funktionalitet som vi tidigare hade förstått som efterfrågad (resultatvyn) har nu tagits bort eller ändras enligt kundens specifikationer. I övrigt har Kunden haft frågor gällande utseendet på appen gällande färger på ikoner och soffor. Gruppen jobbar på att genomföra dessa ändringar och förhoppningsvis hinner vi ändra allting innan slutleveransen skall göras.
 
 ### Testansvariga
 
