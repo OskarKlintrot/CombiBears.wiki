@@ -203,14 +203,14 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Administration|Ej påbörjat|0:30| |
 |    |Kundmöte/Acceptanstest|Ej påbörjat|2:00| |
 |    |Presentation|Ej påbörjat|6:00| |
-|    |Granskning av referentgrupp|2:00| |
-|    |Startvyn:Lägg till flaggor för att välja språk| | |
-|    |Startvyn: Uppdatera spelinstruktioner|1:00| |
-|    |Startvyn: Information om oss/Karlstads universitet| | |
+|    |Granskning av referentgrupp|Ej påbörjat|2:00| |
+|    |Startvyn:Lägg till flaggor för att välja språk|Ej påbörjat|2:00| |
+|    |Startvyn: Uppdatera spelinstruktioner|Pågående|1:00| |
+|    |Startvyn: Information om oss/Karlstads universitet|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00| |
+|    |Tid sedan föregående iteration| | |156:30|
+|    |Tid totalt i projektet| | |156:30|
 
 ### Oskar Klintrot
 
