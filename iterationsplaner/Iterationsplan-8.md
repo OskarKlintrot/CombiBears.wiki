@@ -71,12 +71,24 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 ### Micael Persson    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Administration|Pågående|0:30|0:30|
+|    |Genomför användartestning|Ej påbörjat|1:00|0:15|
+|    |Spelvyn: Skriv tester|Avslutat|1:00|1:15|
+|    |Bygg och testa applikationen som iPad-app|Pågående|2:00|4:00|
+|    |Implementera custom app-ikon i Cordova|Pågående|1:00|0:30|
+|    |Implementera custom splashscreen i Cordova|Ej påbörjat|1:00|1:45|
+|    |Grattis-meddelande|Ej påbörjat|5:00|0:00 |
+|    |Sammanfatta användartestning|Ej påbörjat|2:00|0:00|
+|    |Background svg not rendering in iOS 7 #140000735|Avslutat|0:00|3:00|
+|    |Gameview: Bears are not rendering correctly on iOS #139269992|Avslutat|0:00|1:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:00|17:45|
+|    |Tid sedan föregående iteration| | |116:00|
+|    |Tid totalt i projektet| | |133:45|
 
 
 ### Johnny Pesola    
