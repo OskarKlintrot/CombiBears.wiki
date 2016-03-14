@@ -63,7 +63,7 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Offline-läge/AppCache|Ej påbörjat|4:00|0:00|
 |    |Bugfix: Spara korrekt antal rätta permutationer|Ej påbörjat|0:00|1:30|
 |…|…|…|…|…|
-|    |Summa| |22:00| |
+|    |Summa| |24:30|22:00|
 |    |Tid sedan föregående iteration| | |105:00|
 |    |Tid totalt i projektet| | |127:00|
 

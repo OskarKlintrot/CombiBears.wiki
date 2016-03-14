@@ -58,7 +58,7 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 |    |Merge to master|Ej påbörjat|2:00|1:30|
 |    |Layout|Ej påbörjat|0:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |29:30| |
+|    |Summa| |24:00|29:30|
 |    |Tid sedan föregående iteration| | |127:00|
 |    |Tid totalt i projektet| | |156:30|
 
