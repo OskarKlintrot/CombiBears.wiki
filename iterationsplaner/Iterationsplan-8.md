@@ -197,9 +197,16 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Kundmöte/Acceptanstest|Ej påbörjat|2:00| |
+|    |Presentation|Ej påbörjat|6:00| |
+|    |Granskning av referentgrupp|2:00| |
+|    |Startvyn:Lägg till flaggor för att välja språk| | |
+|    |Startvyn: Uppdatera spelinstruktioner|1:00| |
+|    |Startvyn: Information om oss/Karlstads universitet| | |
 |…|…|…|…|…|
 |    |Summa| |3:30| |
 |    |Tid sedan föregående iteration| | |0:00|
