@@ -18,8 +18,10 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
   - Slutgiltigt acceptanstest med kunden
   - Redovisa arbetet
   - Färdigställa byggprocessen inför leverans
+  - Dokumentera byggprocessen för att bygga för iOS
   - Påbörja färdigställningen av dokumentationen
-  - Skriva rapport
+  - Skriva rapporten
+  - Lämna feedback
 
 ## Tidsrapportering
 
