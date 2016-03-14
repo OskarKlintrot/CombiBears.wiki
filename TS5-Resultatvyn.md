@@ -8,7 +8,7 @@
 
 
 ### TF:1 Resultat vyn visas
-**Krav**: 1
+**Krav**: 1, US 9
 
 **Förkrav**: Användaren har en ipad
 
@@ -23,7 +23,7 @@
 1. Applikationen visar en lista med antal möjliga kombinationer och en tabel med alla hittade de kombinationer i form av nallar i soffor, de kombinationer som inte hittas visas som tomma transparenta platser i tabellen.  Applikationen visar också 3 knappar, ny soffa, visa lösningar och fortsätt spelomgång. 
 
 ### TF:2 rendera ut numeriska lista
-**Krav**: 1
+**Krav**: 1, US8
 
 **Förkrav**: Användaren har en ipad
 
@@ -39,7 +39,7 @@
 
 
 ### TF:3 rendera ut hittade kombinationer dynamiskt
-**Krav**: 1
+**Krav**: 1, US8
 
 **Förkrav**: Användaren har en ipad
 
@@ -52,7 +52,7 @@
 1. 	Applikationen rendera  en lista med antal möjliga kombinationer och en table med alla lösningar i form av nallar i soffor. 
 
 ### TF:4 knappar
-**Krav**: 1
+**Krav**: 1, US8
 
 **Förkrav**: Användaren har en ipad
 
@@ -66,7 +66,7 @@
 1. 	Applikationen visar 3 knappar, ny soffa, alla kombinationer och fortsätt spelomgång
 
 ### TF:5 rendera ut all kombinationer dynamiskt
-**Krav**: 1
+**Krav**: 1, US8
 
 **Förkrav**: Användaren har en ipad
 
@@ -80,7 +80,7 @@
 1. 	Applikationen rendera ut alla kombinationer och en tabell med alla lösningar i form av nallar i soffor
 
 ### TF:6 nytt spel knappen
-**Krav**: 1
+**Krav**: 1, US9
 
 **Förkrav**: Användaren har en ipad
 
@@ -94,7 +94,7 @@
 1. 	Applikationen tar oss till start vyn 
 
 ### TF:7 till baka till spel omgång 
-**Krav**: 1
+**Krav**: 1, US9
 
 **Förkrav**: Användaren har en ipad
 
