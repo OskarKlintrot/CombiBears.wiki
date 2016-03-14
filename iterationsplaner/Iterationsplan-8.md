@@ -1,7 +1,7 @@
 ## Analyser av föregående iteration
 
 ### Projektledare
-
+Alla delar finns på plats i appen. Det finns en hel del buggar kvar att lösa kring det grafiska gränssnittet men spellogiken fungerar och alla vyer presenterar det de ska.
 
 ### Tekniskt ansvariga
 Björnarna har nu trevliga animationer som höjer spelkänslan. Dessa animationer verkar inte påverka prestandan alltför negativt på ipaden. Vi provade också att ha en svg bakgrund i appen, men denna tog ner prestandan avsevärt så vi bytte tillbaka till en jpg bakgrund. Några buggar hittades i appen när vi provade appen på ipad. Att lösa dessa i nästa iteration har prio.
@@ -15,6 +15,12 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 
 ## Mål med kommande iteration
 
+  - Stänga alla issues
+  - Slutgiltigt acceptanstest med kunden
+  - Redovisa arbetet
+  - Färdigställa byggprocessen inför leverans
+  - Påbörja färdigställningen av dokumentationen
+  - Skriva rapport
 
 ## Tidsrapportering
 
@@ -270,3 +276,7 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 |    |Tid totalt i projektet| | |0:00|
 
 ## Risker som ska hanteras under iterationen
+
+  - Få till layouten så den ser bra ut på iPad
+  - Färdigställa byggprocessen så att bara ett script behöver köras för att bygga för webben
+  - Dokumentera byggprocessen för att bygga för iOS
