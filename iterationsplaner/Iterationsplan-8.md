@@ -137,11 +137,15 @@ I övrigt har Kunden haft frågor gällande utseendet på appen gällande färge
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Administration|Avslutat|0:30|1:00|
+|    |Resultatvyn: Mappa testfall med krav|Avslutat|0:30|0:30|
+|    |Genomför användartestning|Avslutat|06:00|07:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |10:30|12:30|
+|    |Tid sedan föregående iteration| | |144:30|
+|    |Tid totalt i projektet| | |157:00|
 
 
 ### Lisa Westlund   
