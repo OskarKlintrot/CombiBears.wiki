@@ -228,11 +228,22 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Iterationsplaneringsmöte|Avslutat|5:00|5:00|
+|    |Handledarmöte|Ej påbörjat|0:30|0:30|
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Redovisningar|Ej påbörjat|3:00| |
+|    |Tidsplanering|Ej påbörjat|0:15|0:15|
+|    |Spelvyn: Fyll bakgrunden i sparade permutationer|0:30| |
+|    |Spara permutationer i spelvyn: Ser inte bra ut med i liten webbläsarfönster, gör mer responsiv.|Ej påbörjat|0:30| |
+|    |Integrera ios-build branchen i master på lämpligt sätt|Ej påbörjat|3:00| |
+|    |Background not rendering in iOS 7 #140000735|Ej påbörjat|3:00| |
+|    |Bygg och testa applikationen som iPad-app|Ej påbörjat|1:30| |
+|    |Implementera custom splashscreen i Cordova|Ej påbörjat|1:00| |
+|    |Implementera custom app-ikon i Cordova|Ej påbörjat|1:00| |
+|    |Grattis-meddelande|Ej påbörjat|3:00| |
+|    |Sammanfatta användartestning|Ej påbörjat|0:45| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
+|    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
