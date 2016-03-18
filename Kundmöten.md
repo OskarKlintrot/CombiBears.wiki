@@ -53,7 +53,7 @@ Vi har kontaktat Karlstads Universitets IT avdelning och meddelat att vi kan lev
 ![Screenshot3](pics/screenshots/resultpage.png)
 ![Screenshot4](pics/screenshots/solutionpage.png)
 
-## Leverans 5 - 2016-03-14
+## Leverans 6 - 2016-03-14
 Kunden fick välja mellan de två alternativ vi skapat för att välja nallar. Kunden ville ha den med pilar, inte plustecken.
 Kunden gillade idén med kamerablixt och polaroidfoton, samt att kameraknappen skall markeras på något sätt då man kan spara en kombination. Hon gillad också den nya färgen på ikonerna.
 Vi diskuterade tid/dag för slutleverans, och beslöt om att återkomma till detta vid nästa kundmöte.
@@ -65,4 +65,17 @@ Kunden rapporterade en eventuell bugg gällande responsiv CSS, som vi vidarebefo
 ![Screenshot3](pics/screenshots/resultpagev2.png)
 ![Screenshot3](pics/screenshots/infopage.png)
 
+## Leverans 7 - 2016-03-17
 
+Vi hade kundmöte efter avslutad presentation inför klassen.
+Kunden hade inte många åsikter om ändringar, utan tyckte applikationen såg bra ut.
+Gällande prioritering av tasks som finns kvar att göra, ansåg hon att ex. ett grattis meddelande vid avklarad spelomgång var viktigare än kamerablixt animation, etc.
+Vi diskuterade även inkluderingen av Karlstad Universitets logga, och var den eventuellt kunde placeras ut i appen.
+Den har i nuläget ingen större prioritet, då kunden sagt att de kan lägga in den efter inlämning om de anser att den fortfarande skall vara med.
+Vi satte tid för slutligt acceptanstest till torsdagen den 24/3 kl. 11.00
+
+![Screenshot1](pics/screenshots/startpagev4.png)
+![Screenshot1](pics/screenshots/startpagev4.png)
+![Screenshot2](pics/screenshots/gamepagev3.png)
+![Screenshot3](pics/screenshots/resultpagev2.png)
+![Screenshot3](pics/screenshots/infopagev2.png)
