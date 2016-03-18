@@ -63,5 +63,6 @@ Kunden rapporterade en eventuell bugg gällande responsiv CSS, som vi vidarebefo
 ![Screenshot1](pics/screenshots/startpagev4.png)
 ![Screenshot2](pics/screenshots/gamepagev3.png)
 ![Screenshot3](pics/screenshots/resultpagev2.png)
+![Screenshot3](pics/screenshots/infopage.png)
 
 
