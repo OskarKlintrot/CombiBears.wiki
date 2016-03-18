@@ -53,7 +53,11 @@ Vi har kontaktat Karlstads Universitets IT avdelning och meddelat att vi kan lev
 ![Screenshot3](pics/screenshots/resultpage.png)
 ![Screenshot4](pics/screenshots/solutionpage.png)
 
-
+## Leverans 5 - 2016-03-14
+Kunden fick välja mellan de två alternativ vi skapat för att välja nallar. Kunden ville ha den med pilar, inte plustecken.
+Kunden gillade idén med kamerablixt och polaroidfoton, samt att kameraknappen skall markeras på något sätt då man kan spara en kombination.
+Vi diskuterade tid/dag för slutleverans, och beslöt om att återkomma till detta vid nästa kundmöte.
+Kunden rapporterade en eventuell bugg gällande responsiv CSS, som vi vidarebefordrade till resten av gruppen.
 
 
 
