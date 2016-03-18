@@ -59,5 +59,7 @@ Kunden gillade idén med kamerablixt och polaroidfoton, samt att kameraknappen s
 Vi diskuterade tid/dag för slutleverans, och beslöt om att återkomma till detta vid nästa kundmöte.
 Kunden rapporterade en eventuell bugg gällande responsiv CSS, som vi vidarebefordrade till resten av gruppen.
 
-
+![Screenshot1](pics/screenshots/startpagev3.png)
+![Screenshot1](pics/screenshots/startpagev4.png)
+![Screenshot2](pics/screenshots/gamepagev3.png)
 
