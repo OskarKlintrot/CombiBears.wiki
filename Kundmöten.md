@@ -16,8 +16,6 @@ Vi presenterade wireframes som uppdaterats efter kundens önskemål. De har uppd
 
 Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår master branch på GitHub. Kunden är nöjd med vad vi gjort hittills.
 
-### Screenshots
-
 ![Screenshot1](pics/screenshots/titlepage.png)
 
 ![Screenshot2](pics/screenshots/startpage.png)
@@ -42,8 +40,8 @@ Kunden lämnade feedback på följande punkter:
 * Iom. färgbyte av ikoner, ville kunden att vi skulle byta färg på den gula soffan.
 * Kunden ville byta ikon på spara-knappen till något annat än en diskett.
 * Ville att pilen på listan över sparade permutationer i spelvyn skulle bytas ut då den i nuläget var missvisande, eftersom man inte kan "dra" listan åt vänster.
-* Ville att nallarna i resultatsvyn skulle visas upp i logisk ordning så kombinationerna blev lättare för barnen att följa.
-* NOTIS. Vid senare telefonmöte i veckan, informerades vi att steg 2 av resultatsvyn (uppvisandet av alla möjliga permutationer) skulle tas bort då den inte längre tjänade något syfte. 
+* Ville att nallarna i resultatvyn skulle visas upp i logisk ordning så kombinationerna blev lättare för barnen att följa.
+* NOTIS. Vid senare telefonmöte i veckan, informerades vi att steg 2 av resultatvyn (uppvisandet av alla möjliga permutationer) skulle tas bort då den inte längre tjänade något syfte. 
 
 Vi har bokat tid med kunden för slutligt acceptanstest klockan 15.30 den 17'e mars.
 Vi har kontaktat Karlstads Universitets IT avdelning och meddelat att vi kan leverera applikationen både som en webb app och en iPad app beroende på hur de vill göra. Vi väntar på svar från dem, med mer detaljer om hur slutleverans skall gå till.
@@ -70,12 +68,11 @@ Kunden rapporterade en eventuell bugg gällande responsiv CSS, som vi vidarebefo
 Vi hade kundmöte efter avslutad presentation inför klassen.
 Kunden hade inte många åsikter om ändringar, utan tyckte applikationen såg bra ut.
 Gällande prioritering av tasks som finns kvar att göra, ansåg hon att ex. ett grattis meddelande vid avklarad spelomgång var viktigare än kamerablixt animation, etc.
-Vi diskuterade även inkluderingen av Karlstad Universitets logga, och var den eventuellt kunde placeras ut i appen.
+Vi diskuterade även inkluderingen av Karlstad Universitets logga (en sol), och var den eventuellt kunde placeras ut i appen.
 Den har i nuläget ingen större prioritet, då kunden sagt att de kan lägga in den efter inlämning om de anser att den fortfarande skall vara med.
 Vi satte tid för slutligt acceptanstest till torsdagen den 24/3 kl. 11.00
 
-![Screenshot1](pics/screenshots/startpagev4.png)
-![Screenshot1](pics/screenshots/startpagev4.png)
+![Screenshot1](pics/screenshots/startpagev5.png)
 ![Screenshot2](pics/screenshots/gamepagev3.png)
 ![Screenshot3](pics/screenshots/resultpagev2.png)
 ![Screenshot3](pics/screenshots/infopagev2.png)
