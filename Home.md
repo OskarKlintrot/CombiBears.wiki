@@ -68,7 +68,5 @@
   - [Testrapport IOS 1](Testrapport IOS 1)
   - [Testrapport IOS 2](Testrapport IOS 2)
 
-  Användartestrapport.md
-
 ## Kundmöten
   - [Kundmöten](Kundmöten)
