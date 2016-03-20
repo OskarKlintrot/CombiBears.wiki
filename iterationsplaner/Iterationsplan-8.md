@@ -204,7 +204,7 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Kundmöten|Ej påbörjat|2:00| |
 |    |Presentation|Ej påbörjat|6:00| |
 |    |Granskning av referentgrupp|Ej påbörjat|2:00| |
-|    |Startvyn: Lägg till flaggor för att välja språk|Ej påbörjat|2:00| |
+|    |Startvyn: Lägg till knappar för att välja språk|Ej påbörjat|2:00| |
 |    |Startvyn: Uppdatera spelinstruktioner|Pågående|1:00| |
 |    |Startvyn: Information om oss/Karlstads universitet|Ej påbörjat|1:00| |
 |…|…|…|…|…|
