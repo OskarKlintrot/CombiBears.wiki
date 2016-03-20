@@ -201,10 +201,10 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |    |Administration|Ej påbörjat|0:30| |
-|    |Kundmöte/Acceptanstest|Ej påbörjat|2:00| |
+|    |Kundmöten|Ej påbörjat|2:00| |
 |    |Presentation|Ej påbörjat|6:00| |
 |    |Granskning av referentgrupp|Ej påbörjat|2:00| |
-|    |Startvyn:Lägg till flaggor för att välja språk|Ej påbörjat|2:00| |
+|    |Startvyn: Lägg till flaggor för att välja språk|Ej påbörjat|2:00| |
 |    |Startvyn: Uppdatera spelinstruktioner|Pågående|1:00| |
 |    |Startvyn: Information om oss/Karlstads universitet|Ej påbörjat|1:00| |
 |…|…|…|…|…|
