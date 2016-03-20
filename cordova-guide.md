@@ -14,13 +14,10 @@ För att kunna följa guiden behövs:
 1. Navigera till projektets root mapp.
 2. Installera projektets beroenden med `npm install` (om allt inte installeras så kör även `npm install --dev`).
 3. Bygg en statisk version av projektet med `npm run build`.
-4. Navigera till mappen som heter `build`, dessa filer behövs i nästa steg.
 
 ### Bygg iOS-app med Cordova
 1. Navigera till mappen `cordova` från projektets root.
-2. Skapa en mapp som heter `www` eller töm den på filer om den redan existerar.
-3. Kopiera filerna som skapades i mappen `build` i första delen och kopiera dem till `www` i cordova-projektet.
-4. Kör kommandot `cordova prepare`.
-5. Kör kommandot `cordova build`.
-6. Navigera sedan till mappen `platforms/ios` där finns en fil som heter `CombiBears.xcodeproj`, öppna den i Xcode.
-7. Kör applikationen i emulatorn eller direkt mot en inkopplad iOS-enhet.
+2. Kör kommandot `cordova prepare`.
+3. Kör kommandot `cordova build`.
+4. Navigera sedan till mappen `platforms/ios` där finns en fil som heter `CombiBears.xcodeproj`, öppna den i Xcode.
+5. Kör applikationen i emulatorn eller direkt mot en inkopplad iOS-enhet.
