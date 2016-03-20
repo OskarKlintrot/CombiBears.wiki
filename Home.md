@@ -17,6 +17,7 @@
   - [Risklista](risklista)
   - [Domänmodell](Domänmodell)
   - [Mjukvaruarkitektur](Mjukvaruarkitektur)
+  - [Guide för att bygga iOS-app med Cordova](cordova-guide)
 
 # Innehållsförteckning
 
@@ -67,8 +68,6 @@
   - [Testrapport 3](Testrapport 3)
   - [Testrapport IOS 1](Testrapport IOS 1)
   - [Testrapport IOS 2](Testrapport IOS 2)
-
-  Användartestrapport.md
 
 ## Kundmöten
   - [Kundmöten](Kundmöten)
