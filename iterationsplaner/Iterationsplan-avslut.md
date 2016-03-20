@@ -15,12 +15,21 @@
 
 ### Ingela Bladh    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|4:00|4:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Kundmöten|Avslutat|2:00|1:30|
+|    |Presentation|Avslutat|6:00|4:00|
+|    |Granskning av referentgrupp|Avslutat|2:00|1:45|
+|    |Startvyn: Lägg till knappar för att välja språk|Avslutat|2:00|3:45|
+|    |Startvyn: Uppdatera spelinstruktioner|Avslutat|1:00|0:30|
+|    |Startvyn: Information om oss/Karlstads universitet|Avslutat|1:00|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00|17:30|
+|    |Tid sedan föregående iteration| | |156:30|
+|    |Tid totalt i projektet| | |174|
 
 ### Oskar Klintrot    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
