@@ -144,12 +144,20 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 ### Daniel Vedin    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:30|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Alla vyer: Ta bort möjligheten för användaren att markera och dra bilder och text|Avslutat|0:30|0:30|
+|    |Genomför användartestning|Avslutat|2:00|2:00|
+|    |Resultatvyn: CSS inline|Avslutat|12:00|7:00|
+|    |Startvyn: Gör om bearpicker|Avslutat|6:00|6:00|
+|    |Startvyn: CSS fix|Avslutat|3:00|3:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |28:30|24:00|
+|    |Tid sedan föregående iteration| | |114:00|
+|    |Tid totalt i projektet| | |138:00|
 
 
 ### Marco Villegas Tello    
@@ -274,13 +282,20 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|5:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Redovisningar|Ej påbörjat|3:00| |
+|    |Startvyn: Animera björnarna|Ej påbörjat|8:00| |
+|    |Återupta spelomgång knapp|Ej påbörjat|6:00| |
+|    |Startvyn: Ta bort skuggor|Ej påbörjat|0:30| |
+|    |Startvyn: Responsiv colorpicker|Ej påbörjat|6:00| |
+|    |Startvyn: Konsekventa knappar|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |32:30| |
+|    |Tid sedan föregående iteration| | |138:00|
+|    |Tid totalt i projektet| | |138:00|
 
 ### Marco Villegas Tello
 

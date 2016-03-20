@@ -70,12 +70,21 @@
 ### Daniel Vedin    
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|5:00|5:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Redovisningar|Avslutat|3:00|3:00|
+|    |Startvyn: Animera björnarna|Avslutat|8:00|8:00|
+|    |Återupta spelomgång knapp|Avslutat|6:00|6:00|
+|    |Startvyn: Ta bort skuggor|Avslutat|0:30|0:30|
+|    |Startvyn: Responsiv colorpicker|Avslutat|6:00|6:00|
+|    |Startvyn: Konsekventa knappar|Avslutat|2:00|2:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |32:30|32:30|
+|    |Tid sedan föregående iteration| | |138:00|
+|    |Tid totalt i projektet| | |170:00|
 
 ### Marco Villegas Tello    
 
