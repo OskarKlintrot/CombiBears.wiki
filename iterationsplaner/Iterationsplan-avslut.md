@@ -6,6 +6,8 @@ Vi arbetade med att lösa buggar samt med presentationen.
 
 ### Tekniskt ansvariga
 
+Mycket tid gick åt att fixa alla buggar som upptäcktes efter tester på ipad. Ett fåtal buggfixar krävde medelstora omstruktureringar.
+
 ### Kund-/kravansvariga
 
 ### Testansvariga
@@ -79,12 +81,25 @@ Vi arbetade med att lösa buggar samt med presentationen.
 
 ### Johnny Pesola    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|4:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Sparade permutationer vyn: ny polaroid grafik|Pågående|3:00|0:45|
+|    |Spelvyn: Blixtrar till när man tar kort|Ej påbörjat|2:00|0|
+|    |Spelvyn: Pulserande kamera/spara knapp|Ej påbörjat|1:00|0|
+|    |Förhindra att sidan laddas om i android vid scroll uppåt|Avslutat|1:00|0|
+|    |Alla vyer: Höjden uppdateras inte vid växling emellan landskaps- och porträttläge|Avslutat|3:00|2:00|
+|    |Alla vyer: Förhindra overscroll / elastic scroll|Avslutat|3:00|2:00|
+|    |Alla vyer: Förhindra att bild blir grå när den markeras länge på ipad.|Avslutat|1:00|0:30|
+|    |Alla vyer: Få knappar att fungera på ipad|Avslutat|0:00|2:30|
+|    |Spelvyn: Gör mer responsiv|Avslutat|0:00|1:00|
+|    |Ipad specifika projektförändringar|Avslutat|0:00|0:45|
+|    |Administration|Avslutat|1:00|1:00|
+|    |Daily Scrum|Avslutat|1:00|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:30|15:30|
+|    |Tid sedan föregående iteration| | |164:30|
+|    |Tid totalt i projektet| | |180:00|
 
 ### Carolina Skov Pedersen    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|

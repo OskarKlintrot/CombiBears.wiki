@@ -262,16 +262,23 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Tid totalt i projektet| | |133:45|
 
 ### Johnny Pesola
-
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
+|    |Sparade permutationer vyn: (ny polaroid grafik)|Ej påbörjat|3:00| |
+|    |Spelvyn: Blixtrar till när man tar kort|Ej påbörjat|2:00| |
+|    |Spelvyn: Pulserande kamera/spara knapp|Ej påbörjat|1:00| |
+|    |Förhindra att sidan laddas om i android vid scroll uppåt|Ej påbörjat|1:00| |
+|    |Alla vyer: Höjden uppdateras inte vid växling emellan landskaps- och porträttläge|Ej påbörjat|3:00| |
+|    |Alla vyer: Förhindra overscroll / elastic scroll|Ej påbörjat|3:00| |
+|    |Alla vyer: Förhindra att bild blir grå när den markeras länge på ipad.|Ej påbörjat|1:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |18:30| |
+|    |Tid sedan föregående iteration| | |164:30|
+|    |Tid totalt i projektet| | |164:30|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
