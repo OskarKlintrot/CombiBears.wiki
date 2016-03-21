@@ -313,13 +313,16 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Redovisning|Ej påbörjat|6:00| |
+|    |Ändra färg på fyrsitssoffan|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |13:00| |
+|    |Tid sedan föregående iteration| | |155:15|
+|    |Tid totalt i projektet| | |168:15|
 
 ## Risker som ska hanteras under iterationen
 
