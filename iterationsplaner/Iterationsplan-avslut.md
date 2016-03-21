@@ -90,11 +90,14 @@
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
-|…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Iterationsplaneringsmöte|Avslutat|4:00|4:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |slut Presentationer|Avslutat|0:00|3:00|
+|    |slut projektrapport|på gång|20:00|6:00|
+|    |Summa| |25:00|14:00|
+|    |Tid sedan föregående iteration| | |157:00|
+|    |Tid totalt i projektet| | |171:00|
 
 ### Lisa Westlund   
 
