@@ -210,13 +210,18 @@ Mycket tid gick åt att fixa alla buggar som upptäcktes efter tester på ipad. 
 |    |Tid totalt i projektet| | |157:30|
 
 ### Johnny Pesola
-
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Sparade permutationer vyn: Åtgärda hackande scrollning på ipad|Ej påbörjat|1:00| |
+|    |Resultatvyn: Åtgärda hackande scrollning på ipad|Ej påbörjat|1:00| |
+|    |Sparade permutationer vyn: ny polaroid grafik|Pågående|3:00| |
+|    |Spelvyn: Blixtrar till när man tar kort|Ej påbörjat|2:00| |
+|    |Spelvyn: Pulserande kamera/spara knapp|Ej påbörjat|1:00| |
+|    |Skriva personlig reflektion|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:00| |
+|    |Summa| |12:00| |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
