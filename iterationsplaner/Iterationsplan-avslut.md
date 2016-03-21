@@ -2,6 +2,8 @@
 
 ### Projektledare
 
+Vi arbetade med att lösa buggar samt med presentationen.
+
 ### Tekniskt ansvariga
 
 ### Kund-/kravansvariga
@@ -10,6 +12,10 @@
 
 
 ## Mål med kommande iteration
+
+  - Lösa alla buggar
+  - Leverans
+  - Skriva rapport
 
 ## Tidsrapportering
 
@@ -217,3 +223,5 @@
 |    |Tid totalt i projektet| | |0:00|
 
 ## Risker som ska hanteras under iterationen
+
+  - Appen ska deployas
