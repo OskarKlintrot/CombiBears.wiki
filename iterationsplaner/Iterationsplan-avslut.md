@@ -111,12 +111,17 @@
 ### Lisa Westlund   
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|4:00|5:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:15|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Redovisning|Avslutat|6:00|5:00|
+|    |Ändra färg på fyrsitssoffan|Avslutat|1:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |13:00|13:15|
+|    |Tid sedan föregående iteration| | |155:15|
+|    |Tid totalt i projektet| | |168:30|
 
 ### Burn down chart
 
