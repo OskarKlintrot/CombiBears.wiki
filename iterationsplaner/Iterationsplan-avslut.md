@@ -154,10 +154,15 @@ Vi arbetade med att lösa buggar samt med presentationen.
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Kundmöte|Ej påbörjat|1:00| |
+|    |Rensa bort oanvända bilder|Ej påbörjat|0:30| |
+|    |Projektrapport|Pågående|4:00| |
+|    |Skriva personlig reflektion|Ej påbörjat|1:00| |
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |10:00| |
+|    |Tid sedan föregående iteration| | |174:00|
+|    |Tid totalt i projektet| | |174:00|
 
 ### Oskar Klintrot
 
