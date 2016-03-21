@@ -33,12 +33,21 @@
 
 ### Oskar Klintrot    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00|5:00|
+|    |Handledarmöte|Ej påbörjat|0:30|0:30|
+|    |Daily Scrum|Ej påbörjat|1:00|1:30|
+|    |Administration|Ej påbörjat|0:30|0:30|
+|    |Använd sessionStorage istället för localStorage för Redux Store|Ej påbörjat|2:00|1:30|
+|    |Alla vyer utom startvyn: Redirect till startvyn om det inte finns genererade korrekta permutationer i redux state. (Vid reload av sidan)|Ej påbörjat|2:00|1:30|
+|    |Integrera skapandet av appcache manifest-fil i Webpacks byggprocess|Ej påbörjat|3:00|2:30|
+|    |Resultatvyn: Ta bort nollorna, ändra font och lägg till bakgrund|Ej påbörjat|0:30|0:30|
+|    |Disable portrait mode #140642575|Ej påbörjat|2:00|0:00|
+|    |Merge to Master|Ej påbörjat|2:00|0:30|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |14:00| |
+|    |Tid sedan föregående iteration| | |156:30|
+|    |Tid totalt i projektet| | |170:30|
 
 ### Micael Persson    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|

@@ -224,13 +224,19 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Använd sessionStorage istället för localStorage för Redux Store|Ej påbörjat|2:00| |
+|    |Alla vyer utom startvyn: Redirect till startvyn om det inte finns genererade korrekta permutationer i redux state. (Vid reload av sidan)|Ej påbörjat|2:00| |
+|    |Integrera skapandet av appcache manifest-fil i Webpacks byggprocess|Ej påbörjat|3:00| |
+|    |Resultatvyn: Ta bort nollorna, ändra font och lägg till bakgrund|Ej påbörjat|0:30| |
+|    |Disable portrait mode #140642575|Ej påbörjat|2:00| |
+|    |Merge to Master|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |17:00| |
+|    |Tid sedan föregående iteration| | |156:30|
+|    |Tid totalt i projektet| | |156:30|
 
 ### Micael Persson
 
