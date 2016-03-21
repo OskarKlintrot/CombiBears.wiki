@@ -258,8 +258,8 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Sammanfatta användartestning|Ej påbörjat|0:45| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |116:00|
+|    |Tid totalt i projektet| | |133:45|
 
 ### Johnny Pesola
 

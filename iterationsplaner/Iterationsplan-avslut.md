@@ -57,12 +57,25 @@ Vi arbetade med att lösa buggar samt med presentationen.
 
 ### Micael Persson    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-|----|-------|------|--------------:|--------------:|
-|    |Iterationsplaneringsmöte 1|Avslutat|2:00|2:00|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|5:00|5:00|
+|    |Handledarmöte|Avslutat|0:30|0:30|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Redovisningar|Avslutat|3:00|3:00|
+|    |Tidsplanering|Avslutat|0:15|0:15|
+|    |Spelvyn: Fyll bakgrunden i sparade permutationer|Avslutat|0:30|1:00|
+|    |Spara permutationer i spelvyn: Ser inte bra ut med i liten webbläsarfönster, gör mer responsiv.|Avlutat|0:30|0:30|
+|    |Integrera ios-build branchen i master på lämpligt sätt|Pågående|3:00|3:30|
+|    |Background not rendering in iOS 7 #140000735|Avslutat|3:00|0:30|
+|    |Bygg och testa applikationen som iPad-app|Pågående|1:30|1:00|
+|    |Implementera custom splashscreen i Cordova|Pågående|1:00|1:15|
+|    |Implementera custom app-ikon i Cordova|Pågående|1:00|1:00|
+|    |Grattis-meddelande|Avslutat|3:00|4:00|
+|    |Sammanfatta användartestning|Avslutat|0:45|1:15|
 |…|…|…|…|…|
-|    |Summa| |2:00|2:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00|23:45|
+|    |Tid sedan föregående iteration| | |133:45|
+|    |Tid totalt i projektet| | |157:30|
 
 ### Johnny Pesola    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -161,12 +174,20 @@ Vi arbetade med att lösa buggar samt med presentationen.
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|1:45|
+|    |Daily Scrum|Ej påbörjat|1:00||
+|    |Tidsplanering|Avslutat|0:30|0:30|
+|    |Implementera custom app-ikon i Cordova|Pågående|1:00||
+|    |Bygg och testa applikationen som iPad-app|Pågående|1:00||
+|    |Integrera ios-build branchen i master på lämpligt sätt|Pågående|0:30||
+|    |Publicera appen|Ej påbörjat|1:00| |
+|    |Resultatvyn: Flytta bakåtpilen till höger|Ej påbörjat|1:00| |
+|    |Skriva personlig reflektion|Ej påbörjat|1:30| |
+|    |Implementera favicon|Ej påbörjat|0:30| |
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |10:00| |
+|    |Tid sedan föregående iteration| | |133:45|
+|    |Tid totalt i projektet| | |157:30|
 
 ### Johnny Pesola
 
