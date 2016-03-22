@@ -10,6 +10,8 @@ Mycket tid gick åt att fixa alla buggar som upptäcktes efter tester på ipad. 
 
 ### Kund-/kravansvariga
 
+Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdateringar vi gjort i appen. Under mötet på torsdagen den 17 mars planerade vi in det slutliga acceptanstestet till torsdag den 24 mars.
+
 ### Testansvariga
 
 
