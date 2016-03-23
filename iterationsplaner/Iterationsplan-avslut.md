@@ -219,6 +219,7 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Sparade permutationer vyn: Åtgärda hackande scrollning på ipad|Avslutat|1:00|1:00|
 |    |Resultatvyn: Åtgärda hackande scrollning på ipad|Avslutat|1:00|1:00|
 |    |Sparade permutationer vyn: ny polaroid grafik|Avslutat|3:00|5:30|
+|    |Sparade permutationer vyn: polaroid animation|Avslutat|0:00|1:00|
 |    |Spelvyn: Blixtrar till när man tar kort|Ej påbörjat|2:00|0|
 |    |Spelvyn: Pulserande kamera/spara knapp|Avslutat|1:00|0:30|
 |    |Spelvyn / Sparade permutationer vyn: Bugfixar|Avslutat|0:00|1:00|
