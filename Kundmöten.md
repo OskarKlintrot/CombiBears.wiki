@@ -76,3 +76,9 @@ Vi satte tid för slutligt acceptanstest till torsdagen den 24/3 kl. 11.00
 ![Screenshot2](pics/screenshots/gamepagev3.png)
 ![Screenshot3](pics/screenshots/resultpagev2.png)
 ![Screenshot3](pics/screenshots/infopagev2.png)
+
+## Slutleverans 8 - 2016-03-24 
+Vi visade upp slutlig produkt för kunden som blev mycket nöjd. Hon hade visat upp applikationen på ett möte tidigare under dagen och fått mycket positiv respons.
+Acceptanstestet gick felfritt, och applikationen har publicerats på Karlstads Universitets webbserver.
+Vi har lämnat över kod etc. till Universitetets IT avdelning för framtida publicering på AppStore.
+Kunden har även lovat att om webbapplikationen flyttas / när appen publiceras på AppStore, så skall vi i gruppen få ta del av länkar etc. för att kunna nå den.
