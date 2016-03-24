@@ -82,3 +82,8 @@ Vi visade upp slutlig produkt för kunden som blev mycket nöjd. Hon hade visat 
 Acceptanstestet gick felfritt, och applikationen har publicerats på Karlstads Universitets webbserver.
 Vi har lämnat över kod etc. till Universitetets IT avdelning för framtida publicering på AppStore.
 Kunden har även lovat att om webbapplikationen flyttas / när appen publiceras på AppStore, så skall vi i gruppen få ta del av länkar etc. för att kunna nå den.
+
+![Screenshot1](pics/screenshots/startpagev6.png)
+![Screenshot2](pics/screenshots/gamepagev4.png)
+![Screenshot3](pics/screenshots/permutationspopup.png)
+![Screenshot3](pics/screenshots/resultpagev3.png)
