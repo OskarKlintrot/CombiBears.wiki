@@ -276,91 +276,100 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
   - Appen ska deployas
 
-  ## Avslutande tidsrapportering
+## Avslutande tidsrapportering
 
-  ### Ingela Bladh
+### Ingela Bladh
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
-  ### Oskar Klintrot
+### Oskar Klintrot
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
-  ### Micael Persson
+### Micael Persson
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Avslutat|2:00|1:45|
+|    |Daily Scrum|Avslutat|1:00|1:00|
+|    |Administration|Avslutat|0:00|0:30|
+|    |Tidsplanering|Avslutat|0:30|0:30|
+|    |Implementera custom app-ikon i Cordova|Avslutat|1:00|2:00|
+|    |Bygg och testa applikationen som iPad-app|Avslutat|1:00|2:00|
+|    |Integrera ios-build branchen i master på lämpligt sätt|Avslutat|0:30|0:30|
+|    |Publicera appen|Avslutat|1:00|0:30|
+|    |Resultatvyn: Flytta bakåtpilen till höger|Avslutat|1:00|1:00|
+|    |Skriva personlig reflektion|Avslutat|1:30|2:00|
+|    |Implementera favicon|Avslutat|0:30|0:30|
+|…|…|…|…|…|
+|    |Summa| |10:00|12:15|
+|    |Tid sedan föregående iteration| | |157:30|
+|    |Tid totalt i projektet| | |169:45|
 
-  ### Johnny Pesola
+### Johnny Pesola
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
-  ### Carolina Skov Pedersen
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+### Carolina Skov Pedersen
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
-  ### Daniel Vedin
+### Daniel Vedin
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
-  ### Marco Villegas Tello
+### Marco Villegas Tello
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
 
-  ### Lisa Westlund
+### Lisa Westlund
 
-  |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
-  |----|-------|------|--------------:|--------------------:|
-  |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-  |    |Daily Scrum|Ej påbörjat|1:00| |
-  |…|…|…|…|…|
-  |    |Summa| |3:00| |
-  |    |Tid sedan föregående iteration| | |0:00|
-  |    |Tid totalt i projektet| | |0:00|
+|Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
+|----|-------|------|--------------:|--------------------:|
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Daily Scrum|Ej påbörjat|1:00| |
+|…|…|…|…|…|
+|    |Summa| |3:00| |
+|    |Tid sedan föregående iteration| | |0:00|
+|    |Tid totalt i projektet| | |0:00|
