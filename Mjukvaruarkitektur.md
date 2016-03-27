@@ -4,7 +4,7 @@
 
 ### Applikationen ska fungera på iPad
 
-Applikationen ska användas av lärare i för- och lågstadiet i Karlstad kommun och de har bara tillgång till iPad i sitt arbete, därför måste applikationen fungera på iPad.
+Kunden vill ha en applikation som fungerar på iPad, och som ska kunna publiceras på App Store.
 
 #### Konsekvenser
 
