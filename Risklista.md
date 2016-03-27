@@ -98,23 +98,23 @@ Sannolikhet har minskat från 3 till 2, då de som är nya med teknikerna kunnat
 * Sannolikhet: 3
 * Konsekvens: 5
 * Prioritet: 15
-* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad, samt via en iPad-simulator då vi har begränsad tillgång till iPads.
+* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad, samt via en iPad-emulator då vi har begränsad tillgång till iPads.
 * Sannolikhetsstrategi: De tekniskt ansvariga försäkrar sig om att de tekniker vi har valt passar för iPad-utveckling.
 * Konsekvensstrategi: Undersöka varför det inte fungerar och åtgärda felet.
 
 ### Uppdatering
-Sannolikhet har ökat från 1 till 3, framför allt baserat på att vi har begränsad möjlighet att testa på iPads, och det är avhängt några få personer i gruppen.
+Sannolikhet har ökat från 1 till 3, framför allt baserat på att vi har begränsad möjlighet att testa på iPads, och det är avhängigt av några få personer i gruppen.
 
 ## 13. Applikationens touch-funktionalitet fungerar inte
 * Sannolikhet: 3
 * Konsekvens: 5
 * Prioritet: 15
-* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad, samt via en iPad-simulator då vi har begränsad tillgång till iPads.
+* Bevakningsstrategi: De testansvariga ser till att applikationen regelbundet testas på en iPad, samt via en iPad-emulator då vi har begränsad tillgång till iPads.
 * Sannolikhetsstrategi: De tekniskt ansvariga försäkrar sig om att de tekniker vi har valt har stöd för touch-funktionalitet.
 * Konsekvensstrategi: Undersöka varför det inte fungerar och åtgärda felet.
 
 ### Uppdatering
-Sannolikhet har ökat från 2 till 3, framför allt baserat på att vi har begränsad möjlighet att testa på iPads, och det är avhängt några få personer i gruppen.
+Sannolikhet har ökat från 2 till 3, framför allt baserat på att vi har begränsad möjlighet att testa på iPads, och det är avhängigt av några få personer i gruppen.
 
 ## 15. Applikationen fungerar inte offline
 Då gruppen arbetar fram en webbapplikation som framöver ska byggas till en native app, måste vi hantera offlinefunktionalitet tills den slutliga appen är byggd. Safari stödjer inte Service Workers, varpå AppCache måste användas.
