@@ -108,3 +108,50 @@ Man ska kunna förstå vad alla meny-knappar betyder även om man inte är läsk
 |---------|----------------|---|------------------------|--------|------|
 |Hög|4|Usability|Inga mappade beroenden|Inga mappade testfall|Implementerat|
 
+## Krav U13 - Skilja mellan olika björnar och soffor
+###Beskrivning 
+Man ska kunna förstå vad alla meny-knappar betyder även om man inte är läskunnig.Man ska kunna se att alla björnar i spelomgången är olika genom att de har olika färger. Om man är färgblind ska man kunna skilja mellan björnarna genom att de har olika accessoarer (till exempel kan den gula björnen alltid ha en hatt, den blå björnen alltid ha glasögon etc.) 2-sits-, 3-sits-, och 4-sitssofforna ska vara tillräckligt olika för att det ska vara lätt att skilja mellan dem.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1,4|Usability|Inga mappade beroenden|Inga mappade testfall|Implementerat|
+
+## Krav U14 - Responsiv design
+###Beskrivning 
+Designen ska se bra ut på enheter med olika skärmstorlekar.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|2|Usability|Inga mappade beroenden|Inga mappade testfall|Delvis Implementerat|
+
+## Krav U15 - Applikationen ska följa Karlstads Universitets grafiska profil
+###Beskrivning 
+Karlstad Universitets gula färger ska finnas i applikationen
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Medel|1|Plus|Inga mappade beroenden|Inga mappade testfall|Implementerat|
+
+## Krav U16 - Namn på applikationen
+###Beskrivning 
+Applikationen kan ha ett engelskt namn, men ska inte leda till förvirringar om hur man stavar hos barn (till exempel sofa/soffa)
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Medel|1|Plus|Inga mappade beroenden|Inga mappade testfall|Implementerat|
+
+## Krav U17 - Applikationen ska fungera som en webb-applikation på iPad, såväl online som offline
+###Beskrivning 
+Man ska kunna gå in på applikationens webbplats och använda den därifrån på en iPad. Applikationen ska även fungera i offline-läge.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|2,3|Supportability|Inga mappade beroenden|Inga mappade testfall|Implementerat|
+
+## Krav U18 - Applikationen ska gå att publicera på App Store och fungera i offline-läge
+###Beskrivning 
+Applikationen ska kunna omvandlas till en native app med hjälp av Cordova, och appen ska fungera i offline-läge
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Låg|2|Supportability|Inga mappade beroenden|Inga mappade testfall|Implementerat|
