@@ -75,3 +75,36 @@ Det ska finnas en knapp till vänster om listan över sparade permutationer. Om 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
 |Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|TS:3 TF:7, TS:4 TF:5, TS:4 TF:6, TS:4 TF:7|Implementerat|
+
+## Krav U9 - Visa resultat
+###Beskrivning 
+Det ska finnas en "Visa resultat"-knapp. Om man trycker på knappen ska ens sparade permutationer visas tydligt, och de permutationer man inte hittade visas halvtransparent. Det ska visas med siffror hur många permutationer man hittade av hur många möjliga. Det ska också finnas en "Hem"-knapp och en "Fortsätt spelomgång"-knapp. Om man trycker på "Fortsätt spelomgång"-knappen ska man tas tillbaka till spelplanen.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|Inga mappade testfall|Implementerat|
+
+## Krav U10 - Ta en skärmdump
+###Beskrivning 
+När listan över sparade kombinationer är expanderad ska en kameraknapp synas. Om man klickar på knappen ska en skärmdump över de sparade kombinationerna tas.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Låg|1|Functional|U1, U2, U3, U5, U7, U8|Inga mappade testfall|Borttaget|
+
+## Krav U11 - Visa information om applikationen
+###Beskrivning 
+Det ska finnas en "Visa information"-knapp på applikationens startsida. Om man klickar på den ska instruktioner för lärare om hur applikationen används samt annan information om applikationen visas.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Medel|1|Functional|U1, U2, U3, U5, U7, U8|Inga mappade testfall|Implementerat|
+
+## Krav U12 - Förstå vad meny-knappar betyder
+###Beskrivning 
+Man ska kunna förstå vad alla meny-knappar betyder även om man inte är läskunnig.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|4|Usability|Inga mappade beroenden|Inga mappade testfall|Implementerat|
+
