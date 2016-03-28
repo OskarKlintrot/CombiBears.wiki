@@ -16,4 +16,5 @@ På startsidan ska man kunna välja antal björnar och en soffa (U2, U3). När m
 
 |Prioritet|Hör till Baskrav|Typ|Beskrivning|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---------------|------------------------|--------|------|
+
 |Hög|U1 - Starta en spelomgång|1|Funcitonal|U2, U3, U12|TS:3 TF:1, TS:4 TF:1|Implementerat|
