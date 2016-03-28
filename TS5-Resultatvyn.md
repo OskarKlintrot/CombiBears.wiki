@@ -7,8 +7,8 @@
 ## Testfall:
 
 
-### TF:1 Resultat vyn visas
-**Krav**: 1, US 9
+### TF:1 Resultatvyn visas
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
@@ -20,45 +20,45 @@
 
 1. Användaren spelar en omgång 
 1. Användaren klickar på visa resultat
-1. Applikationen visar en lista med antal möjliga kombinationer och en tabel med alla hittade de kombinationer i form av nallar i soffor, de kombinationer som inte hittas visas som tomma transparenta platser i tabellen.  Applikationen visar också 3 knappar, ny soffa, visa lösningar och fortsätt spelomgång. 
+1. Applikationen visar en lista med antal möjliga kombinationer och alla hittade kombinationer i form av nallar i soffor, de kombinationer som inte hittas visas som halvtransparenta platser i tabellen.  Applikationen visar också 2 knappar: "ny soffa" och "fortsätt spelomgång". 
 
-### TF:2 rendera ut numeriska lista
-**Krav**: 1, US8
+### TF:2 Rendera ut en numerisk lista
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
 **Indata**: Användaren trycker på resultatvyn knappen  
 
-**Utdata**: rendera ut numeriska lista i resultatvyn
+**Utdata**: En numerisk lista renderas ut i resultatvyn
 
 **Beskrivning**
 
 1. 	Användaren spelar en omgång 
 1. 	Användaren klickar på visa resultat
-1. 	Applikationen rendera ut numeriska lista med hittade och resterande kombinationer
+1. 	Applikationen renderar ut en numerisk lista med hittade och resterande kombinationer
 
 
-### TF:3 rendera ut hittade kombinationer dynamiskt
-**Krav**: 1, US8
+### TF:3 Rendera ut hittade kombinationer dynamiskt
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren trycker på resultatvyn knappen  
+**Indata**: Användaren trycker på resultatvyn-knappen  
 
-**Utdata**: rendera ut hittade kombinationer dynamiskt
+**Utdata**: Applikationen renderar ut hittade kombinationer dynamiskt
 
 **Beskrivning**: 
 1. 	Användaren klickar på visa lösningar
-1. 	Applikationen rendera  en lista med antal möjliga kombinationer och en table med alla lösningar i form av nallar i soffor. 
+1. 	Applikationen renderar ut en lista med antal möjliga kombinationer och en tabell med alla lösningar i form av nallar i soffor. 
 
 ### TF:4 knappar
-**Krav**: 1, US8
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren trycker på resultatvyn knappen  
+**Indata**: Användaren trycker på resultatvyn-knappen  
 
-**Utdata**: rendera ut knappar
+**Utdata**: Knappar renderas ut
 
 **Beskrivning**
 
