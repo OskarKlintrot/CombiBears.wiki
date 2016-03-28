@@ -1,10 +1,10 @@
 # Top 5 risker
 
- 1. Risk #: Prio 0
- 2. Risk #: Prio 0  
- 3. Risk #: Prio 0  
- 4. Risk #: Prio 0
- 5. Risk #: Prio 0
+1. Risk #15: Prio 10
+2. Risk #16: Prio 15
+3. Risk #12: Prio 15
+4. Risk #11: Prio 10
+5. Risk #13: Prio 15
 
 # Öppna risker
 
