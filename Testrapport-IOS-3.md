@@ -178,38 +178,38 @@ Ej relevant längre eftersom vi bläddrar upp och ner för att ta bort björnar.
 
 ***
 ### TS5: Resultatvyn
-#### TF:1 Resultat vyn visas
+#### TF:1 Resultatvyn visas
 **Status:** Pass
 
 ***
-#### TF:2 rendera ut numeriska lista
+#### TF:2 Rendera ut en numerisk lista
 **Status:** Pass
 
 ***
-#### TF:3 rendera ut hittade kombinationer dynamiskt
+#### TF:3 Rendera ut hittade kombinationer dynamiskt
 **Status:** Fail
 
 **Kommentar:**
 Inte helt relevant testfall längre då vi alltid visar alla möjliga kombinationer fast bara svagt färgade och genomskinliga.
 
 ***
-#### TF:4 knappar
+#### TF:4 Knappar
 **Status:** Fail
 
 **Kommentar:**
 Inte helt relevant testfall längre då vi alltid visar alla möjliga kombinationer fast bara svagt färgade och genomskinliga.
 ***
-#### TF:5 rendera ut all kombinationer dynamiskt
+#### TF:5 Rendera ut alla kombinationer dynamiskt
 **Status:** Fail
 
 **Kommentar:**
 Inte helt relevant testfall längre då vi alltid visar alla möjliga kombinationer fast bara svagt färgade och genomskinliga.
 ***
-#### TF:6 nytt spel knappen
+#### TF:6 Nytt spel-knappen
 **Status:** Pass
 
 ***
-#### TF:7 till baka till spel omgång
+#### TF:7 Tillbaka till spelomgången
 **Status:** Pass
 
 ***
