@@ -35,3 +35,11 @@ Det ska finnas en cirkel med en soffa i och två pilar. Genom att använda pilar
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
 |Hög|1|Functional|U1, U12, U13|Inga mappade testfall|Implementerat|
+
+## Krav U4 - Avsluta en spelomgång
+###Beskrivning 
+Det ska finnas en "Hem"-knapp på spelplanen och på resultatsidan. Om man klickar på den ska den pågående spelomgången avslutas och man ska tas tillbaka till menyn där man kan välja ett nytt antal björnar och en ny soffa och starta en ny spelomgång. 
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U2, U3, U12|Inga mappade testfall|Implementerat|
