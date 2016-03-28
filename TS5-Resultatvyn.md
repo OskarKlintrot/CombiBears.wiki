@@ -80,7 +80,7 @@
 1. 	Applikationen renderar ut alla kombinationer och en tabell med alla lösningar i form av nallar i soffor
 
 ### TF:6 Nytt spel-knappen
-**Krav**: 1, U9
+**Krav**: 1, U4
 
 **Förkrav**: Användaren har en ipad
 
