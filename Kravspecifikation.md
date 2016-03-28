@@ -16,8 +16,8 @@
 ###Beskrivning 
 På startsidan ska man kunna välja antal björnar och en soffa (U2, U3). När man har valt antal björnar och en soffa klickar användaren på en startknapp. Då ska applikationen räkna ut alla möjliga permutationer och visa spelplanen; en soffa i mitten och de björnar man valt att spela med i nedre vänstra kanten. En spalt, där sparade permutationer kommer att visas, ska synas i högerkanten.
 
-|Prioritet|Hör till Baskrav|Typ|Beskrivning|Beroende till andra uppg|Testfall|Status|
-|---------|----------------|---|-----------|------------------------|--------|------|
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
 |Hög|1|Funcitonal|U2, U3, U12|TS:3 TF:1, TS:4 TF:1|Implementerat|
 
 ## Krav 2
