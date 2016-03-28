@@ -12,7 +12,7 @@
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren trycker på resultatvyn knappen 
+**Indata**: Användaren trycker på resultatvyn-knappen 
 
 **Utdata**: Användaren ser resultatvyn
 
@@ -27,7 +27,7 @@
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren trycker på resultatvyn knappen  
+**Indata**: Användaren trycker på resultatvyn-knappen  
 
 **Utdata**: En numerisk lista renderas ut i resultatvyn
 
@@ -43,7 +43,7 @@
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren trycker på resultatvyn-knappen  
+**Indata**: Användaren trycker på visa lösningar-knappen  
 
 **Utdata**: Applikationen renderar ut hittade kombinationer dynamiskt
 
@@ -51,7 +51,7 @@
 1. 	Användaren klickar på visa lösningar
 1. 	Applikationen renderar ut en lista med antal möjliga kombinationer och en tabell med alla lösningar i form av nallar i soffor. 
 
-### TF:4 knappar
+### TF:4 Knappar
 **Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
@@ -62,48 +62,48 @@
 
 **Beskrivning**
 
-1. 	Användaren klickar på visa lösningar
-1. 	Applikationen visar 3 knappar, ny soffa, alla kombinationer och fortsätt spelomgång
+1. 	Användaren klickar på visa resultat
+1. 	Applikationen visar 2 knappar, ny soffa och fortsätt spelomgång
 
-### TF:5 rendera ut all kombinationer dynamiskt
-**Krav**: 1, US8
+### TF:5 Rendera ut alla kombinationer dynamiskt
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
 **Indata**: Användaren är i resultatvyn och trycker på knappen som visar alla lösningar
 
-**Utdata**: rendera ut all kombinationer dynamiskt
+**Utdata**: Applikationen renderar ut alla kombinationer dynamiskt
 
 **Beskrivning**: 
 
 1. 	Användaren klickar på visa lösningar
-1. 	Applikationen rendera ut alla kombinationer och en tabell med alla lösningar i form av nallar i soffor
+1. 	Applikationen renderar ut alla kombinationer och en tabell med alla lösningar i form av nallar i soffor
 
-### TF:6 nytt spel knappen
-**Krav**: 1, US9
+### TF:6 Nytt spel-knappen
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren är i resultatvyn och trycker på nytt spel knappen 
+**Indata**: Användaren är i resultatvyn och trycker på nytt spel-knappen 
 
-**Utdata**: visar start vyn
+**Utdata**: Applikationen visar startvyn
 
 **Beskrivning**
 
-1. 	Användaren klickar på nytt spel knappen
-1. 	Applikationen tar oss till start vyn 
+1. 	Användaren klickar på nytt spel-knappen
+1. 	Applikationen tar oss till startvyn 
 
-### TF:7 till baka till spel omgång 
-**Krav**: 1, US9
+### TF:7 Tillbaka till spelomgången 
+**Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren är i resultatvyn och trycker på till back knappen 
+**Indata**: Användaren är i resultatvyn och trycker på tillbaka-knappen 
 
-**Utdata**: visar spel omgången man var i 
+**Utdata**: Applikationen visar spelomgången man var i 
 
 **Beskrivning**
  
-1. 	Användaren klickar på till back knappen
-1. 	Applikationen tar oss till spel omgången man var i  
+1. 	Användaren klickar på tillbaka-knappen
+1. 	Applikationen tar oss till spelomgången man var i  
 
