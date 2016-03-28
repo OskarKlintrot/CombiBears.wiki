@@ -6,8 +6,11 @@ vid respektive tillfälle.
 
 ### Testgrupp
 Applikationen testades av:
-- Tre vuxna
+- Sju vuxna
+- En treåring
 - Två sexåringar
+- En sjuåring
+- En nioåring
 
 ### Positiv feedback
 Alla testare var positiva till applikationen och tyckte den var bra.
