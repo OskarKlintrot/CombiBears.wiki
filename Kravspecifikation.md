@@ -59,3 +59,11 @@ Man ska kunna flytta tillbaks en björn från soffan till platshållaren i nedre
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
 |Hög|1|Functional|U1, U2, U3, U5, U12|TS:3 TF:4|Implementerat|
+
+## Krav U7 - Spara en permutation (av björnar på soffan) under en spelomgång
+###Beskrivning 
+Det ska finnas en "Spara permutation"-knapp. Om man trycker på knappen och man inte redan har sparat permutationen ska permutationen sparas och visas i en lista över sparade permutationer till höger på skärmen. Om man redan har sparat permutationen ska den inte sparas en gång till, men den redan sparade permutationen ska markeras med en röd bakgrund. Det ska inte gå att spara en permutation förrän soffan är fullsatt och/eller alla björnar är utplacerade. När alla permutationer hittats ska man omdirigeras till resultatvyn.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U2, U3, U5, U12, U13|TS:3 TF:5, TS:3 TF:6, TS:3 TF:8,  TS:3 TF:9,  TS:3 TF:10,  TS:3 TF:11, TS:4 TF:2, TS:4 TF:3, TS:4 TF:4, TS:4 TF:8|Implementerat|
