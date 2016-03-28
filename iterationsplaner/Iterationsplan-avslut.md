@@ -185,12 +185,18 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Application cache manifest file is not working #142288184|Ej påbörjat|0:30| |
+|    |Integrera ios-build branchen i master på lämpligt sätt|Påbörjat|2:00| |
+|    |Merge to Master|Ej påbörjat|0:30| |
+|    |Splashscreen under tiden boundle.js laddas ner|Ej påbörjat|0:30| |
+|    |Webpack Code Splitting|Ej påbörjat|2:00| |
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |10:00| |
+|    |Tid sedan föregående iteration| | |170:30|
+|    |Tid totalt i projektet| | |170:30|
 
 ### Micael Persson
 
@@ -293,12 +299,18 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Färdigt|3:00|2:30|
+|    |Daily Scrum|Färdigt|1:00|1:30|
+|    |Administration|Färdigt|0:30|0:30|
+|    |Application cache manifest file is not working #142288184|Färdigt|0:30|0:30|
+|    |Integrera ios-build branchen i master på lämpligt sätt|Färdigt|2:00|2:30|
+|    |Merge to Master|Färdigt|0:30|0:30|
+|    |Splashscreen under tiden boundle.js laddas ner|Färdigt|0:30|0:30|
+|    |Webpack Code Splitting|Övergivet|2:00|2:00
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |10:00|10:30|
+|    |Tid sedan föregående iteration| | |170:30|
+|    |Tid totalt i projektet| | |181:00|
 
 ### Micael Persson
 
