@@ -67,3 +67,11 @@ Det ska finnas en "Spara permutation"-knapp. Om man trycker på knappen och man 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
 |Hög|1|Functional|U1, U2, U3, U5, U12, U13|TS:3 TF:5, TS:3 TF:6, TS:3 TF:8,  TS:3 TF:9,  TS:3 TF:10,  TS:3 TF:11, TS:4 TF:2, TS:4 TF:3, TS:4 TF:4, TS:4 TF:8|Implementerat|
+
+## Krav U8 - Visa alla sparade permutationer
+###Beskrivning 
+Det ska finnas en knapp till vänster om listan över sparade permutationer. Om man klickar på knappen ska ett popup-fönster visas med alla de permutationer man har sparat. Det ska gå att stänga fönstret genom att klicka på krysset eller klicka utanför fönstret.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|TS:3 TF:7, TS:4 TF:5, TS:4 TF:6, TS:4 TF:7|Implementerat|
