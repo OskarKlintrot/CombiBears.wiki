@@ -15,3 +15,7 @@
 |Prioritet|Uppgift|Hör till Baskrav|Typ|Beskrivning|Beroende till andra uppg|Testfall|Status|
 |---------|-------|----------------|---|-----------|------------------------|--------|------|
 |         |       |                |   |           |                        |        |      |
+|         |       |                |   |           |                        |        |      |
+|         |       |                |   |           |                        |        |      |
+|         |       |                |   |           |                        |        |      |
+|         |       |                |   |           |                        |        |      ||         |       |                |   |           |                        |        |      |
