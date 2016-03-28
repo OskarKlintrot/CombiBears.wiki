@@ -26,4 +26,12 @@ Det ska finnas en cirkel med två björnar i och två pilar. Användaren ska kun
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U12, U13|TS:3 TF:1, TS:4 TF:1|Implementerat|
+|Hög|1|Functional|U1, U12, U13|Inga mappade testfall|Implementerat|
+
+## Krav U3 - Välja en soffa att spela med (2, 3 eller 4 platser)
+###Beskrivning 
+Det ska finnas en cirkel med en soffa i och två pilar. Genom att använda pilarna ska användaren kunna bläddra mellan tre olika soffor; en tvåsits-, en tresits- och en fyrsitssoffa.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U12, U13|Inga mappade testfall|Implementerat|
