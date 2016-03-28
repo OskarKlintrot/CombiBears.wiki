@@ -51,3 +51,11 @@ De björnar som man har valt att spela med ska synas i nedre vänstra kanten. Ma
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
 |Hög|1|Functional|U1, U2, U3, U12|TS:3 TF:2, TS:3 TF:3|Implementerat|
+
+## Krav U6 - Ta bort en eller flera björnar från soffan under en spelomgång
+###Beskrivning 
+Man ska kunna flytta tillbaks en björn från soffan till platshållaren i nedre vänstra kanten. Det ska finnas en "Börja om"-knapp bredvid björnarna i nedre vänstra kanten. Om man klickar på den ska alla björnar i soffan flyttas tillbaks till sina platshållare.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U2, U3, U5, U12|TS:3 TF:4|Implementerat|
