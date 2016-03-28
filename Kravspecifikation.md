@@ -43,3 +43,11 @@ Det ska finnas en "Hem"-knapp på spelplanen och på resultatsidan. Om man klick
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
 |Hög|1|Functional|U1, U2, U3, U12|Inga mappade testfall|Implementerat|
+
+## Krav U5 - Placera en björn på soffan under en spelomgång
+###Beskrivning 
+De björnar som man har valt att spela med ska synas i nedre vänstra kanten. Man ska kunna dra en björn därifrån till soffan för att placera den på någon av soffkuddarna. När man har placerat en björn ska en platshållare finnas i nedre vänstra kanten för den utplacerade björnen.
+
+|Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
+|---------|----------------|---|------------------------|--------|------|
+|Hög|1|Functional|U1, U2, U3, U12|TS:3 TF:2, TS:3 TF:3|Implementerat|
