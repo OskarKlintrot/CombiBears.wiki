@@ -8,3 +8,10 @@
 2. Applikationen ska fungera på en iPad (och helst kunna laddas ner från App Store)
 3. Applikationen ska fungera i offline-läge
 4. Layouten ska vara barnvänlig (inga skriftliga instruktioner)
+
+
+## Krav
+
+|Prioritet|Uppgift|Hör till Baskrav|Typ|Beskrivning|Beroende till andra uppg|Testfall|Status|
+|---------|-------|----------------|---|-----------|------------------------|--------|------|
+|         |       |                |   |           |                        |        |      |
