@@ -26,7 +26,7 @@ Det ska finnas en cirkel med två björnar i och två pilar. Användaren ska kun
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U12, U13|Inga mappade testfall|Implementerat|
+|Hög|1|Functional|U1, U12, U13|TS:1 TF:10, TS:1 TF:11, TS:1 TF:12, TS:1 TF:13, TS:1 TF:14, TS:1 TF:15, TS:1 TF:19|Implementerat|
 
 ## Krav U3 - Välja en soffa att spela med (2, 3 eller 4 platser)
 ###Beskrivning 
