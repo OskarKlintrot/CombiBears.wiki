@@ -20,7 +20,7 @@
 
 1. Användaren spelar en omgång 
 1. Användaren klickar på visa resultat
-1. Applikationen visar en lista med antal möjliga kombinationer och alla hittade kombinationer i form av nallar i soffor, de kombinationer som inte hittas visas som halvtransparenta platser i tabellen.  Applikationen visar också 2 knappar: "ny soffa" och "fortsätt spelomgång". 
+1. Applikationen visar antal möjliga kombinationer och en tabell med alla hittade kombinationer i form av nallar i soffor, de kombinationer som inte hittats visas som halvtransparenta soffor i tabellen.  Applikationen visar också 2 knappar: "ny soffa" och "fortsätt spelomgång". 
 
 ### TF:2 Rendera ut en numerisk lista
 **Krav**: 1, U9
@@ -63,7 +63,7 @@
 **Beskrivning**
 
 1. 	Användaren klickar på visa resultat
-1. 	Applikationen visar 2 knappar, ny soffa och fortsätt spelomgång
+1. 	Applikationen visar 3 knappar, ny soffa, alla kombinationer och fortsätt spelomgång
 
 ### TF:5 Rendera ut alla kombinationer dynamiskt
 **Krav**: 1, U9
