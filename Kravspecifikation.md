@@ -90,7 +90,7 @@ När listan över sparade kombinationer är expanderad ska en kameraknapp synas.
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Låg|1|Functional|U1, U2, U3, U5, U7, U8|Inga mappade testfall|Borttaget|
+|Låg|1|Functional|[U1](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u1---starta-en-spelomg%C3%A5ng), [U2](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u2---v%C3%A4lja-antal-bj%C3%B6rnar-att-spela-med-2-4-st),[U3](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u3---v%C3%A4lja-en-soffa-att-spela-med-2-3-eller-4-platser), [U5](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u5---placera-en-bj%C3%B6rn-p%C3%A5-soffan-under-en-spelomg%C3%A5ng), [U7](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u7---spara-en-permutation-av-bj%C3%B6rnar-p%C3%A5-soffan-under-en-spelomg%C3%A5ng), [U8](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u8---visa-alla-sparade-permutationer)|Inga mappade testfall|Borttaget|
 
 ## Krav U11 - Visa information om applikationen
 ###Beskrivning 
@@ -98,7 +98,7 @@ Det ska finnas en "Visa information"-knapp på applikationens startsida. Om man 
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Medel|1|Functional|U1, U2, U3, U5, U7, U8|[TS:1 TF:16](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:17](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:18](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
+|Medel|1|Functional|[U1](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u1---starta-en-spelomg%C3%A5ng), [U2](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u2---v%C3%A4lja-antal-bj%C3%B6rnar-att-spela-med-2-4-st),[U3](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u3---v%C3%A4lja-en-soffa-att-spela-med-2-3-eller-4-platser), [U5](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u5---placera-en-bj%C3%B6rn-p%C3%A5-soffan-under-en-spelomg%C3%A5ng), [U7](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u7---spara-en-permutation-av-bj%C3%B6rnar-p%C3%A5-soffan-under-en-spelomg%C3%A5ng), [U8](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u8---visa-alla-sparade-permutationer)|[TS:1 TF:16](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:17](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:18](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
 
 ## Krav U12 - Förstå vad meny-knappar betyder
 ###Beskrivning 
