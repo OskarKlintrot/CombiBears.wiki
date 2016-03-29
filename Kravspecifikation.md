@@ -34,7 +34,7 @@ Det ska finnas en cirkel med en soffa i och två pilar. Genom att använda pilar
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U12, U13|Inga mappade testfall|Implementerat|
+|Hög|1|Functional|U1, U12, U13|TS:1 TF:6, TS:1 TF:7, TS:1 TF:8, TS:1 TF:9|Implementerat|
 
 ## Krav U4 - Avsluta en spelomgång
 ###Beskrivning 
@@ -42,7 +42,7 @@ Det ska finnas en "Hem"-knapp på spelplanen och på resultatsidan. Om man klick
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U2, U3, U12|Inga mappade testfall|Implementerat|
+|Hög|1|Functional|U1, U2, U3, U12|TS:1 TF:1, TS:1 TF:3, TS:1 TF:5, TS:5 TF:6|Implementerat|
 
 ## Krav U5 - Placera en björn på soffan under en spelomgång
 ###Beskrivning 
@@ -82,7 +82,7 @@ Det ska finnas en "Visa resultat"-knapp. Om man trycker på knappen ska ens spar
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|Inga mappade testfall|Implementerat|
+|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|TS:5 TF:1, TS:5 TF:2, TS:5 TF:4, , TS:5 TF:7|Implementerat|
 
 ## Krav U10 - Ta en skärmdump
 ###Beskrivning 
@@ -98,7 +98,7 @@ Det ska finnas en "Visa information"-knapp på applikationens startsida. Om man 
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Medel|1|Functional|U1, U2, U3, U5, U7, U8|Inga mappade testfall|Implementerat|
+|Medel|1|Functional|U1, U2, U3, U5, U7, U8|TS:1 TF:16, TS:1 TF:17, TS:1 TF:18|Implementerat|
 
 ## Krav U12 - Förstå vad meny-knappar betyder
 ###Beskrivning 
