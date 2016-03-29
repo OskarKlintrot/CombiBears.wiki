@@ -18,7 +18,7 @@ På startsidan ska man kunna välja antal björnar och en soffa (U2, U3). När m
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U2, U3, U12|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
+|Hög|1|Functional|[U2](#Krav U2), U3, U12|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
 
 ## Krav U2 - Välja antal björnar att spela med (2-4 st)
 ###Beskrivning 
