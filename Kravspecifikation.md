@@ -82,7 +82,7 @@ Det ska finnas en "Visa resultat"-knapp. Om man trycker på knappen ska ens spar
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|TS:5 TF:1, TS:5 TF:2, TS:5 TF:4, , TS:5 TF:7|Implementerat|
+|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|TS:5 TF:1, TS:5 TF:2, TS:5 TF:7|Implementerat|
 
 ## Krav U10 - Ta en skärmdump
 ###Beskrivning 
