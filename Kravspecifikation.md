@@ -18,7 +18,7 @@ På startsidan ska man kunna välja antal björnar och en soffa (U2, U3). När m
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U2, U3, [U12](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u12---f%C3%B6rst%C3%A5-vad-meny-knappar-betyder)|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
+|Hög|1|Functional|[U2](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u2---v%C3%A4lja-antal-bj%C3%B6rnar-att-spela-med-2-4-st), [U3](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u3---v%C3%A4lja-en-soffa-att-spela-med-2-3-eller-4-platser), [U12](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u12---f%C3%B6rst%C3%A5-vad-meny-knappar-betyder)|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
 
 ## Krav U2 - Välja antal björnar att spela med (2-4 st)
 ###Beskrivning 
@@ -26,7 +26,7 @@ Det ska finnas en cirkel med två björnar i och två pilar. Användaren ska kun
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U12, U13|[TS:1 TF:10](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:11](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:12](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:13](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:14](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:15](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:19](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
+|Hög|1|Functional|[U1](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u1---starta-en-spelomg%C3%A5ng), [U12](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u12---f%C3%B6rst%C3%A5-vad-meny-knappar-betyder), [U13](https://github.com/OskarKlintrot/1dv411-project/wiki/Kravspecifikation#krav-u13---skilja-mellan-olika-bj%C3%B6rnar-och-soffor)|[TS:1 TF:10](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:11](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:12](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:13](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:14](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:15](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:19](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
 
 ## Krav U3 - Välja en soffa att spela med (2, 3 eller 4 platser)
 ###Beskrivning 
