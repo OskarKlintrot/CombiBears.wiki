@@ -50,7 +50,7 @@ De björnar som man har valt att spela med ska synas i nedre vänstra kanten. Ma
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U2, U3, U12|TS:3 TF:2, TS:3 TF:3|Implementerat|
+|Hög|1|Functional|U1, U2, U3, U12|[TS:3 TF:2](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:3 TF:3](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy)|Implementerat|
 
 ## Krav U6 - Ta bort en eller flera björnar från soffan under en spelomgång
 ###Beskrivning 
