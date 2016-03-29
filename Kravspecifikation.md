@@ -12,15 +12,15 @@ För komplett kravspecifikation i tabellform: [Kravspecifikation](Krav.pdf)
 
 # Krav
 
-## [Krav U1 - Starta en spelomgång](#krav-u1)
+## Krav U1 - Starta en spelomgång
 ###Beskrivning 
 På startsidan ska man kunna välja antal björnar och en soffa (U2, U3). När man har valt antal björnar och en soffa klickar användaren på en startknapp. Då ska applikationen räkna ut alla möjliga permutationer och visa spelplanen; en soffa i mitten och de björnar man valt att spela med i nedre vänstra kanten. En spalt, där sparade permutationer kommer att visas, ska synas i högerkanten.
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|[U2](#krav-u2), [U3](#krav-u3), [U12](#krav-u12)|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
+|Hög|1|Functional|U2, U3, U12|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
 
-## [Krav U2 - Välja antal björnar att spela med (2-4 st)](#krav-u2)
+## Krav U2 - Välja antal björnar att spela med (2-4 st)
 ###Beskrivning 
 Det ska finnas en cirkel med två björnar i och två pilar. Användaren ska kunna bläddra mellan två, tre och fyra björnar genom att använda pilarna. När man klickar på en björn ska en pratbubbla med björnarnas accessoarer visas. När man klickar på en accessoar ska björnen med den accessoaren väljas. Om man redan har valt en björn ska den björnens accessoar vara grå och inte kunna väljas i pratbubblan när man väljer en till björn.
 
