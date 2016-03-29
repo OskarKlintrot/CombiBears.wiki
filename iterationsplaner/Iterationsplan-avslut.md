@@ -172,8 +172,8 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
 |    |Administration|Ej påbörjat|0:30| |
-|    |Kundmöte|Ej påbörjat|1:00| |
-|    |Rensa bort oanvända bilder|Ej påbörjat|0:30| |
+|    |Kundmöte/Acceptanstest|Ej påbörjat|1:00| |
+|    |Rensa bort oanvända bilder och konstanter|Ej påbörjat|0:30| |
 |    |Projektrapport|Pågående|4:00| |
 |    |Skriva personlig reflektion|Ej påbörjat|1:00| |
 |…|…|…|…|…|
@@ -288,12 +288,19 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Avslutat|2:00|1:45|
+|    |Daily Scrum|Avslutat|1:00|1:15|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Kundmöte/Acceptanstest|Avslutat|1:00|0:30|
+|    |Rensa bort oanvända bilder och konstanter|Avslutat|0:30|1:30|
+|    |Projektrapport|Avslutat|4:00|1:15|
+|    |Skriva personlig reflektion|Avslutat|1:00|0:45|
+|    |Uppdatera info-fönster på startsidan|Avslutat||0:30|
+|    |Fylla i testfallsreferenser i kravlistan/Redigera testspecifikation 5|Avslutat||1:00|
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |10:00|9:00|
+|    |Tid sedan föregående iteration| | |183:00|
+|    |Tid totalt i projektet| | |183:00|
 
 ### Oskar Klintrot
 
