@@ -39,7 +39,7 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |…|…|…|…|…|
 |    |Summa| |20:00|17:30|
 |    |Tid sedan föregående iteration| | |156:30|
-|    |Tid totalt i projektet| | |174|
+|    |Tid totalt i projektet| | |174:00|
 
 ### Oskar Klintrot    
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
@@ -299,7 +299,7 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Fylla i testfallsreferenser i kravlistan/Redigera testspecifikation 5|Avslutat||1:00|
 |…|…|…|…|…|
 |    |Summa| |10:00|9:00|
-|    |Tid sedan föregående iteration| | |183:00|
+|    |Tid sedan föregående iteration| | |174:00|
 |    |Tid totalt i projektet| | |183:00|
 
 ### Oskar Klintrot
