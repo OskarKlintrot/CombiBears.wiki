@@ -82,7 +82,7 @@ Det ska finnas en "Visa resultat"-knapp. Om man trycker på knappen ska ens spar
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|TS:5 TF:1, TS:5 TF:2, TS:5 TF:7|Implementerat|
+|Hög|1|Functional|U1, U2, U3, U5, U7, U12, U13|[TS:5 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS5-Resultatvyn), [TS:5 TF:2](https://github.com/OskarKlintrot/1dv411-project/wiki/TS5-Resultatvyn), [TS:5 TF:7](https://github.com/OskarKlintrot/1dv411-project/wiki/TS5-Resultatvyn)|Implementerat|
 
 ## Krav U10 - Ta en skärmdump
 ###Beskrivning 
@@ -98,7 +98,7 @@ Det ska finnas en "Visa information"-knapp på applikationens startsida. Om man 
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Medel|1|Functional|U1, U2, U3, U5, U7, U8|TS:1 TF:16, TS:1 TF:17, TS:1 TF:18|Implementerat|
+|Medel|1|Functional|U1, U2, U3, U5, U7, U8|[TS:1 TF:16](https://github.com/OskarKlintrot/1dv411-project/wiki/TS5-Resultatvyn), [TS:1 TF:17](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:18](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
 
 ## Krav U12 - Förstå vad meny-knappar betyder
 ###Beskrivning 
