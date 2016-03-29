@@ -48,7 +48,7 @@
 **Utdata**: Applikationen renderar ut hittade kombinationer dynamiskt
 
 **Beskrivning**: 
-1. 	Användaren klickar på visa lösningar
+1. 	Användaren klickar på visa lösningar  
 1. 	Applikationen renderar ut en lista med antal möjliga kombinationer och en tabell med alla lösningar i form av nallar i soffor. 
 
 ### TF:4 Knappar
