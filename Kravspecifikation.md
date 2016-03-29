@@ -18,7 +18,7 @@ På startsidan ska man kunna välja antal björnar och en soffa (U2, U3). När m
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U2, U3, U12|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy){:target="_blank"}, [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
+|Hög|1|Functional|U2, U3, U12|[TS:3 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS3-Spelvy), [TS:4 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS4-Sparade-permutationer-i-spelvyn)|Implementerat|
 
 ## Krav U2 - Välja antal björnar att spela med (2-4 st)
 ###Beskrivning 
@@ -26,7 +26,7 @@ Det ska finnas en cirkel med två björnar i och två pilar. Användaren ska kun
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U12, U13|TS:1 TF:10, TS:1 TF:11, TS:1 TF:12, TS:1 TF:13, TS:1 TF:14, TS:1 TF:15, TS:1 TF:19|Implementerat|
+|Hög|1|Functional|U1, U12, U13|[TS:1 TF:10, TS:1 TF:11, TS:1 TF:12, TS:1 TF:13, TS:1 TF:14, TS:1 TF:15, TS:1 TF:19](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
 
 ## Krav U3 - Välja en soffa att spela med (2, 3 eller 4 platser)
 ###Beskrivning 
