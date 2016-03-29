@@ -34,7 +34,7 @@ Det ska finnas en cirkel med en soffa i och två pilar. Genom att använda pilar
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U12, U13|TS:1 TF:6, TS:1 TF:7, TS:1 TF:8, TS:1 TF:9|Implementerat|
+|Hög|1|Functional|U1, U12, U13|[TS:1 TF:6](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:7](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:8](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:9](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy)|Implementerat|
 
 ## Krav U4 - Avsluta en spelomgång
 ###Beskrivning 
@@ -42,7 +42,7 @@ Det ska finnas en "Hem"-knapp på spelplanen och på resultatsidan. Om man klick
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
-|Hög|1|Functional|U1, U2, U3, U12|TS:1 TF:1, TS:1 TF:3, TS:1 TF:5, TS:5 TF:6|Implementerat|
+|Hög|1|Functional|U1, U2, U3, U12|[TS:1 TF:1](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:3](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:1 TF:5](https://github.com/OskarKlintrot/1dv411-project/wiki/TS1-Startvy), [TS:5 TF:6](https://github.com/OskarKlintrot/1dv411-project/wiki/TS5-Resultatvyn)|Implementerat|
 
 ## Krav U5 - Placera en björn på soffan under en spelomgång
 ###Beskrivning 
