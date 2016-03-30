@@ -274,12 +274,15 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00||
+|    |Daily Scrum|Ej påbörjat|1:00||
+|    |Administration|Ej påbörjat|0:30||
+|    |Personlig Reflektion|Ej påbörjat|2:00|
+|    |Projektrapport|Ej påbörjat|1:00||
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |6:30| |
+|    |Tid sedan föregående iteration| | |171:00|
+|    |Tid totalt i projektet| | |177:30|
 
 ### Lisa Westlund
 
@@ -413,12 +416,15 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Avslutat|2:00|2:00|
+|    |Daily Scrum|Avslutat|1:00|0:00|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Personlig Reflektion|Avslutat|2:00|2:00|
+|    |Projektrapport|Avslutat|1:00|1:00|
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |6:30| 5:30|
+|    |Tid sedan föregående iteration| | |171:00|
+|    |Tid totalt i projektet| | |176:30|
 
 ### Lisa Westlund
 
