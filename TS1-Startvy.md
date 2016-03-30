@@ -167,24 +167,24 @@
 
 **Indata**: Ingen.
 
-**Utdata**: Färgpaletten renderar ett kryss över alla färger som björnar redan har. Dessa färger går inte att trycka på, tillskillnad från andra färger.
+**Utdata**: Färgpaletten renderar gråtonade ikoner för alla färger som björnarna redan har. Dessa färger går inte att trycka på, till skillnad från de icke valda färgerna.
 
 **Beskrivning**: Man kan inte välja färger som andra björnar redan har.
 
 **Efterkrav**: Färger som finns på andra björnar går inte att välja i färgpalett fönstret. Dessa färger är speciellt markerade.
 
-### TF:14 Ta bort färg från björn
+### TF:14 Ta bort en björn
 **Krav**: 1
 
 **Förkrav**: Användaren befinner sig i startvyn och har minst tre björnar färglagda.
 
 **Indata**: Användarfall 2, alternativt scenario 3, steg 4.
 
-**Utdata**: Den färglagda björnen byts ut mot en plus ikon.
+**Utdata**: Den färglagda björnen försvinner.
 
-**Beskrivning**: När användaren trycker på "ta bort björnen" knappen så försvinner björnen och ersätts av en plus ikon.
+**Beskrivning**: När användaren trycker på pilen nedanför björnarna så försvinner en av björnarna.
 
-**Efterkrav**: Den färglagda björnen som tryckts på ersätts av en plus ikon.
+**Efterkrav**: Den tredje eller fjärde björnen tas bort.
 
 ### TF:15 Det går inte att ta bort färg från en björn om det bara finns två färgade björnar.
 **Krav**: 1
@@ -193,11 +193,11 @@
 
 **Indata**: Användarfall 2, alternativt scenario 3, steg 4.
 
-**Utdata**: Ingenting händer.
+**Utdata**: Användaren kan inte välja att ta bort ytterligare en björn.
 
-**Beskrivning**: Om bara två björnar är färglagda när användaren trycker på en "ta bort björnen" knappen så händer ingenting.
+**Beskrivning**: Om bara två björnar är färglagda så renderas det inte ut någon pil att trycka på för att minska antalet björnar ytterligare.
 
-**Efterkrav**: Den färglagda björnen som är vald behåller sin färg.
+**Efterkrav**: De färglagda björnarna som är valda behåller sin färg.
 
 ### TF:16 Öppna informationsrutan
 **Krav**: 1
