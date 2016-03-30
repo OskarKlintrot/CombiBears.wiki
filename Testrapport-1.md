@@ -46,8 +46,8 @@
 **Status:** Pass
 
 ***
-### TS:2: Vyn sparade kombinationer
-#### TF:1: Visa vyn Sparade kombinationer
+### TS:2: Vyn sparade permutationer
+#### TF:1: Visa vyn Sparade permutationer
 **Status:** Pass
 
 ***
