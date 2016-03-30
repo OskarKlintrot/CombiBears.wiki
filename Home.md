@@ -3,7 +3,7 @@
   - [Projektplan](projektplan)
   - [Vision](Vision.pdf)
   - [Kravspecifikation](kravspecifikation)
-  - [Användarfall](Användarfall-v2)
+  - [Användarfall](Användarfall)
   - [Domänmodell](Domänmodell)
   - [Kundmöten](Kundmöten)
   - [Körbar version av applikationen](http://oskarklintrot.github.io/1dv411-project)
