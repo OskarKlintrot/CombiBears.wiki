@@ -1,8 +1,8 @@
 # Användartestriktlinjer
 ## Introduktion
-Detta dokument beskriver riktlinjer för hantering och genomförande av användartester. Syftet med dokumentet är att ge en översikt över hur användartester är avsedda att användas samt saker man bör tänka på när man genomför testerna.
+Detta dokument beskriver riktlinjer för hantering och genomförande av användartester. Syftet med dokumentet är att ge en översikt över hur användartester är avsedda att användas, samt saker man bör tänka på när man genomför testerna.
 ## Syfte
-Syftet med användartester i vårt projekt är att få en känsla av vad användare tycker om applikationen, hur dom använder applikationen samt identifiera förbättrningspunkter i applikationen. Vårt projekt använder användartester i slutskedet av projeketet. Anledningarna till detta är många men den dominerande anledningen är att hela applikationen ses som en helhet som måste vara i ett fungerande tillstånd innan utomstående kan testa.
+Syftet med användartester i vårt projekt är att få en känsla av vad användare tycker om applikationen, hur dom använder applikationen, samt identifiera förbättrningspunkter i applikationen. Vårt projekt använder användartester i slutskedet av projeketet. Anledningarna till detta är många, men den dominerande anledningen är att hela applikationen ses som en helhet som måste vara i ett fungerande tillstånd innan utomstående kan testa.
 
 Syftet med användartester är inte att hitta buggar, men om sådana hittas under testningen så är det så klart en positivt sidoeffekt.
 ## Målgrupp
@@ -12,7 +12,7 @@ Den sekundära målgruppen är vuxna i den primära målgruppens närhet. Detta 
 ## Aktörer
 I användartestningen så finns det två primära aktörer; Dessa är 'Användaren' och 'Testövervakaren'. Användaren är den person som genomför användartestningen och testövervakaren är den som mäter och dokumenterar testresultatet. Användaren måste komma från målgruppen medan testövervakaren kan vara vilken person som helst.
 
-Det finns även en sekundär aktör: 'Publik'. Denna aktör har egentligen ingenting med testet att göra men kan likväl ändra resultatet av användartestet genom att agera tillsammans med användaren. Det är att rekommendera att publiken inte interagerar med användaren under testet. Om en interaktion inträffar måste testövervakaren dokumentera detta.
+Det finns även en sekundär aktör: 'Publik'. Denna aktör har egentligen ingenting med testet att göra, men kan likväl ändra resultatet av användartestet genom att agera tillsammans med användaren. Det är att rekommendera att publiken inte interagerar med användaren under testet. Om en interaktion inträffar måste testövervakaren dokumentera detta.
 ## Plattform
 Applikationen är utvecklad med avseende på iPads men för användartestningens skull så behövs ingen iPad. Syftet med användartestningen är inte att se att applikationen fungerar på iPad utan vad användaren tycker om den. Det går därför bra att användaren testar applikationen på en annan plattform. Testövervakaren bör dock kolla på förhand att applikationen fungerar dugligt på den valda plattformen.
 ## Testprocessen
