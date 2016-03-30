@@ -104,19 +104,19 @@
 **Status:** Pass
 
 ***
-#### TF:5: Spara kombination
+#### TF:5: Spara permutation
 **Status:** Pass
 
 ***
-#### TF:6: Det går inte att spara kombination om inte alla nallar använts
+#### TF:6: Det går inte att spara permutation om inte alla nallar använts
 **Status:** Pass
 
 ***
-#### TF:7: Sparade kombinationslistan uppdateras vid sparning av kombination
+#### TF:7: Sparade permutationslistan uppdateras vid sparning av permutation
 **Status:** Pass
 
 ***
-#### TF:8: Det går inte att spara samma kombination två gånger
+#### TF:8: Det går inte att spara samma permutation två gånger
 **Status:** Pass
 
 ***
