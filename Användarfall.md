@@ -30,7 +30,7 @@ Spelvyn visas.
 
 #### C: Starta
 1. Användaren trycker på startknappen.
-2. Applikationen startar ett nytt spel med de valda speldetaljerna samt räknar ut antal kombinationer av dessa.
+2. Applikationen startar ett nytt spel med de valda speldetaljerna samt räknar ut antal permutationer av dessa.
 
 ### Alternativa aktiviteter
 #### A(a): Användaren väljer inte björnar
@@ -53,19 +53,19 @@ Spelvyn visas.
 * Aktivitet A
 * Aktivitet C
 
-## AF 2: Spara kombination
+## AF 2: Spara permutation
 
 ### Användare
 Elever i åldersgruppen 6-9 år.
 
 ### Beskrivning av användningsfall
-Användaren placerar björnar i soffan och sparar kombinationen.
+Användaren placerar björnar i soffan och sparar permutationen.
 
 ### Startvillkor
 Användaren spelar en omgång.
 
 ### Slutvillkor
-Kombinationen är sparad och visas i listan med sparade kombinationer.
+permutationen är sparad och visas i listan med sparade permutationer.
 
 ### Aktiviteter
 #### A: Placera en björn (upprepa tills alla björnar är där användaren vill ha dem)
@@ -76,9 +76,9 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 1. Användaren trycker på "börja om" knappen.
 2. Applikationen flyttar alla björnar som sitter på soffan till sina platser på golvet.
 
-#### C: Spara kombination
-1. Användaren trycker på knappen "Spara kombination".
-2. Applikationen lägger till kombinationen i listan av sparade kombinationer och placerar alla björnar på golvet.
+#### C: Spara permutation
+1. Användaren trycker på knappen "Spara permutation".
+2. Applikationen lägger till permutationen i listan av sparade permutationer och placerar alla björnar på golvet.
 
 ### Alternativa aktiviteter
 
@@ -88,8 +88,8 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 #### C1(a): Alla nallar är inte utplacerade
 1. Användaren kan inte klicka på spara-knappen, vilket visas grafiskt genom att inte vara klickbar.
 
-#### C2(a): Kombinationen är redan sparad
-1. Applikationen visar för användaren att applikationen redan är sparad.
+#### C2(a): permutationen är redan sparad
+1. Applikationen visar grafiskt för användaren att applikationen redan är sparad.
 
 ### Huvudflöde
 * Aktivitet A
@@ -101,7 +101,7 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 * Aktivitet B
 * Huvudflöde
 
-#### 2: Användaren försöker spara en kombination som redan finns
+#### 2: Användaren försöker spara en permutation som redan finns
 * Huvudflöde
 * (Aktivitet B)
 * Huvudflöde
@@ -121,15 +121,15 @@ Användaren har tryckt på "starta" knappen i startvyn.
 Användaren skickas till resultatvyn.
 
 ### Aktiviteter
-#### A: Spara en kombination (upprepa som längst tills det inte finns några kombinationer kvar)
+#### A: Spara en permutation (upprepa som längst tills det inte finns några permutationer kvar)
 1. Användarfall 2
 
 #### B: Spelet är slut
-1. Applikationen skickar användaren till resultatvyn, där två kungakronor markerar att alla kombinationer hittats.
+1. Applikationen skickar användaren till resultatvyn, där två kungakronor markerar att alla permutationer hittats.
 
 #### C: Se resultat
 1. Användaren navigerar till resultatvyn.
-2. Applikationen visar alla kvarvarande möjliga kombinationslösningar som halvtransparenta, medan de kombinationer som användaren redan hittat visas i full färg.
+2. Applikationen visar alla kvarvarande möjliga permutationer som halvtransparenta, medan de permutationer som användaren redan hittat visas i full färg.
 
 #### D: Avsluta spelet
 1. Användaren trycker på "ny soffa" knappen.
@@ -155,7 +155,7 @@ Användaren skickas till resultatvyn.
 Elever i åldersgruppen 6-9 år.
 
 ### Beskrivning av användningsfall
-Användaren väljer att visa resultat, för att se om samtliga kombinationer hittats eller ej, samt få möjlighet att se lösningen för ej ännu hittade kombinationer.
+Användaren väljer att visa resultat, för att se om samtliga permutationer hittats eller ej, samt få möjlighet att se lösningen för ej ännu hittade permutationer.
 
 ### Startvillkor
 Användaren spelar en omgång.
@@ -166,7 +166,7 @@ Användaren ser resultatet.
 ### Aktiviteter
 #### A: Visa resultat
 1. Användaren klickar på "Visa resultat"
-2. Applikationen beräknar resultatet och visar dels en mätare bestående av antal möjliga kombinationer och antal hittade kombinationer, dels en lista av samtliga hittade kombinationer i form av nallar i soffor. De kombinationer som eventuellt inte hittats visas som halvtransparenta.
+2. Applikationen beräknar resultatet och visar dels en mätare bestående av antal möjliga permutationer och antal hittade permutationer , dels en lista av samtliga hittade permutationer i form av nallar i soffor. De permutationer som eventuellt inte hittats visas som halvtransparenta.
 
 ### Huvudflöde
 * Aktivitet A
