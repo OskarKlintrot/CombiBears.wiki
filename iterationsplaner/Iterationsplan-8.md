@@ -292,7 +292,7 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Ikoner(färgad bakgrund)|Ej påbörjat|3:00| |
 |    |Favicon/appikon|Ej påbörjat|3:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30|21:30 |
+|    |Summa| |21:30|0:00|
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
