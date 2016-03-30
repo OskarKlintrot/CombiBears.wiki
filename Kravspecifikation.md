@@ -86,7 +86,7 @@ Det ska finnas en "Visa resultat"-knapp. Om man trycker på knappen ska ens spar
 
 ## Krav U10 - Ta en skärmdump
 ###Beskrivning 
-När listan över sparade kombinationer är expanderad ska en kameraknapp synas. Om man klickar på knappen ska en skärmdump över de sparade kombinationerna tas.
+När listan över sparade permutationer är expanderad ska en kameraknapp synas. Om man klickar på knappen ska en skärmdump över de sparade permutationerna tas.
 
 |Prioritet|Hör till Baskrav|Typ|Beroende till andra uppg|Testfall|Status|
 |---------|----------------|---|------------------------|--------|------|
