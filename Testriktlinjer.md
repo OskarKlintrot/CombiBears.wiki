@@ -1,6 +1,6 @@
 # Testriktlinjer
 ## Introduktion
-Detta dokument beskriver riktlinjer för hantering och genomförande av tester. Syftet med dokumentet är att ge en översikt över hur tester är avsedda att användas samt saker man bör tänka på när man genomför tester.
+Detta dokument beskriver riktlinjer för hantering och genomförande av tester. Syftet med dokumentet är att ge en översikt över hur tester är avsedda att användas, samt saker man bör tänka på när man genomför tester.
 ## Syfte
 Syftet med tester i vårt projekt är att hitta, identifiera och motverka fel i vårt system. Testarbetet består av ett antal aktiviteter som genomlöper samtliga delar av systemutvecklingen. Testernas mål är inte att försöka hitta 100 % av alla fel som kan uppstå i olika sammanhang, då detta inte är möjligt. Testerna vi gör kan aldrig bevisa att vårt system är felfritt, därför så skrivs testerna med fokus på systemets krav och mål. På så sätt kan testerna visa att applikationen fungerar enligt dess syfte.
 ## Testmiljö
@@ -11,7 +11,7 @@ Om det förväntade resultatet avviker, skrivs det i testrapporten. Felet beskri
 ## Förslagshantering
 Om testaren har förslag på hur systemet kan förbättras kan detta skrivas som en kommentar i testrapporten. Förslagen tas sedan upp av hela gruppen på nästkommande iterationsmöte. Ett extra möte kan även utföras om förslaget är av sådan art att ett beslut måste tas snabbt. 
 ## Testfall
-Testfall skrivs av hela projektgruppen vid behov men ansvaras för av de testansvariga. Testfallen testar systemets krav på en teknisk nivå och kan med fördel utgå från användarfallen. Testfall skrivs enligt testfallsmallen. Målet med ett skrivet testfall är att en utomstående person till projektet enkelt ska kunna genomföra testet. Varje testfall anges en testfalls kod, till exempel: “TF:1”
+Testfall skrivs av hela projektgruppen vid behov, men ansvaras för av de testansvariga. Testfallen testar systemets krav på en teknisk nivå och kan med fördel utgå från användarfallen. Testfall skrivs enligt testfallsmallen. Målet med ett skrivet testfall är att en utomstående person till projektet enkelt ska kunna genomföra testet. Varje testfall anges en testfalls kod, till exempel: “TF:1”
 Varje testfall läggs i en testspecifikation. Ett testfall kan enbart tillhöra en testspecifikation.
 
 En testfallsmall kan hittas [[här|Testfallsmall]]
