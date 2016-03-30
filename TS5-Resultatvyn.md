@@ -20,7 +20,7 @@
 
 1. Användaren spelar en omgång 
 1. Användaren klickar på visa resultat
-1. Applikationen visar antal möjliga kombinationer och en tabell med alla hittade kombinationer i form av nallar i soffor, de kombinationer som inte hittats visas som halvtransparenta soffor i tabellen.  Applikationen visar också 2 knappar: "ny soffa" och "fortsätt spelomgång". 
+1. Applikationen visar antal möjliga permutationer och en tabell med alla hittade permutationer i form av nallar i soffor, de permutationer som inte hittats visas som halvtransparenta soffor i tabellen.  Applikationen visar också 2 knappar: "ny soffa" och "fortsätt spelomgång". 
 
 ### TF:2 Rendera ut en numerisk lista
 **Krav**: 1, U9
@@ -35,22 +35,22 @@
 
 1. 	Användaren spelar en omgång 
 1. 	Användaren klickar på visa resultat
-1. 	Applikationen renderar ut en numerisk lista med hittade och resterande kombinationer
+1. 	Applikationen renderar ut en numerisk lista med hittade och resterande permutationer 
 
 
-### TF:3 Rendera ut hittade kombinationer dynamiskt
+### TF:3 Rendera ut hittade permutationer dynamiskt
 **Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
 
 **Indata**: Användaren trycker på visa resultat-knappen  
 
-**Utdata**: Applikationen renderar ut hittade kombinationer dynamiskt
+**Utdata**: Applikationen renderar ut hittade permutationer dynamiskt
 
 **Beskrivning**  
 
 1. 	Användaren klickar på visa resultat  
-1. 	Applikationen renderar ut en lista med antal möjliga kombinationer och en tabell med alla lösningar i form av nallar i soffor. 
+1. 	Applikationen renderar ut en lista med antal möjliga permutationer och en tabell med alla lösningar i form av nallar i soffor. 
 
 ### TF:4 Knappar
 **Krav**: 1, U9
@@ -64,9 +64,9 @@
 **Beskrivning**
 
 1. 	Användaren klickar på visa resultat
-1. 	Applikationen visar 3 knappar, ny soffa, alla kombinationer och fortsätt spelomgång
+1. 	Applikationen visar 3 knappar, ny soffa, alla permutationer och fortsätt spelomgång
 
-### TF:5 Rendera ut alla kombinationer dynamiskt 
+### TF:5 Rendera ut alla permutationer dynamiskt 
 ### (OBS. Denna funktionalitet är borttagen from. Leverans 5, 2016-03-07)
 **Krav**: 1, U9
 
@@ -74,12 +74,12 @@
 
 **Indata**: Användaren är i resultatvyn och trycker på knappen som visar alla lösningar
 
-**Utdata**: Applikationen renderar ut alla kombinationer dynamiskt
+**Utdata**: Applikationen renderar ut alla permutationer dynamiskt
 
 **Beskrivning**: 
 
 1. 	Användaren klickar på visa lösningar
-1. 	Applikationen renderar ut alla kombinationer och en tabell med alla lösningar i form av nallar i soffor
+1. 	Applikationen renderar ut alla permutationer och en tabell med alla lösningar i form av nallar i soffor
 
 ### TF:6 Nytt spel-knappen
 **Krav**: 1, U4
