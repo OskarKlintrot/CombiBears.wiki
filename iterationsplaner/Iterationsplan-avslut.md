@@ -169,7 +169,7 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 ### Burn down chart
 
-![Burn down chart]()
+![Burn down chart](pics/BurnDownCharts/8.png)
 
 ## Iterationsplanering
 
