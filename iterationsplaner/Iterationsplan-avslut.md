@@ -116,9 +116,9 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Ikoner(färgad bakgrund)|Avslutat|3:00|2:45|
 |    |Favicon/appikon|Avslutat|3:00|3:00|
 |…|…|…|…|…|
-|    |Summa| |21:30|24:45|
+|    |Summa| |21:30|25:15|
 |    |Tid sedan föregående iteration| | |113:30|
-|    |Tid totalt i projektet| | |138:15|
+|    |Tid totalt i projektet| | |138:45|
 
 ### Daniel Vedin    
 
@@ -256,8 +256,8 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Github Wiki (Korrekturläsning)|Ej påbörjat|5:30| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |138:45|
+|    |Tid totalt i projektet| | |138:45|
 
 ### Daniel Vedin
 
@@ -380,12 +380,18 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|2:00|1:30|
+|    |Daily Scrum|Ej påbörjat|1:00|0:30|
+|    |Administration|Ej påbörjat|1:00|12:00|
+|    |Kundmöte/Acceptanstest|Ej påbörjat|1:00|0:30|
+|    |Skriva personlig reflektion|Ej påbörjat|2:30|3:00|
+|    |Projektrapport-korrekturläsning|Ej påbörjat|3:00|2:00|
+|    |Kravspecifikation|Ej påbörjate|4:00|4:30|
+|    |Github Wiki (Korrekturläsning)|Ej påbörjat|5:30|6:45|
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |20:00|30:45|
+|    |Tid sedan föregående iteration| | |138:45|
+|    |Tid totalt i projektet| | |169:30|
 
 ### Daniel Vedin
 
