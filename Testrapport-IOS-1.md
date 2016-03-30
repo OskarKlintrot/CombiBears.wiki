@@ -159,6 +159,7 @@
 **Kommentar:**
 * Den gröna markeringen försvinner aldrig.
 ***
+
 #### TF:4 Redan sparad permutation visualiseras
 **Status:** Fail
 
@@ -217,6 +218,7 @@
 **Kommentar:**
 * Endast bakgrunden renderas
 ***
+
 #### TF:6 Resultat vyn visas
 **Status:** Fail
 
