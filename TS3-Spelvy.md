@@ -75,9 +75,9 @@
 
 **Förkrav**: Alla nallar har inte placerats på en soffplats.
 
-**Indata**: Användaren klickar på knappen för att spara kombination
+**Indata**: Användaren kan inte klicka på knappen för att spara kombination
 
-**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen är ogiltig.
+**Utdata**: Ikonen för att spara kombinationen blir inte klickbar om inte alla nallarna sitter i soffan.
 
 **Beskrivning**: Användaren försöker spara en kombination fastän alla nallar inte fått en plats.
 
