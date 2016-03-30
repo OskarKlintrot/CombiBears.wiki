@@ -273,8 +273,8 @@ Vi har reviderat hur testfall ska skrivas. Det innebär mindre men fler testfall
 |    |Resultatvyn: CSS inline|Ej påbörjat|4:00| |
 |…|…|…|…|…|
 |    |Summa| |25:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |49:00|
+|    |Tid totalt i projektet| | |49:00|
 
 ### Daniel Vedin
 
