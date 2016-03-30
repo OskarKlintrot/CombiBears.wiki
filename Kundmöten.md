@@ -10,11 +10,11 @@ Vi presenterade wireframes för att ge en idé om hur vi tänkt oss att applikat
 
 [Wireframes - version 2](Wireframesv2.pdf)
 
-Vi presenterade wireframes som uppdaterats efter kundens önskemål. De har uppdaterats igen efter detta möte men de som bifogas här är de som presenterades under mötet.
+Vi presenterade wireframes som uppdaterats efter kundens önskemål från förra mötet. De har uppdaterats igen efter detta möte, men de som bifogas här nedan är de som presenterades under mötet.
 
 ## Leverans 3 - 2016-02-15
 
-Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår master branch på GitHub. Kunden är nöjd med vad vi gjort hittills.
+Vi presenterade de statiska vyer vi börjat jobba med och lagt upp dessa på vår master branch på GitHub. Kunden är nöjd med vad vi gjort hittills.
 
 ![Screenshot1](pics/screenshots/titlepage.png)
 
@@ -24,7 +24,7 @@ Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår mast
 
 ## Leverans 4 - 2016-02-22
 
-Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår master branch på GitHub. Kunden är nöjd med vad vi gjort hittills.
+Även under detta mötet presenterade vi våra statiska vyer, med de uppdateringar vi gjort sedan sist. Kunden är fortfarande nöjd.
 
 ![Screenshot1](pics/screenshots/titlepagev2.png)
 
@@ -36,12 +36,12 @@ Vi presenterade de statiska vyer vi börjat jobba med och lagt upp på vår mast
 Vi visade upp webbapplikationen för kunden, samt delade en länk så kunden kunde testa applikationen på egen hand.
 Kunden lämnade feedback på följande punkter:
 * Val av nalle ska ske på samma sätt som val av soffa. (Inga plustecken)
-* Kunden ville ha en annan gul färg på ikonerna, skickade oss en hexkod att använda. 
-* Iom. färgbyte av ikoner, ville kunden att vi skulle byta färg på den gula soffan.
-* Kunden ville byta ikon på spara-knappen till något annat än en diskett.
-* Ville att pilen på listan över sparade permutationer i spelvyn skulle bytas ut då den i nuläget var missvisande, eftersom man inte kan "dra" listan åt vänster.
-* Ville att nallarna i resultatvyn skulle visas upp i logisk ordning så permutationerna blev lättare för barnen att följa.
-* NOTIS. Vid senare telefonmöte i veckan, informerades vi att steg 2 av resultatvyn (uppvisandet av alla möjliga permutationer) skulle tas bort då den inte längre tjänade något syfte. 
+* En annan gul färg skall användas till ikonerna och Kunden skickade oss en hexkod att använda. 
+* Iom. färgbyte av ikoner, skall vi även byta färg på den gula soffan till en röd.
+* Ikonen på spara-knappen skall bytas till något annat än en diskett.
+* Pilen på listan över sparade permutationer i spelvyn skall bytas ut då den i nuläget var missvisande, eftersom man inte kan "dra" listan åt vänster.
+* Nallarna i resultatvyn skall visas upp i logisk ordning så permutationerna blir lättare för barnen att följa.
+* NOTIS. Vid senare telefonmöte i veckan, informerades vi att steg 2 av resultatvyn (uppvisandet av alla möjliga permutationer) skall tas bort då den inte längre tjänade något syfte. 
 
 Vi har bokat tid med kunden för slutligt acceptanstest klockan 15.30 den 17'e mars.
 Vi har kontaktat Karlstads Universitets IT avdelning och meddelat att vi kan leverera applikationen både som en webb app och en iPad app beroende på hur de vill göra. Vi väntar på svar från dem, med mer detaljer om hur slutleverans skall gå till.
@@ -52,7 +52,7 @@ Vi har kontaktat Karlstads Universitets IT avdelning och meddelat att vi kan lev
 ![Screenshot4](pics/screenshots/solutionpage.png)
 
 ## Leverans 6 - 2016-03-14
-Kunden fick välja mellan de två alternativ vi skapat för att välja nallar. Kunden ville ha den med pilar, inte plustecken.
+Kunden fick välja mellan de två alternativ vi skapat för att välja nallar. Kunden valde alternativet med pilar, inte plustecken.
 Kunden gillade idén med kamerablixt och polaroidfoton, samt att kameraknappen skall markeras på något sätt då man kan spara en permutation. Hon gillade också den nya färgen på ikonerna.
 Vi diskuterade tid/dag för slutleverans, och beslöt om att återkomma till detta vid nästa kundmöte.
 Kunden rapporterade en eventuell bugg gällande responsiv CSS, som vi vidarebefordrade till resten av gruppen.
