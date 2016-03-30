@@ -66,7 +66,8 @@
 1. 	Användaren klickar på visa resultat
 1. 	Applikationen visar 3 knappar, ny soffa, alla kombinationer och fortsätt spelomgång
 
-### TF:5 Rendera ut alla kombinationer dynamiskt (OBS. Denna funktionalitet är borttagen from. Leverans 5, 2016-03-07)
+### TF:5 Rendera ut alla kombinationer dynamiskt 
+### (OBS. Denna funktionalitet är borttagen from. Leverans 5, 2016-03-07)
 **Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
