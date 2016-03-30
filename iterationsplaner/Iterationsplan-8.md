@@ -293,8 +293,8 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Favicon/appikon|Ej påbörjat|3:00| |
 |…|…|…|…|…|
 |    |Summa| |21:30|0:00|
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |113:30|
+|    |Tid totalt i projektet| | |113:30|
 
 ### Daniel Vedin
 
