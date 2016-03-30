@@ -240,8 +240,8 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Skriva personlig reflektion|Ej påbörjat|1:00| |
 |…|…|…|…|…|
 |    |Summa| |12:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |164:30|
+|    |Tid totalt i projektet| | |180:00|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
