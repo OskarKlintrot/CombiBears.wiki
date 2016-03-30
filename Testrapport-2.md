@@ -115,8 +115,8 @@
 * Det finns just nu ingen gräns på hur många färgpalett fönster som kan vara öppna på samma gång.
 
 ***
-### TS:2: Vyn sparade kombinationer
-#### TF:1: Visa vyn Sparade kombinationer
+### TS:2: Vyn sparade permutationer
+#### TF:1: Visa vyn Sparade permutationer
 **Status:** Pass
 
 ***
@@ -129,4 +129,4 @@
 ***
 
 ## Testanalys
-Vi är fortfarande i ett tidigt stadium av applikationens byggnation. Jag personligen tycker dock att vi har hunnit med ett implementera en hel del, antagligen för att vi är en rätt stor arbetsgrupp. Det saknas dock många testfall. Till exempel så innehåller den här releasen en spelvy, men det finns inga testfall för spelvyn. Jag önskar också se fler testfall för vyn sparade kombinationer. Här behövs till exempel testfall som "Det kan inte sparas dubletter av kombinationer", "När tillräckligt många kombinationer sparas så kan användaren scrolla listan" och liknande.
+Vi är fortfarande i ett tidigt stadium av applikationens byggnation. Jag personligen tycker dock att vi har hunnit med ett implementera en hel del, antagligen för att vi är en rätt stor arbetsgrupp. Det saknas dock många testfall. Till exempel så innehåller den här releasen en spelvy, men det finns inga testfall för spelvyn. Jag önskar också se fler testfall för vyn sparade permutationer. Här behövs till exempel testfall som "Det kan inte sparas dubletter av permutationer", "När tillräckligt många permutationer sparas så kan användaren scrolla listan" och liknande.
