@@ -254,7 +254,6 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Projektrapport-korrekturläsning|Ej påbörjat|3:00| |
 |    |Kravspecifikation|Ej påbörjate|4:00| |
 |    |Github Wiki (Korrekturläsning)|Ej påbörjat|5:30| |
-
 |…|…|…|…|…|
 |    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |0:00|
