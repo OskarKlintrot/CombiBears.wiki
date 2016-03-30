@@ -8,7 +8,7 @@ Kunden vill ha en applikation som fungerar på iPad, och som ska kunna publicera
 
 #### Konsekvenser
 
-Applikationen byggs som en webbapp som ska gå att bygga för iOS genom att använda **Cordova**. Kunden har tagit på sig att publicera den på App Store men vill att applikationen ska fungera som en webbapp tills den är publicerad. Eftersom appen ska användas på en enhet med enbart touch som input kommer **React drag'n'drop** att användas tillsammans med **React d'n'd touch backend** för att möjliggöra drag'n'drop på just enheter med touch.
+Applikationen byggs som en webbapp som ska gå att bygga för iOS genom att använda **Cordova**. Kunden har tagit på sig att publicera den på App Store, men vill att applikationen ska fungera som en webbapp tills den är publicerad. Eftersom appen ska användas på en enhet med enbart touch som input kommer **React drag'n'drop** att användas tillsammans med **React d'n'd touch backend** för att möjliggöra drag'n'drop på just enheter med touch.
 
 ### Applikationen ska fungera offline
 
@@ -16,7 +16,7 @@ Kunden vill att applikationen ska fungera offline.
 
 #### Konsekvenser
 
-Ingen back-end kommer användas. Applikationen byggs med **Webpack** till en enda boundle som går att köra enbart på klientsidan. För att webbappen ska fungera offline används både **ServiceWorkers** (implementeras genom biblioteket **UpUp**) och **AppCache**. AppCache används trots att det inte rekommenderas då det är enda sättat att få en webbapp att fungera offline på iOS.
+Ingen back-end kommer användas. Applikationen byggs med **Webpack** till en enda boundle som går att köra enbart på klientsidan. För att webbappen ska fungera offline används både **ServiceWorkers** (implementeras genom biblioteket **UpUp**) och **AppCache**. AppCache används trots att det inte rekommenderas då det är enda sättet att få en webbapp att fungera offline på iOS.
 
 ### Utvecklingen av appen ska gå att tas över av andra utvecklare
 
@@ -28,7 +28,7 @@ För att sköta versionshanteringen används **Git** och **GitHub** som är myck
 
 ### En stor mängd state ska hanteras
 
-Eftersom ingen back-end ska användas och därmed inte heller någon databas för att lagra någon data på eftersom appen ska fungera offline måste alla data att hanteras på klienten.
+Eftersom ingen back-end ska användas (och därmed inte heller någon databas för att lagra data, eftersom appen ska fungera offline) måste alla data hanteras på klienten.
 
 #### Konsekvenser
 
@@ -40,7 +40,7 @@ Eftersom inte alla användare kommer vara läskunniga måste applikationen gå a
 
 #### Konsekvenser
 
-Inga tekniska konsekvenser men mycket arbete kommer behöva läggas på att ta fram ikoner och liknande som går att förstå utan att vara läskunnig.
+Inga tekniska konsekvenser, men mycket arbete kommer behöva läggas ner på att ta fram ikoner och liknande som går att förstås även utav icke-läskunniga användare.
 
 ## Tekniska specifikation
 
