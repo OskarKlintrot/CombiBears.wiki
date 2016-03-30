@@ -57,7 +57,7 @@
 
 ### Testspecifikationer
   - [TS1 Startvy](TS1 Startvy)
-  - [TS2 Vyn sparade permutationer](S2 Vyn sparade permutationer)
+  - [TS2 Vyn sparade permutationer](S2-Vyn-sparade-permutationer)
   - [TS3 Spelvy](TS3 Spelvy)
   - [TS4 Sparade permutationer i spelvyn](TS4 Sparade permutationer i spelvyn)
   - [TS5 Resultatvyn](TS5 Resultatvyn)
