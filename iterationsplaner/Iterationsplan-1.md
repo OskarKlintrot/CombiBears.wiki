@@ -82,12 +82,12 @@ https://docs.google.com/spreadsheets/d/1XAHujG6AfKqcLXUeQ3ShHD6aotfGYb420Q1SVElM
 |Krav|Uppgift|Status|Skattad tid (h)|Verklig tid (h)|
 |----|-------|------|--------------:|--------------:|
 |    |Kundkontakt. Möte 1|Avslutat|0.5|0.25|
-|    |Organisering av roller etc|Avslutat|2|1.25|
-|    |Uppstarsmöte|Avslutat|2|2.25|
-|    |Kundkontakts-frågor inför projektplan|Avslutat|1|0.45|
+|    |Organisering av roller etc|Avslutat|2|1.5|
+|    |Uppstarsmöte|Avslutat|2|2.5|
+|    |Kundkontakts-frågor inför projektplan|Avslutat|1|1|
 |    |Kundkontakts-frågor. Redigering av Vision, Risklista och Projektplan |Avslutat|1|1|
 |…|…|…|…|…|
-|    |Summa| |6.5|5.5|
+|    |Summa| |6.25|5.5|
 |    |Tid sedan föregående iteration| | |0|
 |    |Tid totalt i projektet| | |5.5|
 
