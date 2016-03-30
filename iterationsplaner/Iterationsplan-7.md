@@ -137,8 +137,8 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Resultatvyn: Refaktorera till stateless functions|Ej Påbörjat|2:00|0:00|
 |…|…|…|…|…|
 |    |Summa| |2:00|10:30|
-|    |Tid sedan föregående iteration| | |74:30|
-|    |Tid totalt i projektet| | |85:00|
+|    |Tid sedan föregående iteration| | |74:45|
+|    |Tid totalt i projektet| | |85:15|
 
 
 ### Daniel Vedin    
