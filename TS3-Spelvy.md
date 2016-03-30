@@ -13,12 +13,12 @@
 
 **Utdata**: Spelvyn renderas ut på skärmen.
 
-**Beskrivning**: Användaren anländer till spelvyn från startvyn. Appen renderar då ut spelvyn med ett startområde med tidigare valt antal björnar, en tom soffa med tidigare valt antal sittplatser, en knapp för att spara kombination, en knapp för att avsluta spelomgången/visa resultat, en knapp för att börja om, en knapp för att gå tillbaka till startvyn samt ett tomt område där sparade kombinationer senare listas.
+**Beskrivning**: Användaren anländer till spelvyn från startvyn. Appen renderar då ut spelvyn med ett startområde med tidigare valt antal björnar, en tom soffa med tidigare valt antal sittplatser, en knapp för att spara permutation, en knapp för att avsluta spelomgången/visa resultat, en knapp för att börja om, en knapp för att gå tillbaka till startvyn samt ett tomt område där sparade permutationer senare listas.
 
 **Efterkrav**: Spelvyn har renderats med data från redux state.
 
 ### TF:2: Flytta en nalle till en tom plats på soffan
-**Krav**: U5, AF 2: Spara kombination
+**Krav**: U5, AF 2: Spara permutation
 
 **Förkrav**: TF:1
 
@@ -31,7 +31,7 @@
 **Efterkrav**: I redux state har nallens ID tagits bort från `state.game.bearsOnStart` och lagts till i `state.game.bearsOnSofa`.
 
 ### TF:3: Flytta nallen till en redan upptagen soffplats
-**Krav**: U5, AF 2: Spara kombination
+**Krav**: U5, AF 2: Spara permutation
 
 **Förkrav**: TF:2
 
@@ -44,7 +44,7 @@
 **Efterkrav**: I redux state har nallarnas IDn bytt plats i `state.game.bearsOnSofa` respektive `state.game.bearsOnStart`
 
 ### TF:4: Flytta nallen till startområdet från soffan
-**Krav**: U6, AF 2: Spara kombination
+**Krav**: U6, AF 2: Spara permutation
 
 **Förkrav**: TF:2
 
@@ -56,61 +56,61 @@
 
 **Efterkrav**: I redux state har nallens ID tagits bort från `state.game.bearsOnSofa`och lagts till i `state.game.bearsOnStart`.
 
-### TF:5: Spara kombination
+### TF:5: Spara permutation
 
-**Krav**: U7, AF 2: Spara kombination
+**Krav**: U7, AF 2: Spara permutation
 
 **Förkrav**: Det sitter björnar på alla platser i soffan.
 
-**Indata**: Användaren klickar på knappen för att spara kombination
+**Indata**: Användaren klickar på knappen för att spara permutation
 
-**Utdata**: Kombinationen lagras i staten och spelplanen nollställs
+**Utdata**: permutationen lagras i staten och spelplanen nollställs
 
-**Beskrivning**: Användaren sparar en giltig kombination.
+**Beskrivning**: Användaren sparar en giltig permutation.
 
-**Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
+**Efterkrav**: permutationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste permutationen.
 
-### TF:6: Det går inte att spara kombination om inte alla nallar använts
-**Krav**: U7, AF 2: Spara kombination
+### TF:6: Det går inte att spara permutation om inte alla nallar använts
+**Krav**: U7, AF 2: Spara permutation
 
 **Förkrav**: Alla nallar har inte placerats på en soffplats.
 
-**Indata**: Användaren kan inte klicka på knappen för att spara kombination
+**Indata**: Användaren kan inte klicka på knappen för att spara permutation
 
-**Utdata**: Ikonen för att spara kombinationen blir inte klickbar om inte alla nallarna sitter i soffan.
+**Utdata**: Ikonen för att spara permutationen blir inte klickbar om inte alla nallarna sitter i soffan.
 
-**Beskrivning**: Användaren försöker spara en kombination fastän alla nallar inte fått en plats.
+**Beskrivning**: Användaren försöker spara en permutation fastän alla nallar inte fått en plats.
 
-**Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen är ogiltig.
+**Efterkrav**: Användaren meddelas visuellt om att den nuvarande permutationen är ogiltig.
 
-### TF:7: Sparade kombinationslistan uppdateras vid sparning av kombination
-**Krav**: U8, AF 2: Spara kombination
-
-**Förkrav**: TF:5
-
-**Indata**: Användaren klickar på knappen för att spara kombination.
-
-**Utdata**: Den senaste sparade kombinationen renderas i listan med sparade kombinationer.
-
-**Beskrivning**: När användaren sparar en giltig kombination ska den renderas i en lista med andra sparade kombinationer.
-
-**Efterkrav**: Soffan har renderats i listan med sparade kombinationer.
-
-### TF:8: Det går inte att spara samma kombination två gånger
-**Krav**: U7, AF 2: Spara kombination
+### TF:7: Sparade permutationslistan uppdateras vid sparning av permutation
+**Krav**: U8, AF 2: Spara permutation
 
 **Förkrav**: TF:5
 
-**Indata**: Användaren klickar på knappen för att spara kombination. Den nuvarande kombinationen på soffan är samma som sparades i TF:5.
+**Indata**: Användaren klickar på knappen för att spara permutation.
 
-**Utdata**: Systemet avbryter sparningen och varnar om att kombinationen redan sparats en gång.
+**Utdata**: Den senaste sparade permutationen renderas i listan med sparade permutationer.
 
-**Beskrivning**: Användaren försöker spara en kombination som redan sparats en gång.
+**Beskrivning**: När användaren sparar en giltig permutation ska den renderas i en lista med andra sparade permutationer.
 
-**Efterkrav**: Användaren meddelas visuellt om att den nuvarande kombinationen redan sparats..
+**Efterkrav**: Soffan har renderats i listan med sparade permutationer.
+
+### TF:8: Det går inte att spara samma permutation två gånger
+**Krav**: U7, AF 2: Spara permutation
+
+**Förkrav**: TF:5
+
+**Indata**: Användaren klickar på knappen för att spara permutation. Den nuvarande permutationen på soffan är samma som sparades i TF:5.
+
+**Utdata**: Systemet avbryter sparningen och varnar om att permutationen redan sparats en gång.
+
+**Beskrivning**: Användaren försöker spara en permutation som redan sparats en gång.
+
+**Efterkrav**: Användaren meddelas visuellt om att den nuvarande permutationen redan sparats..
 
 ### TF:9: Omstartsknappen tömmer soffan
-**Krav**: U7, AF 2: Spara kombination
+**Krav**: U7, AF 2: Spara permutation
 
 **Förkrav**: TF:2
 
@@ -122,28 +122,28 @@
 
 **Efterkrav**: `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som `state.game.bearsOnSofa` hade tidigare.
 
-### TF:10: Spara en kombination med färre antal björnar än sittplatser i spelet
-**Krav**: U7, AF 2: Spara kombination
+### TF:10: Spara en permutation med färre antal björnar än sittplatser i spelet
+**Krav**: U7, AF 2: Spara permutation
 
 **Förkrav**: Användaren har valt att spela med 3 björnar och en soffa med 4 sittplatser
 
-**Indata**: Användaren placerar ut alla tillgängliga björnar på soffan och väljer att spara kombinationen.
+**Indata**: Användaren placerar ut alla tillgängliga björnar på soffan och väljer att spara permutationen.
 
-**Utdata**: Kombinationen lagras i staten och spelplanen nollställs.
+**Utdata**: Permutationen lagras i staten och spelplanen nollställs.
 
 **Beskrivning**: Användaren ska kunna spela med färre björnar än sittplatser. Alla björnar måste användas för att fylla ut soffan så gott det går för att kunna spara.
 
-**Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
+**Efterkrav**: Permutationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste permutationen.
 
-### TF:11: Spara en kombination med fler antal björnar än sittplatser i spelet
-**Krav**: U7, AF 2: Spara kombination
+### TF:11: Spara en permutation med fler antal björnar än sittplatser i spelet
+**Krav**: U7, AF 2: Spara permutation
 
 **Förkrav**: Användaren har valt att spela med 4 björnar och en soffa med 3 sittplatser.
 
-**Indata**: Användaren placerar ut tre av björnarna och fyller där med alla platser i soffan och väljer att spara kombinationen.
+**Indata**: Användaren placerar ut tre av björnarna och fyller där med alla platser i soffan och väljer att spara permutationen.
 
-**Utdata**: Kombinationen lagras i staten och spelplanen nollställs.
+**Utdata**: Permutationen lagras i staten och spelplanen nollställs.
 
 **Beskrivning**: Användaren ska kunna spela med fler björnar än sittplatser. Alla sittplatser måste fyllas med björnar för att kunna spara.
 
-**Efterkrav**: Kombinationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste kombinationen.
+**Efterkrav**: Permutationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste permutationen.
