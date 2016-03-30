@@ -286,8 +286,13 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Handledarmöte|Ej påbörjat|0:30| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Kundmöte|Ej påbörjat|2:00| |
+|    |Presentation|Ej påbörjat|4:00| |
+|    |Logotype|Ej påbörjat|6:00| |
+|    |Ikoner(färgad bakgrund)|Ej påbörjat|3:00| |
+|    |Favicon/appikon|Ej påbörjat|3:00| |
 |…|…|…|…|…|
-|    |Summa| |3:30| |
+|    |Summa| |3:30|21:30 |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
