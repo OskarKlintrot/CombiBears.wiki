@@ -136,9 +136,9 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Resultatvyn: Hämta datan från Redux Store och rendera ut resultatet dynamiskt|Ej Påbörjat|4:00|0:00|
 |    |Resultatvyn: Refaktorera till stateless functions|Ej Påbörjat|2:00|0:00|
 |…|…|…|…|…|
-|    |Summa| |2:00|10:30|
+|    |Summa| |2:00|10:15|
 |    |Tid sedan föregående iteration| | |74:45|
-|    |Tid totalt i projektet| | |85:15|
+|    |Tid totalt i projektet| | |85:00|
 
 
 ### Daniel Vedin    
