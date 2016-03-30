@@ -383,16 +383,21 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
-### Daniel Vedin
+### |Daniel Vedin
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Avslutat|2:00|1:45|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Personlig Reflektion|Avslutat|2:00|2:00|
+|    |Startvyn: Byt ut logotypen mot den nya|Avslutat|0:30|0:30|
+|    |Projektrapport|Avslutat|0:30|0:30|
+|    |Startvyn: Fixa backToGame knappen|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |7:00|6:15|
+|    |Tid sedan föregående iteration| | |170:00|
+|    |Tid totalt i projektet| | |176:15|
 
 ### Marco Villegas Tello
 
