@@ -34,7 +34,7 @@ Att ta fram en applikation som hjälper elever i ovanstående åldersgrupp att l
 
 ### Avgränsningar
  - Applikationen ska inte använda några instruktioner via ljud
- - Vi ska inte publicera den på App Store utan detta ansvarar kunden för
+ - Kunden själv ansvarar för att applikationen publiceras på App Store, inte vi i projektgruppen
  - Ingen data ska lagras persistent
  - Ingen highscore eller liknande kommer finnas
 
@@ -97,7 +97,7 @@ Javascript, CSS, HTML, Adobe CC Suite
  - Skickat material till referentgrupp för Inception
 
 #### Iteration 4 - 2016-02-21
- - Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.
+ - Mjukvaruarkitektur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen.
  - Alla tekniska risker undanröjda
  - Rutiner för testning fastställda
  - Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.
