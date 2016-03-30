@@ -424,9 +424,13 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Avslutat|3:00|3:00|
+|    |Daily Scrum|Avslutat|1:00|0:15|
+|    |Administration|Avslutat|0:30|0:30|
+|    |Projektrapport|Avslutat|10:00|19:00|
+|    |Personlig reflektion|Avslutat|1:30|2:00|
+|    |Inlämning|Avslutat|0:30|0:30|
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:30|25:15|
+|    |Tid sedan föregående iteration| | |168:30|
+|    |Tid totalt i projektet| | |193:45|
