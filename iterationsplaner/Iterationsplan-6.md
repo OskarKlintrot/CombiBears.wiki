@@ -108,11 +108,11 @@ Den här iterationen har vi skrivit testrapport 3. Vi har även tagit fram riktl
 |    |Iterationsplaneringsmöte|Avslutat|2:00|2:00 |
 |    |Handledarmöte|Avslutat|0:30|0:30 |
 |    |Kundmöte|Avslutat|0:30|0:15|
-|    |Administration|Avslutat|0:30| |
+|    |Administration|Avslutat|0:30|1:00 |
 |    |Daily Scrum|Avslutat|1:00|0:30|
 |    |Bakgrundsbild|Avslutat|1:00|2:00 |
-|    |Ikoner|Pågående|7:00| |
-|    |Nallegrafik|Avslutat|12:00| |
+|    |Ikoner|Pågående|7:00|6:00 |
+|    |Nallegrafik|Avslutat|12:00|12:30 |
 |    |Resultatvyn: Research|Pågående|4:00|1:00 |
 |    |Resultatvyn: CSS inline|Ej påbörjat|4:00|0:00 |
 |…|…|…|…|…|
