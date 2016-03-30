@@ -64,11 +64,11 @@
 
 **Indata**: Användaren klickar på knappen för att spara permutation
 
-**Utdata**: permutationen lagras i staten och spelplanen nollställs
+**Utdata**: Permutationen lagras i staten och spelplanen nollställs
 
 **Beskrivning**: Användaren sparar en giltig permutation.
 
-**Efterkrav**: permutationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste permutationen.
+**Efterkrav**: Permutationen sparas i `state.game.savedPermutations`, `state.game.bearsOnSofa` töms och `state.game.bearsOnStart` får samma värde som senaste permutationen.
 
 ### TF:6: Det går inte att spara permutation om inte alla nallar använts
 **Krav**: U7, AF 2: Spara permutation
