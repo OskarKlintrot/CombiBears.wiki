@@ -109,15 +109,16 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Iterationsplaneringsmöte|Avslutat|2:00|4:00|
 |    |Handledarmöte|Avslutat|0:30|0:30|
 |    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Administration|Avslutat|0:30|1:00|
 |    |Kundmöte|Avslutat|2:00|1:30|
 |    |Presentation|Avslutat|4:00|4:00|
 |    |Logotype|Avslutat|6:00|8:00|
 |    |Ikoner(färgad bakgrund)|Avslutat|3:00|2:45|
 |    |Favicon/appikon|Avslutat|3:00|3:00|
 |…|…|…|…|…|
-|    |Summa| |21:30|24:15|
+|    |Summa| |21:30|24:45|
 |    |Tid sedan föregående iteration| | |113:30|
-|    |Tid totalt i projektet| | |137:75|
+|    |Tid totalt i projektet| | |138:15|
 
 ### Daniel Vedin    
 
