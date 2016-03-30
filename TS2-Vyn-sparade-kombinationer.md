@@ -55,7 +55,7 @@
 
 **Utdata**: Resultatvyn visas.
 
-**Beskrivning**: Användaren klickar på knappen "Visa resultat". Användarens sparade permutationer visas och en statusbar visar med siffror och antal rutor hur många permutationer som hittats av hur många möjliga. De permutationer som inte hittats visas som platshållare. Knapparna "Ny soffa" (avslutar den pågående spelomgången), "Visa lösning" och "Fortsätt spelomgång" visas.
+**Beskrivning**: Användaren klickar på knappen "Visa resultat". Användarens sparade permutationer visas och en statusbar visar med siffror och antal rutor hur många permutationer som hittats av hur många möjliga. De permutationer som inte hittats visas som halvtransparenta. Knapparna "Ny soffa" (avslutar den pågående spelomgången) och "Fortsätt spelomgång" visas.
 
 **Efterkrav**: Resultatvyns samtliga komponenter har renderats ut till användaren.
 
