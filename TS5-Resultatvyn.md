@@ -43,13 +43,13 @@
 
 **Förkrav**: Användaren har en ipad
 
-**Indata**: Användaren trycker på visa lösningar-knappen  
+**Indata**: Användaren trycker på visa resultat-knappen  
 
 **Utdata**: Applikationen renderar ut hittade kombinationer dynamiskt
 
 **Beskrivning**  
 
-1. 	Användaren klickar på visa lösningar  
+1. 	Användaren klickar på visa resultat  
 1. 	Applikationen renderar ut en lista med antal möjliga kombinationer och en tabell med alla lösningar i form av nallar i soffor. 
 
 ### TF:4 Knappar
@@ -66,7 +66,7 @@
 1. 	Användaren klickar på visa resultat
 1. 	Applikationen visar 3 knappar, ny soffa, alla kombinationer och fortsätt spelomgång
 
-### TF:5 Rendera ut alla kombinationer dynamiskt
+### TF:5 Rendera ut alla kombinationer dynamiskt (OBS. Denna funktionalitet är borttagen from. Leverans 5, 2016-03-07)
 **Krav**: 1, U9
 
 **Förkrav**: Användaren har en ipad
