@@ -354,15 +354,24 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Tid totalt i projektet| | |169:45|
 
 ### Johnny Pesola
-
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Avslutat|2:00|1:45|
+|    |Daily Scrum|Avslutat|1:00|0:30|
+|    |Sparade permutationer vyn: Åtgärda hackande scrollning på ipad|Avslutat|1:00|1:00|
+|    |Resultatvyn: Åtgärda hackande scrollning på ipad|Avslutat|1:00|1:00|
+|    |Sparade permutationer vyn: ny polaroid grafik|Avslutat|3:00|5:30|
+|    |Sparade permutationer vyn: polaroid animation|Avslutat|0:00|1:00|
+|    |Spelvyn: Blixtrar till när man tar kort|Ej påbörjat|2:00|0|
+|    |Spelvyn: Pulserande kamera/spara knapp|Avslutat|1:00|0:30|
+|    |Spelvyn / Sparade permutationer vyn: Bugfixar|Avslutat|0:00|1:00|
+|    |Spelvyn / Sparade permutationer vyn: Animation bugfix|Avslutat|0:00|0:15|
+|    |Bakgrundsfärg på attiraljer|Avslutat|0:00|0:15|
+|    |Skriva personlig reflektion|Avslutat|1:00|0:45|
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |12:00|13:30|
+|    |Tid sedan föregående iteration| | |180:00|
+|    |Tid totalt i projektet| | |193:30|
 
 ### Carolina Skov Pedersen
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
