@@ -83,10 +83,10 @@ Kombinationen är sparad och visas i listan med sparade kombinationer.
 ### Alternativa aktiviteter
 
 #### A2(a): Det finns ingen legal plats i närheten
-1. Applikationen placerar björnen på en ledig plats på golvet.
+1. Applikationen placerar björnen på en tom platshållare till vänster på skärmen.
 
 #### C1(a): Alla nallar är inte utplacerade
-1. Användaren kan inte klicka på knappen, vilket visas grafiskt.
+1. Användaren kan inte klicka på spara-knappen, vilket visas grafiskt genom att inte vara klickbar.
 
 #### C2(a): Kombinationen är redan sparad
 1. Applikationen visar för användaren att applikationen redan är sparad.
@@ -120,21 +120,16 @@ Användaren har tryckt på "starta" knappen i startvyn.
 ### Slutvillkor
 Användaren skickas till resultatvyn.
 
-### Alternativt Slutvillkor
-Användaren skickas till startvyn.
-
 ### Aktiviteter
 #### A: Spara en kombination (upprepa som längst tills det inte finns några kombinationer kvar)
 1. Användarfall 2
 
 #### B: Spelet är slut
-1. Applikationen meddelar användaren om att spelet är slut.
-2. Användaren trycker bort meddelande.
-3. Applikationen skickar användaren till resultatvyn.
+1. Applikationen skickar användaren till resultatvyn, där två kungakronor markerar att alla kombinationer hittats.
 
-#### C: Se lösning
-1. Användaren navigerar till resultatvyn och trycker på knappen "se lösning".
-2. Applikationen visar alla möjliga kombinationer, där de kombinationer som användaren inte hittat är speciellt markerade.
+#### C: Se resultat
+1. Användaren navigerar till resultatvyn.
+2. Applikationen visar alla kvarvarande möjliga kombinationslösningar som halvtransparenta, medan de kombinationer som användaren redan hittat visas i full färg.
 
 #### D: Avsluta spelet
 1. Användaren trycker på "ny soffa" knappen.
@@ -160,7 +155,7 @@ Användaren skickas till startvyn.
 Elever i åldersgruppen 6-9 år.
 
 ### Beskrivning av användningsfall
-Användaren väljer att visa resultat, för att se om samtliga kombinationer hittats eller ej. Användaren har möjlighet att visa lösningen för ej hittade kombinationer.
+Användaren väljer att visa resultat, för att se om samtliga kombinationer hittats eller ej, samt få möjlighet att se lösningen för ej ännu hittade kombinationer.
 
 ### Startvillkor
 Användaren spelar en omgång.
@@ -171,12 +166,7 @@ Användaren ser resultatet.
 ### Aktiviteter
 #### A: Visa resultat
 1. Användaren klickar på "Visa resultat"
-2. Applikationen beräknar resultatet och visar dels en mätare bestående av antal möjliga kombinationer och antal hittade kombinationer, dels en lista av samtliga hittade kombinationer i form av nallar i soffor. De kombinationer som eventuellt inte hittats visas i form av platshållare sist i listan.
-
-#### B: Visa lösning
-1. Användaren klickar på "Visa lösning".
-2. Applikationen visar de ej hittade kombinationerna genom att byta ut platshållarbilderna till kombinationer som visar lösningarna.
+2. Applikationen beräknar resultatet och visar dels en mätare bestående av antal möjliga kombinationer och antal hittade kombinationer, dels en lista av samtliga hittade kombinationer i form av nallar i soffor. De kombinationer som eventuellt inte hittats visas som halvtransparenta.
 
 ### Huvudflöde
 * Aktivitet A
-* (Aktivitet B)
