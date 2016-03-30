@@ -247,8 +247,15 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |----|-------|------|--------------:|--------------------:|
 |    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|1:00|
+|    |Kundmöte/Acceptanstest|Ej påbörjat|1:00| |
+|    |Skriva personlig reflektion|Ej påbörjat|2:30| |
+|    |Projektrapport-korrekturläsning|Ej påbörjat|3:00| |
+|    |Kravspecifikation|Ej påbörjate|4:00| |
+|    |Github Wiki (Korrekturläsning)|Ej påbörjat|5:30| |
+
 |…|…|…|…|…|
-|    |Summa| |3:00| |
+|    |Summa| |20:00| |
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
