@@ -285,12 +285,16 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|3:00| |
 |    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Administration|Ej påbörjat|0:30| |
+|    |Projektrapport|Ej påbörjat|10:00| |
+|    |Personlig reflektion|Ej påbörjat|1:30| |
+|    |Inlämning|Ej påbörjat|0:30| |
 |…|…|…|…|…|
-|    |Summa| |3:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |16:30| |
+|    |Tid sedan föregående iteration| | |168:30|
+|    |Tid totalt i projektet| | |168:30|
 
 ## Risker som ska hanteras under iterationen
 
