@@ -383,7 +383,7 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Tid sedan föregående iteration| | |0:00|
 |    |Tid totalt i projektet| | |0:00|
 
-### |Daniel Vedin
+### Daniel Vedin
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
