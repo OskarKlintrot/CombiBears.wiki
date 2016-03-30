@@ -188,18 +188,21 @@
 
 **Kommentar:**
 * Endast bakgrunden renderas
+
 ***
 #### TF:2 Resultat vyn visas
 **Status:** Fail
 
 **Kommentar:**
 * Endast bakgrunden renderas
+
 ***
 #### TF:3 Resultat vyn visas
 **Status:** Fail
 
 **Kommentar:**
 * Endast bakgrunden renderas
+
 ***
 #### TF:4 Resultat vyn visas
 **Status:** Fail
@@ -219,6 +222,7 @@
 
 **Kommentar:**
 * Endast bakgrunden renderas
+
 ***
 #### TF:7 Resultat vyn visas
 **Status:** Fail
