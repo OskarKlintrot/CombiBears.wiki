@@ -309,8 +309,8 @@ Inget kundmöte denna vecka på grund av semester.
 |    |Sprite: Accessoarer - SVG|Ej påbörjat|2:00| |
 |…|…|…|…|…|
 |    |Summa| |20:00| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Tid sedan föregående iteration| | |85:00|
+|    |Tid totalt i projektet| | |85:00|
 
 ### Daniel Vedin
 
