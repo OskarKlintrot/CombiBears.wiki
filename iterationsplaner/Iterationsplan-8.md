@@ -319,13 +319,15 @@ Det verkar ha uppstått några mindre missar i kommunikationen med Kunden gälla
 
 |Krav|Uppgift|Status|Skattad tid (h:mm)|Verklig tid (h:mm)|
 |----|-------|------|--------------:|--------------------:|
-|    |Iterationsplaneringsmöte|Ej påbörjat|2:00| |
-|    |Handledarmöte|Ej påbörjat|0:30| |
-|    |Daily Scrum|Ej påbörjat|1:00| |
+|    |Iterationsplaneringsmöte|Ej påbörjat|4:00||
+|    |Handledarmöte|Ej påbörjat|0:30||
+|    |Administration|Ej påbörjat|0:30||
+|    |slut Presentationer|Ej påbörjat|0:00||
+|    |slut projektrapport|Ej påbörjatg|20:00||
 |…|…|…|…|…|
-|    |Summa| |3:30| |
-|    |Tid sedan föregående iteration| | |0:00|
-|    |Tid totalt i projektet| | |0:00|
+|    |Summa| |25:00| |
+|    |Tid sedan föregående iteration| | |157:00|
+|    |Tid totalt i projektet| | |182:00|
 
 ### Lisa Westlund
 
