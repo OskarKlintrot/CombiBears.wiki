@@ -30,6 +30,7 @@
   - [Iterationsplan 6](iterationsplan-6)
   - [Iterationsplan 7](iterationsplan-7)
   - [Iterationsplan 8](iterationsplan-8)
+  - [Iterationsplan Avslut](Iterationsplan-avslut)
 
 ## Projektstyrning
   - [Projektplan](projektplan)
