@@ -113,22 +113,22 @@
 * Går inte att ta tag i en nalle på soffan
 
 ***
-#### TF:5: Spara kombination
+#### TF:5: Spara permutation
 **Status:** Pass
 
 **Kommentar:**
 * Om man listar ut vart sittplatserna är och drar nallar dit så går det att spara.
 
 ***
-#### TF:6: Det går inte att spara kombination om inte alla nallar använts
+#### TF:6: Det går inte att spara permutation om inte alla nallar använts
 **Status:** Pass
 
 ***
-#### TF:7: Sparade kombinationslistan uppdateras vid sparning av kombination
+#### TF:7: Sparade permutationslistan uppdateras vid sparning av permutation
 **Status:** Pass
 
 ***
-#### TF:8: Det går inte att spara samma kombination två gånger
+#### TF:8: Det går inte att spara samma permutation två gånger
 **Status:** Pass
 
 ***
@@ -136,11 +136,11 @@
 **Status:** Pass
 
 ***
-#### TF:10: Spara en kombination med färre antal björnar än sittplatser i spelet
+#### TF:10: Spara en permutation med färre antal björnar än sittplatser i spelet
 **Status:** Pass
 
 ***
-#### TF:11: Spara en kombination med fler antal björnar än sittplatser i spelet
+#### TF:11: Spara en permutation med fler antal björnar än sittplatser i spelet
 **Status:** Pass
 
 ***
