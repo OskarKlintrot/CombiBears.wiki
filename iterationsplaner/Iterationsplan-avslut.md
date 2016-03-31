@@ -440,3 +440,7 @@ Vi hade två kundmöten denna iteration, och kunden var nöjd med de uppdatering
 |    |Summa| |16:30|25:15|
 |    |Tid sedan föregående iteration| | |168:30|
 |    |Tid totalt i projektet| | |193:45|
+
+### Burn down chart
+
+![Burn down chart](pics/BurnDownCharts/avslut.png)
